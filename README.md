@@ -37,13 +37,24 @@
 ## 진행 상태
 
 - [x] 구조와 문서
-- [ ] 외부 원본 코드 가져오기
+- [x] 외부 원본 코드 가져오기
 - [ ] 기준 측정
 - [ ] 기본 요구조건 (목록, 획득 API와 앱 연동)
 - [ ] F1
 - [ ] F2
 - [ ] F3
 - [ ] 테스트 (T1~T9)
+
+## 가져온 원본
+
+외부 코드는 원본 그대로 별도 커밋으로 가져온 뒤 수정한다. 비교 기준은 아래 원본 커밋이다.
+
+| 가져온 커밋 | 위치 | 원본 | 원본 커밋 | 가져올 때 바꾼 것 |
+|---|---|---|---|---|
+| `bc82848` | Edge_System/yolov5 | [ultralytics/yolov5](https://github.com/ultralytics/yolov5) | `5c36b55` | 없음 (`.git`만 제거) |
+| `ef86f71` | Service_System | [elponchis/photoblog-common01](https://github.com/elponchis/photoblog-common01) `PhotoBlogServer/` | `93e6a07` | `SECRET_KEY`, `DEBUG`를 환경변수로 (`settings.py`, `requirements.txt`에 python-dotenv). 원본 README는 `README_original.md` |
+| `e5dc4ad` | Edge_System/yolov5 의 `detect.py`, `changedetection.py` | [elponchis/photoblog-common02](https://github.com/elponchis/photoblog-common02) `YOLOv5/` | `a009905` | 서버 주소, 계정, 비밀번호를 환경변수로 (`changedetection.py`) |
+| `2eb3bb6` | Client_System | [elponchis/photoblog-common01](https://github.com/elponchis/photoblog-common01) `PhotoViewer/` | `93e6a07` | 없음 |
 
 ## 실행
 
