@@ -143,6 +143,6 @@ class ChangeDetection:
             res = requests.post(self.HOST + '/api_root/Post/',
                                 data=data, files=files, headers=headers)
 
-        print('[ChangeDetection]', res.status_code, self.title, '|', self.text)
+        print('[ChangeDetection]', res.status_code, data['title'], '|', self.text)
         if res.status_code >= 400:
             print(res.text)

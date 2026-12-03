@@ -16,7 +16,8 @@ param(
     [int[]]$ShotAt = @(30, 150, 270),
     [int]$Delay = 0,         # countdown before start (time to take the posture)
     [switch]$Arrange,        # console left, detection window right, both on top
-    [string]$Note = ''       # instruction shown during the countdown
+    [string]$Note = '',      # instruction shown during the countdown
+    [switch]$BlogOnly        # only capture the blog list (no detection run)
 )
 $ErrorActionPreference = 'Stop'
 
@@ -32,6 +33,22 @@ public class Win {
     [StructLayout(LayoutKind.Sequential)] public struct RECT { public int Left, Top, Right, Bottom; }
     [DllImport("user32.dll")] public static extern bool GetWindowRect(IntPtr h, out RECT r);
     [DllImport("user32.dll")] public static extern IntPtr GetForegroundWindow();
+    [DllImport("user32.dll")] public static extern bool IsWindowVisible(IntPtr h);
+    [DllImport("user32.dll", CharSet = CharSet.Unicode)] public static extern int GetWindowText(IntPtr h, System.Text.StringBuilder s, int n);
+    public delegate bool EnumProc(IntPtr h, IntPtr l);
+    [DllImport("user32.dll")] public static extern bool EnumWindows(EnumProc cb, IntPtr l);
+    public static IntPtr[] FindByTitlePrefix(string prefix) {
+        var list = new System.Collections.Generic.List<IntPtr>();
+        EnumWindows(delegate (IntPtr h, IntPtr l) {
+            if (IsWindowVisible(h)) {
+                var sb = new System.Text.StringBuilder(512);
+                GetWindowText(h, sb, 512);
+                if (sb.ToString().StartsWith(prefix)) list.Add(h);
+            }
+            return true;
+        }, IntPtr.Zero);
+        return list.ToArray();
+    }
 }
 '@
 [Win]::SetProcessDPIAware() | Out-Null
@@ -68,7 +85,7 @@ $logDir = Join-Path $repo 'docs\logs'
 $capDir = Join-Path $repo 'docs\captures'
 New-Item -ItemType Directory -Force $logDir, $capDir | Out-Null
 $log = Join-Path $logDir "base$Round.log"
-if (Test-Path $log) { throw "$log already exists. Delete it first if you want to re-run this round." }
+if ((Test-Path $log) -and -not $BlogOnly) { throw "$log already exists. Delete it first if you want to re-run this round." }
 
 function Save-Screen([string]$name) {
     $b = [System.Windows.Forms.SystemInformation]::VirtualScreen
@@ -81,6 +98,29 @@ function Save-Screen([string]$name) {
     $g.Dispose(); $bmp.Dispose()
     Write-Host "  [capture] $path" -ForegroundColor Cyan
 }
+
+# open the blog list in a new browser window, bring it to the front, capture the whole screen
+function Save-BlogList {
+    $script:crop = $null
+    $title = 'Web Service project web-blog'
+    $before = @([Win]::FindByTitlePrefix($title))
+    try { Start-Process chrome.exe -ArgumentList '--new-window', 'http://127.0.0.1:8000/' }
+    catch { Start-Process 'http://127.0.0.1:8000/' }
+    $h = [IntPtr]::Zero
+    for ($i = 0; $i -lt 20 -and $h -eq [IntPtr]::Zero; $i++) {
+        Start-Sleep -Milliseconds 500
+        $h = @([Win]::FindByTitlePrefix($title) | Where-Object { $before -notcontains $_ }) | Select-Object -First 1
+        if (-not $h) { $h = [IntPtr]::Zero }
+    }
+    if ($h -eq [IntPtr]::Zero) { Write-Host 'blog window not found, capture skipped' -ForegroundColor Red; return }
+    [Win]::ShowWindow($h, 3) | Out-Null                                   # maximize
+    [Win]::SetWindowPos($h, $TOPMOST, 0, 0, 0, 0, 0x43) | Out-Null        # on top (no move/size)
+    Start-Sleep -Seconds 2
+    Save-Screen ('base1_bloglist_{0}.png' -f (Get-Date -Format 'HHmmss'))
+    [Win]::SetWindowPos($h, $NOTOPMOST, 0, 0, 0, 0, 0x43) | Out-Null
+}
+
+if ($BlogOnly) { Save-BlogList; return }
 
 $con = [Win]::GetConsoleWindow()
 $scr = [System.Windows.Forms.Screen]::PrimaryScreen.WorkingArea
@@ -141,7 +181,7 @@ Start-Sleep -Seconds 1
 Write-Host "End   : $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')"
 
 $frames = (Select-String $log -Pattern '^0: ').Count
-$phone  = (Select-String $log -Pattern 'cell phone').Count
+$phone  = (Select-String $log -Pattern '^0: .*cell phone').Count
 $person = (Select-String $log -Pattern '^0: .*person').Count
 $posts  = (Select-String $log -Pattern '^\[ChangeDetection\] 201').Count
 Write-Host ''
@@ -151,12 +191,5 @@ if ($Arrange) { Set-Win $con $NOTOPMOST $scr.Left $scr.Top $leftW $scr.Height }
 
 if ($Round -eq 1) {
     if ($Arrange) { [Win]::ShowWindow($con, 6) | Out-Null }   # minimize so the browser is visible
-    $script:crop = $null
-    # new browser window (only the blog tab), maximized
-    try { Start-Process chrome.exe -ArgumentList '--new-window', 'http://127.0.0.1:8000/' }
-    catch { Start-Process 'http://127.0.0.1:8000/' }
-    Start-Sleep -Seconds 4
-    [Win]::ShowWindow([Win]::GetForegroundWindow(), 3) | Out-Null
-    Start-Sleep -Seconds 2
-    Save-Screen ('base1_bloglist_{0}.png' -f (Get-Date -Format 'HHmmss'))
+    Save-BlogList
 }
