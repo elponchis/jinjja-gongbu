@@ -1,0 +1,2497 @@
+[34m[1mdetect: [0mweights=['yolov5s.pt'], source=0, data=data\coco128.yaml, imgsz=[640, 640], conf_thres=0.25, iou_thres=0.45, max_det=1000, device=, view_img=True, save_txt=False, save_format=0, save_csv=False, save_conf=False, save_crop=False, nosave=False, classes=None, agnostic_nms=False, augment=False, update=False, project=runs\detect, name=exp, exist_ok=False, line_thickness=3, hide_labels=False, hide_conf=False, half=False, dnn=False, vid_stride=1
+YOLOv5  2026-12-1 Python-3.13.7 torch-2.15.0+cpu CPU
+
+Fusing layers... 
+YOLOv5s summary: 124 layers, 7,225,885 parameters, 0 gradients, 16.4 GFLOPs
+1/1: 0...  Success (inf frames 640x480 at 30.00 FPS)
+
+[ChangeDetection] token = <masked>
+[ChangeDetection] min_conf=0.5 appear=3f vanish=15f cooldown=10.0s
+0: 480x640 1 person, 1 knife, 1 bowl, 117.1ms
+0: 480x640 1 person, 1 knife, 1 bowl, 103.6ms
+[ChangeDetection] 201 bowl | bowl 0.77, person 0.69
+0: 480x640 1 person, 1 bowl, 92.6ms
+0: 480x640 2 persons, 1 bowl, 85.2ms
+0: 480x640 2 persons, 1 bowl, 77.8ms
+0: 480x640 1 person, 1 bowl, 80.3ms
+0: 480x640 1 person, 1 bowl, 67.7ms
+0: 480x640 1 person, 1 bowl, 77.7ms
+0: 480x640 1 person, 1 bowl, 85.7ms
+0: 480x640 1 person, 1 bowl, 90.0ms
+0: 480x640 1 person, 1 bowl, 80.0ms
+0: 480x640 2 persons, 1 bowl, 69.5ms
+0: 480x640 1 person, 1 bowl, 98.2ms
+0: 480x640 1 person, 1 bowl, 104.3ms
+0: 480x640 1 person, 1 bowl, 94.6ms
+0: 480x640 1 person, 1 bowl, 89.7ms
+0: 480x640 2 persons, 1 bowl, 106.2ms
+0: 480x640 1 person, 1 bowl, 82.5ms
+0: 480x640 2 persons, 1 bowl, 91.8ms
+0: 480x640 2 persons, 1 bowl, 80.0ms
+0: 480x640 2 persons, 1 bowl, 80.6ms
+0: 480x640 2 persons, 1 bowl, 75.4ms
+0: 480x640 2 persons, 1 bowl, 77.0ms
+0: 480x640 2 persons, 1 bowl, 90.2ms
+0: 480x640 2 persons, 1 bowl, 65.9ms
+0: 480x640 2 persons, 1 bowl, 67.0ms
+0: 480x640 2 persons, 1 bowl, 59.6ms
+0: 480x640 2 persons, 1 bowl, 69.1ms
+0: 480x640 2 persons, 1 bowl, 86.5ms
+0: 480x640 2 persons, 1 bowl, 87.3ms
+0: 480x640 2 persons, 1 bowl, 71.5ms
+0: 480x640 2 persons, 1 bowl, 78.1ms
+0: 480x640 2 persons, 1 bowl, 69.4ms
+0: 480x640 2 persons, 1 bowl, 86.2ms
+0: 480x640 2 persons, 1 bowl, 68.4ms
+0: 480x640 2 persons, 1 bowl, 76.5ms
+0: 480x640 2 persons, 1 bowl, 70.9ms
+0: 480x640 2 persons, 1 bowl, 60.3ms
+0: 480x640 2 persons, 1 bowl, 86.6ms
+0: 480x640 2 persons, 1 bowl, 80.0ms
+0: 480x640 2 persons, 1 bowl, 79.0ms
+0: 480x640 2 persons, 1 bowl, 68.9ms
+0: 480x640 2 persons, 1 bowl, 76.7ms
+0: 480x640 2 persons, 1 bowl, 75.8ms
+0: 480x640 2 persons, 1 bowl, 70.6ms
+0: 480x640 2 persons, 1 bowl, 57.6ms
+0: 480x640 2 persons, 1 bowl, 83.7ms
+0: 480x640 2 persons, 1 bowl, 65.9ms
+0: 480x640 2 persons, 1 bowl, 91.1ms
+0: 480x640 2 persons, 1 bowl, 112.0ms
+0: 480x640 2 persons, 1 bowl, 73.3ms
+0: 480x640 2 persons, 1 bowl, 83.4ms
+0: 480x640 2 persons, 1 bowl, 72.5ms
+0: 480x640 2 persons, 1 bowl, 79.4ms
+0: 480x640 2 persons, 1 bowl, 72.3ms
+0: 480x640 2 persons, 1 bowl, 67.7ms
+0: 480x640 2 persons, 1 bowl, 76.7ms
+0: 480x640 2 persons, 1 bowl, 72.4ms
+0: 480x640 2 persons, 1 bowl, 88.8ms
+0: 480x640 2 persons, 1 bowl, 71.8ms
+0: 480x640 2 persons, 1 bowl, 75.9ms
+0: 480x640 2 persons, 1 bowl, 87.5ms
+0: 480x640 2 persons, 1 bowl, 56.2ms
+0: 480x640 2 persons, 1 bowl, 70.3ms
+0: 480x640 2 persons, 1 bowl, 77.6ms
+0: 480x640 2 persons, 1 bowl, 69.6ms
+0: 480x640 2 persons, 1 bowl, 85.5ms
+0: 480x640 2 persons, 1 bowl, 74.1ms
+0: 480x640 2 persons, 1 bowl, 71.3ms
+0: 480x640 2 persons, 1 bowl, 70.2ms
+0: 480x640 2 persons, 1 bowl, 80.1ms
+0: 480x640 2 persons, 1 bowl, 78.9ms
+0: 480x640 2 persons, 1 bowl, 73.0ms
+0: 480x640 1 person, 1 bowl, 1 laptop, 82.4ms
+0: 480x640 2 persons, 1 bowl, 1 laptop, 57.4ms
+0: 480x640 2 persons, 1 bowl, 71.8ms
+0: 480x640 2 persons, 1 bowl, 80.3ms
+0: 480x640 1 person, 1 bowl, 66.9ms
+0: 480x640 2 persons, 1 bowl, 72.1ms
+0: 480x640 2 persons, 1 bowl, 79.2ms
+0: 480x640 2 persons, 1 bowl, 71.4ms
+0: 480x640 1 person, 1 bowl, 1 refrigerator, 88.4ms
+0: 480x640 2 persons, 1 bowl, 1 refrigerator, 73.7ms
+0: 480x640 1 person, 1 bowl, 1 refrigerator, 64.1ms
+0: 480x640 1 person, 1 cat, 1 bowl, 74.3ms
+0: 480x640 2 persons, 1 bowl, 65.7ms
+0: 480x640 1 person, 1 bowl, 85.1ms
+0: 480x640 1 person, 1 bowl, 76.4ms
+0: 480x640 1 person, 1 bowl, 76.0ms
+0: 480x640 1 person, 1 cat, 1 knife, 1 bowl, 82.9ms
+0: 480x640 2 persons, 1 knife, 1 bowl, 61.9ms
+0: 480x640 1 person, 1 bowl, 1 refrigerator, 106.5ms
+0: 480x640 1 person, 1 bowl, 85.6ms
+0: 480x640 1 person, 1 bowl, 91.5ms
+0: 480x640 1 person, 1 bowl, 67.0ms
+0: 480x640 1 person, 1 cat, 1 bowl, 87.4ms
+0: 480x640 1 person, 1 bowl, 101.1ms
+0: 480x640 1 person, 1 bowl, 100.4ms
+0: 480x640 1 person, 1 cat, 1 bowl, 97.9ms
+[ChangeDetection] frames=100 raw=12 sent=2 suppressed=83.3%
+0: 480x640 1 person, 1 bowl, 1 refrigerator, 64.0ms
+0: 480x640 1 person, 1 bowl, 87.7ms
+0: 480x640 1 person, 1 bowl, 1 refrigerator, 82.8ms
+0: 480x640 1 person, 1 bowl, 73.6ms
+0: 480x640 1 person, 1 cat, 1 knife, 1 bowl, 74.7ms
+0: 480x640 1 person, 1 bowl, 65.6ms
+0: 480x640 1 person, 1 cat, 1 knife, 1 bowl, 89.2ms
+0: 480x640 1 person, 1 bowl, 83.5ms
+0: 480x640 1 person, 1 bowl, 87.8ms
+0: 480x640 1 person, 1 bowl, 77.5ms
+0: 480x640 1 person, 1 bowl, 1 refrigerator, 79.9ms
+0: 480x640 1 person, 1 bowl, 1 refrigerator, 109.3ms
+0: 480x640 1 person, 1 bowl, 1 refrigerator, 73.8ms
+0: 480x640 1 person, 1 bowl, 1 refrigerator, 69.1ms
+0: 480x640 1 person, 1 bowl, 1 refrigerator, 70.0ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 refrigerator, 86.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 1 refrigerator, 77.5ms
+0: 480x640 2 persons, 1 bowl, 1 dining table, 1 cell phone, 57.4ms
+0: 480x640 1 person, 1 cat, 1 bowl, 1 dining table, 1 refrigerator, 88.0ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 refrigerator, 67.3ms
+0: 480x640 1 person, 1 bowl, 93.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 75.5ms
+0: 480x640 2 persons, 1 bowl, 1 cell phone, 69.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 87.8ms
+0: 480x640 1 person, 1 bowl, 66.2ms
+0: 480x640 1 person, 1 bowl, 62.8ms
+0: 480x640 1 person, 1 bowl, 85.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 68.4ms
+0: 480x640 2 persons, 1 bowl, 64.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 82.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 64.1ms
+0: 480x640 1 person, 1 bowl, 76.6ms
+0: 480x640 1 person, 1 knife, 1 bowl, 83.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 83.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 69.9ms
+0: 480x640 1 person, 1 bowl, 64.5ms
+0: 480x640 1 person, 1 bowl, 82.8ms
+0: 480x640 1 person, 1 bowl, 59.4ms
+0: 480x640 1 person, 1 bowl, 67.0ms
+0: 480x640 2 persons, 1 bowl, 80.4ms
+0: 480x640 1 person, 1 bowl, 65.2ms
+0: 480x640 1 person, 1 bowl, 80.4ms
+0: 480x640 1 person, 1 bowl, 81.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 69.0ms
+0: 480x640 1 person, 1 bowl, 89.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 62.2ms
+0: 480x640 2 persons, 1 bowl, 1 cell phone, 71.9ms
+0: 480x640 2 persons, 1 bowl, 64.5ms
+0: 480x640 1 person, 1 bowl, 62.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 84.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 77.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 63.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 74.0ms
+0: 480x640 1 person, 1 bowl, 68.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 73.4ms
+0: 480x640 1 person, 1 bowl, 81.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 56.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 68.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 70.6ms
+0: 480x640 1 person, 1 bowl, 65.1ms
+0: 480x640 1 person, 1 bowl, 68.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 70.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 73.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 73.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 95.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 72.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 82.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 72.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 62.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 109.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 108.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 86.3ms
+[ChangeDetection] 201 cell phone | cell phone 0.55
+0: 480x640 1 person, 1 bowl, 1 cell phone, 106.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 99.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 99.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 98.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 88.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 106.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 91.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 112.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 94.7ms
+0: 480x640 1 person, 1 bowl, 2 cell phones, 98.6ms
+0: 480x640 1 person, 1 bowl, 2 cell phones, 91.6ms
+0: 480x640 1 person, 1 bowl, 2 cell phones, 103.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 2 cell phones, 84.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 104.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 92.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 101.7ms
+0: 480x640 1 person, 1 bowl, 88.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 96.8ms
+0: 480x640 1 person, 1 bowl, 82.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 83.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 79.5ms
+0: 480x640 1 person, 1 bowl, 75.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 91.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 68.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 78.1ms
+[ChangeDetection] frames=200 raw=40 sent=3 suppressed=92.5%
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 65.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 88.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 83.6ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 80.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 81.9ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 71.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 93.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 69.6ms
+0: 480x640 1 person, 1 bowl, 85.3ms
+0: 480x640 1 person, 1 bowl, 78.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 77.1ms
+0: 480x640 1 person, 1 bowl, 93.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 78.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 66.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 64.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 95.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 75.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 92.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 84.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 66.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 75.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 74.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 57.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 67.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 72.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 80.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 69.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 64.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 75.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 69.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 78.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 83.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 91.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 75.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 96.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.6ms
+0: 480x640 1 person, 1 bowl, 86.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 79.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 66.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 96.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 82.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 81.6ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 90.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 69.5ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 laptop, 1 cell phone, 92.1ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 107.8ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 103.9ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 laptop, 1 cell phone, 98.8ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 laptop, 1 cell phone, 86.9ms
+0: 480x640 1 person, 1 bowl, 1 laptop, 1 cell phone, 91.0ms
+0: 480x640 1 person, 1 knife, 1 bowl, 1 cell phone, 78.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 67.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 76.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 59.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 80.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 70.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 77.3ms
+0: 480x640 1 person, 1 knife, 1 bowl, 87.8ms
+0: 480x640 1 person, 1 knife, 1 bowl, 1 cell phone, 67.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 59.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 71.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 75.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 66.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 69.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 93.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 59.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 79.8ms
+0: 480x640 1 person, 1 bowl, 62.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 91.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 72.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 68.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 71.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 74.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 78.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 96.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 94.6ms
+0: 480x640 1 person, 1 bowl, 91.3ms
+0: 480x640 1 person, 1 bowl, 78.0ms
+0: 480x640 1 person, 1 bowl, 75.5ms
+0: 480x640 1 person, 1 bowl, 83.4ms
+0: 480x640 1 person, 1 bowl, 73.3ms
+0: 480x640 1 person, 1 bowl, 64.4ms
+0: 480x640 1 person, 1 bowl, 82.3ms
+0: 480x640 1 person, 1 bowl, 68.9ms
+0: 480x640 1 person, 1 bowl, 87.2ms
+0: 480x640 1 person, 1 bowl, 79.0ms
+0: 480x640 1 person, 1 bowl, 78.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 74.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 72.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 84.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 67.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 61.2ms
+[ChangeDetection] frames=300 raw=54 sent=3 suppressed=94.4%
+0: 480x640 1 person, 1 bowl, 1 cell phone, 77.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 71.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 71.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 82.7ms
+0: 480x640 1 person, 1 bowl, 71.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 78.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 65.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 91.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 80.7ms
+[ChangeDetection] vanish cell phone
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 77.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 71.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 113.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 107.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 69.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 95.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 81.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 94.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 77.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 71.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 98.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 99.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 70.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.1ms
+0: 480x640 1 person, 1 bowl, 81.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 86.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 94.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 86.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 98.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 96.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 82.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 88.9ms
+0: 480x640 1 person, 1 bowl, 89.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 112.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 80.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 93.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 102.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 85.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 73.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 88.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 76.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 99.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 79.9ms
+0: 480x640 1 person, 1 bowl, 86.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 104.9ms
+0: 480x640 1 person, 1 bowl, 85.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 88.8ms
+0: 480x640 1 person, 1 bowl, 80.0ms
+0: 480x640 1 person, 1 bowl, 99.1ms
+0: 480x640 1 person, 1 bowl, 72.9ms
+0: 480x640 1 person, 1 bowl, 81.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 83.8ms
+0: 480x640 1 person, 1 bowl, 79.8ms
+0: 480x640 1 person, 1 bowl, 97.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.7ms
+0: 480x640 1 person, 1 bowl, 83.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 70.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 91.0ms
+0: 480x640 1 person, 1 bowl, 87.5ms
+0: 480x640 1 person, 1 bowl, 95.6ms
+0: 480x640 1 person, 1 bowl, 80.0ms
+0: 480x640 1 person, 1 bowl, 93.5ms
+0: 480x640 1 person, 1 bowl, 103.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 97.7ms
+0: 480x640 1 person, 1 bowl, 78.4ms
+0: 480x640 1 person, 1 bowl, 93.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 70.5ms
+0: 480x640 1 person, 1 bowl, 87.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 80.9ms
+0: 480x640 1 person, 1 bowl, 79.2ms
+0: 480x640 1 person, 1 bowl, 94.7ms
+0: 480x640 1 person, 1 bowl, 83.0ms
+0: 480x640 1 person, 1 bowl, 103.9ms
+0: 480x640 1 person, 1 bowl, 89.0ms
+0: 480x640 1 person, 1 bowl, 99.2ms
+0: 480x640 1 person, 1 bowl, 91.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 112.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 93.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 94.3ms
+0: 480x640 1 person, 1 bowl, 109.5ms
+0: 480x640 1 person, 1 bowl, 116.5ms
+0: 480x640 1 person, 1 bowl, 92.8ms
+0: 480x640 1 person, 1 bowl, 119.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 107.1ms
+0: 480x640 1 person, 1 bowl, 83.0ms
+0: 480x640 1 person, 1 bowl, 100.5ms
+0: 480x640 1 person, 1 bowl, 79.2ms
+0: 480x640 1 person, 1 bowl, 74.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 85.8ms
+0: 480x640 1 person, 1 bowl, 94.0ms
+0: 480x640 1 person, 1 bowl, 125.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 92.0ms
+[ChangeDetection] frames=400 raw=69 sent=3 suppressed=95.7%
+0: 480x640 1 person, 1 bowl, 1 cell phone, 93.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 86.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 76.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 93.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 80.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 94.6ms
+0: 480x640 1 person, 1 bowl, 100.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 83.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 87.5ms
+0: 480x640 1 person, 1 bowl, 2 cell phones, 79.1ms
+0: 480x640 1 person, 1 bowl, 2 cell phones, 78.9ms
+0: 480x640 1 person, 1 bowl, 2 cell phones, 80.4ms
+0: 480x640 1 person, 1 bowl, 2 cell phones, 91.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 98.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 93.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 66.1ms
+0: 480x640 1 person, 1 bowl, 90.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 104.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 92.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 84.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 72.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 95.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 67.5ms
+0: 480x640 1 person, 1 bowl, 65.0ms
+0: 480x640 1 person, 1 bowl, 78.8ms
+0: 480x640 1 person, 1 bowl, 85.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 108.8ms
+0: 480x640 1 person, 1 bowl, 79.0ms
+0: 480x640 1 person, 1 bowl, 88.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 86.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 99.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 113.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 86.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 101.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 116.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 88.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 103.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 85.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 95.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 102.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 77.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 117.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 97.5ms
+0: 480x640 1 person, 1 bowl, 107.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 83.8ms
+0: 480x640 1 person, 1 bowl, 88.9ms
+0: 480x640 1 person, 1 bowl, 92.1ms
+0: 480x640 1 person, 1 bowl, 95.7ms
+0: 480x640 1 person, 1 bowl, 93.3ms
+0: 480x640 1 person, 1 bowl, 110.2ms
+0: 480x640 1 person, 1 bowl, 96.6ms
+0: 480x640 1 person, 1 bowl, 105.1ms
+0: 480x640 1 person, 1 bowl, 102.4ms
+0: 480x640 1 person, 1 bowl, 103.1ms
+0: 480x640 1 person, 1 bowl, 93.6ms
+0: 480x640 1 person, 1 bowl, 87.0ms
+0: 480x640 1 person, 1 bowl, 101.8ms
+0: 480x640 1 person, 1 bowl, 94.5ms
+0: 480x640 1 person, 1 bowl, 110.3ms
+0: 480x640 1 person, 1 bowl, 94.2ms
+0: 480x640 1 person, 1 bowl, 113.7ms
+0: 480x640 1 person, 1 bowl, 77.7ms
+0: 480x640 1 person, 1 bowl, 75.1ms
+0: 480x640 1 person, 1 bowl, 82.2ms
+0: 480x640 1 person, 1 bowl, 105.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 92.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 109.2ms
+0: 480x640 1 person, 1 bowl, 79.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 109.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 83.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 108.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 84.2ms
+0: 480x640 1 person, 1 bowl, 82.7ms
+0: 480x640 1 person, 1 bowl, 82.7ms
+0: 480x640 1 person, 1 bowl, 89.0ms
+0: 480x640 1 person, 1 bowl, 84.5ms
+0: 480x640 1 person, 1 bowl, 76.5ms
+0: 480x640 1 person, 1 bowl, 100.0ms
+0: 480x640 1 person, 1 bowl, 87.1ms
+0: 480x640 1 person, 1 bowl, 96.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 102.3ms
+0: 480x640 1 person, 1 bowl, 88.7ms
+0: 480x640 1 person, 1 bowl, 93.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 79.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 96.2ms
+0: 480x640 1 person, 1 bowl, 81.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 86.9ms
+0: 480x640 1 person, 1 bowl, 95.1ms
+0: 480x640 1 person, 1 bowl, 84.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 86.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 81.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 69.6ms
+0: 480x640 1 person, 1 bowl, 118.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 96.8ms
+0: 480x640 1 person, 1 bowl, 79.7ms
+[ChangeDetection] frames=500 raw=82 sent=3 suppressed=96.3%
+0: 480x640 1 person, 1 bowl, 1 cell phone, 84.8ms
+0: 480x640 1 person, 1 bowl, 94.5ms
+0: 480x640 1 person, 1 bowl, 106.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 79.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 85.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 84.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 74.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 86.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 98.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 77.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 96.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 82.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 88.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.8ms
+0: 480x640 1 person, 1 bowl, 91.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 88.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 94.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 87.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 82.3ms
+0: 480x640 1 person, 1 bowl, 91.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 76.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 91.5ms
+0: 480x640 1 person, 1 bowl, 76.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.8ms
+0: 480x640 1 person, 1 bowl, 75.9ms
+0: 480x640 1 person, 1 bowl, 77.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 75.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 87.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 78.3ms
+0: 480x640 1 person, 1 bowl, 80.3ms
+0: 480x640 1 person, 1 bowl, 83.3ms
+0: 480x640 1 person, 1 bowl, 78.1ms
+0: 480x640 1 person, 1 bowl, 88.1ms
+0: 480x640 1 person, 1 bowl, 91.9ms
+0: 480x640 1 person, 1 bowl, 97.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 85.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 81.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 80.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 80.7ms
+0: 480x640 1 person, 1 bowl, 95.6ms
+0: 480x640 1 person, 1 bowl, 72.8ms
+0: 480x640 1 person, 1 bowl, 99.4ms
+0: 480x640 1 person, 1 bowl, 103.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 108.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 99.8ms
+0: 480x640 1 person, 1 bowl, 83.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 84.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 66.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 86.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 77.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 84.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 106.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 110.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 74.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 76.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 82.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 91.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 103.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 82.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 77.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 91.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 98.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 87.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 85.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 112.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 106.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 142.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 121.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 132.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 132.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 106.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 113.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 108.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 115.2ms
+0: 480x640 1 person, 1 bowl, 86.2ms
+0: 480x640 1 person, 1 bowl, 116.7ms
+0: 480x640 1 person, 1 bowl, 107.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 125.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 114.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 102.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 91.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 106.0ms
+0: 480x640 1 person, 1 bowl, 123.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 102.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 113.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 116.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 118.9ms
+0: 480x640 1 person, 1 bowl, 1 laptop, 1 cell phone, 109.4ms
+0: 480x640 1 person, 1 bowl, 102.8ms
+0: 480x640 1 person, 1 bowl, 111.6ms
+0: 480x640 1 person, 1 bowl, 1 laptop, 116.6ms
+0: 480x640 1 person, 1 bowl, 1 laptop, 124.2ms
+0: 480x640 1 person, 1 bowl, 1 laptop, 112.2ms
+[ChangeDetection] frames=600 raw=94 sent=3 suppressed=96.8%
+0: 480x640 1 person, 1 bowl, 1 laptop, 123.2ms
+0: 480x640 1 person, 1 bowl, 1 laptop, 114.0ms
+0: 480x640 1 person, 1 bowl, 1 laptop, 105.7ms
+0: 480x640 1 person, 1 bowl, 118.0ms
+0: 480x640 1 person, 1 bowl, 121.3ms
+0: 480x640 1 person, 1 bowl, 102.9ms
+0: 480x640 1 person, 1 bowl, 111.0ms
+0: 480x640 1 person, 1 bowl, 101.4ms
+0: 480x640 1 person, 1 bowl, 119.5ms
+0: 480x640 1 person, 1 bowl, 111.2ms
+0: 480x640 1 person, 1 bowl, 109.9ms
+0: 480x640 1 person, 1 bowl, 106.0ms
+0: 480x640 1 person, 1 bowl, 106.7ms
+0: 480x640 1 person, 1 bowl, 101.7ms
+0: 480x640 1 person, 1 bowl, 111.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 98.4ms
+0: 480x640 1 person, 1 bowl, 108.2ms
+0: 480x640 1 person, 1 bowl, 110.6ms
+0: 480x640 1 person, 1 bowl, 101.3ms
+0: 480x640 1 person, 1 bowl, 114.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 107.4ms
+0: 480x640 1 person, 1 bowl, 106.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 107.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 105.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 94.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 115.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 107.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 111.7ms
+[ChangeDetection] 201 cell phone | cell phone 0.53
+0: 480x640 1 person, 1 bowl, 1 cell phone, 103.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 115.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 124.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 110.5ms
+0: 480x640 1 person, 1 bowl, 116.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 112.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 114.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 107.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 103.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 120.4ms
+0: 480x640 1 person, 1 bowl, 103.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 110.5ms
+0: 480x640 1 person, 1 bowl, 105.7ms
+0: 480x640 1 person, 1 bowl, 111.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 109.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 106.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 99.9ms
+[ChangeDetection] vanish cell phone
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 113.9ms
+0: 480x640 1 person, 1 bowl, 104.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 101.2ms
+0: 480x640 1 person, 1 bowl, 108.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 101.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 103.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 109.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 97.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 97.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 101.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 102.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 99.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 119.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 117.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 127.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 112.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 115.9ms
+[ChangeDetection] skip cell phone (cooldown 4.9s left)
+0: 480x640 1 person, 1 bowl, 1 cell phone, 101.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 112.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 110.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 101.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 102.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 109.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 95.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 119.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 106.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 101.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 114.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 106.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 109.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 103.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 109.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 109.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 94.1ms
+0: 480x640 1 person, 1 bowl, 95.0ms
+0: 480x640 1 person, 1 bowl, 122.1ms
+0: 480x640 1 person, 1 bowl, 105.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 101.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 119.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 108.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 85.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 102.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 95.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 106.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 104.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 113.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 112.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 123.0ms
+[ChangeDetection] frames=700 raw=105 sent=4 suppressed=96.2%
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 109.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 104.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 124.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 103.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 118.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 103.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 104.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 119.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 110.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 116.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 117.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 99.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 107.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 116.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 113.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 101.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 117.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 113.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 119.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 114.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 114.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 97.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 91.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 113.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 98.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 101.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 107.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 127.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 116.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 109.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 108.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 108.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 116.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 96.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 112.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 106.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.3ms
+0: 480x640 1 person, 1 bowl, 124.1ms
+0: 480x640 1 person, 1 bowl, 101.7ms
+0: 480x640 1 person, 1 bowl, 117.8ms
+0: 480x640 1 person, 1 bowl, 103.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 121.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 120.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 98.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 115.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 94.9ms
+0: 480x640 1 person, 1 bowl, 95.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 108.9ms
+0: 480x640 1 person, 1 bowl, 115.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 103.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 99.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 110.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 103.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.6ms
+0: 480x640 1 person, 1 bowl, 101.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 119.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 107.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 120.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 107.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 113.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 106.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 115.0ms
+0: 480x640 1 person, 1 bowl, 122.8ms
+0: 480x640 1 person, 1 bowl, 109.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 103.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 106.9ms
+0: 480x640 1 person, 1 bowl, 105.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 125.6ms
+0: 480x640 1 person, 1 bowl, 135.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 112.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 125.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 116.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 106.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 112.3ms
+0: 480x640 1 person, 1 bowl, 106.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 99.7ms
+0: 480x640 1 person, 1 bowl, 108.4ms
+0: 480x640 1 person, 1 bowl, 95.3ms
+0: 480x640 1 person, 1 bowl, 115.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 108.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 123.6ms
+0: 480x640 1 person, 1 bowl, 125.9ms
+0: 480x640 1 person, 1 bowl, 102.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 107.4ms
+0: 480x640 1 person, 1 bowl, 94.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 118.6ms
+0: 480x640 1 person, 1 bowl, 100.4ms
+0: 480x640 1 person, 1 bowl, 105.0ms
+0: 480x640 1 person, 1 bowl, 105.2ms
+0: 480x640 1 person, 1 bowl, 127.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 101.8ms
+[ChangeDetection] frames=800 raw=117 sent=4 suppressed=96.6%
+0: 480x640 1 person, 1 bowl, 107.0ms
+0: 480x640 1 person, 1 bowl, 102.3ms
+0: 480x640 1 person, 1 bowl, 128.6ms
+0: 480x640 1 person, 1 bowl, 103.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 94.9ms
+0: 480x640 1 person, 1 bowl, 107.1ms
+0: 480x640 1 person, 1 bowl, 110.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 120.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 114.6ms
+0: 480x640 1 person, 1 bowl, 110.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 112.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 107.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 106.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 114.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 114.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 102.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 110.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 108.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 127.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 104.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 115.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 115.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 97.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 123.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 117.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 118.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 102.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 112.5ms
+[ChangeDetection] vanish cell phone
+0: 480x640 1 person, 1 bowl, 1 cell phone, 104.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 121.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 101.5ms
+0: 480x640 1 person, 1 bowl, 118.1ms
+0: 480x640 1 person, 1 bowl, 119.2ms
+0: 480x640 1 person, 1 bowl, 118.9ms
+0: 480x640 1 person, 1 bowl, 103.1ms
+0: 480x640 1 person, 1 bowl, 108.7ms
+0: 480x640 1 person, 1 bowl, 115.6ms
+0: 480x640 1 person, 1 bowl, 104.6ms
+0: 480x640 1 person, 1 bowl, 123.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 117.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 112.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 118.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.5ms
+[ChangeDetection] 201 cell phone | cell phone 0.59
+0: 480x640 1 person, 1 bowl, 1 cell phone, 126.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 112.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 96.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 108.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 115.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 98.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 115.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 103.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 107.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 101.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 101.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 125.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 124.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 116.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 114.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 110.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 93.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 96.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 103.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 123.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 108.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 104.1ms
+0: 480x640 1 person, 1 bowl, 94.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.6ms
+0: 480x640 1 person, 1 bowl, 103.7ms
+0: 480x640 1 person, 1 bowl, 104.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 119.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 107.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 119.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 104.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 102.6ms
+0: 480x640 1 person, 1 bowl, 107.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 114.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 110.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 120.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 102.6ms
+[ChangeDetection] vanish cell phone
+0: 480x640 1 person, 1 bowl, 94.4ms
+0: 480x640 1 person, 1 bowl, 75.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 88.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 68.1ms
+0: 480x640 1 person, 1 bowl, 107.9ms
+0: 480x640 1 person, 1 bowl, 107.6ms
+0: 480x640 1 person, 1 bowl, 108.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 93.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 97.4ms
+[ChangeDetection] frames=900 raw=126 sent=5 suppressed=96.0%
+0: 480x640 1 person, 1 bowl, 109.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.9ms
+0: 480x640 1 person, 1 bowl, 103.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 114.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 96.0ms
+0: 480x640 1 person, 1 bowl, 128.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 75.4ms
+0: 480x640 1 person, 1 bowl, 78.4ms
+0: 480x640 1 person, 1 bowl, 73.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 77.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 82.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 91.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 96.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 75.9ms
+0: 480x640 1 person, 1 bowl, 97.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 82.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 75.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 71.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 76.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 93.0ms
+0: 480x640 1 person, 1 bowl, 101.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 74.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 72.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 99.3ms
+0: 480x640 1 person, 1 bowl, 75.8ms
+0: 480x640 1 person, 1 bowl, 97.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 85.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 86.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 83.2ms
+0: 480x640 1 person, 1 bowl, 87.3ms
+0: 480x640 1 person, 1 bowl, 86.4ms
+0: 480x640 1 person, 1 bowl, 75.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 85.3ms
+0: 480x640 1 person, 1 bowl, 81.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 84.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 78.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 82.3ms
+0: 480x640 1 person, 1 bowl, 93.3ms
+0: 480x640 1 person, 1 bowl, 73.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.4ms
+0: 480x640 1 person, 1 bowl, 80.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 83.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 95.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 93.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 80.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 86.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 91.0ms
+0: 480x640 1 person, 1 bowl, 74.2ms
+0: 480x640 1 person, 1 bowl, 100.4ms
+0: 480x640 1 person, 1 bowl, 76.2ms
+0: 480x640 1 person, 1 bowl, 83.8ms
+0: 480x640 1 person, 1 bowl, 83.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 72.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.0ms
+0: 480x640 1 person, 1 bowl, 72.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 87.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 93.5ms
+0: 480x640 1 person, 1 bowl, 89.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 85.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 83.6ms
+0: 480x640 1 person, 1 bowl, 83.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 93.5ms
+0: 480x640 1 person, 1 bowl, 103.9ms
+0: 480x640 1 person, 1 bowl, 108.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 86.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 101.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 92.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 95.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 80.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 97.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 82.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 96.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 83.5ms
+0: 480x640 1 person, 1 bowl, 84.5ms
+0: 480x640 1 person, 1 bowl, 84.2ms
+0: 480x640 1 person, 1 bowl, 84.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 95.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 83.2ms
+0: 480x640 1 person, 1 bowl, 105.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 84.3ms
+0: 480x640 1 person, 1 bowl, 87.3ms
+0: 480x640 1 person, 1 bowl, 82.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 84.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 86.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 79.3ms
+0: 480x640 1 person, 1 knife, 1 bowl, 1 cell phone, 99.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 104.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 80.2ms
+[ChangeDetection] 201 cell phone | cell phone 0.70
+0: 480x640 1 person, 1 bowl, 1 cell phone, 88.8ms
+0: 480x640 1 person, 1 bottle, 1 bowl, 1 cell phone, 80.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 82.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 75.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 67.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 81.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 83.4ms
+[ChangeDetection] frames=1000 raw=147 sent=6 suppressed=95.9%
+0: 480x640 1 person, 1 bowl, 1 cell phone, 91.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 86.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 79.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 97.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 97.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 76.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 102.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 76.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 78.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 79.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 82.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 80.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 75.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 74.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 94.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 92.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 81.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 103.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 91.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 107.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 81.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 91.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 86.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 81.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 87.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 82.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 96.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 87.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 88.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 81.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 84.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 87.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 107.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 95.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 112.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 73.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 75.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 85.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 82.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 87.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 80.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 78.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 88.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 77.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 76.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 81.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 83.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 103.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 77.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 97.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 95.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 72.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 85.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 98.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 83.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 106.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 91.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 76.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 87.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 73.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 99.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 118.4ms
+0: 480x640 1 person, 1 bowl, 1 scissors, 102.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 108.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 79.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 115.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 83.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 92.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 74.6ms
+0: 480x640 1 person, 1 bowl, 79.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 70.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 120.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 96.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 88.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 106.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 96.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 88.6ms
+0: 480x640 1 person, 1 bowl, 114.2ms
+0: 480x640 1 person, 1 bowl, 92.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 93.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.3ms
+0: 480x640 1 person, 1 bowl, 102.2ms
+0: 480x640 1 person, 1 bowl, 78.7ms
+0: 480x640 1 person, 1 bowl, 95.5ms
+0: 480x640 1 person, 1 bowl, 74.1ms
+[ChangeDetection] frames=1100 raw=151 sent=6 suppressed=96.0%
+0: 480x640 1 person, 1 bowl, 92.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 73.0ms
+0: 480x640 1 person, 1 bowl, 73.8ms
+0: 480x640 1 person, 1 bowl, 96.4ms
+0: 480x640 1 person, 1 bowl, 75.9ms
+0: 480x640 1 person, 1 bowl, 103.7ms
+0: 480x640 1 person, 1 bowl, 85.0ms
+0: 480x640 1 person, 1 bowl, 101.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 75.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 86.6ms
+[ChangeDetection] vanish cell phone
+0: 480x640 1 person, 1 bowl, 92.4ms
+0: 480x640 1 person, 1 bowl, 77.5ms
+0: 480x640 1 person, 1 bowl, 85.9ms
+0: 480x640 1 person, 1 bowl, 79.2ms
+0: 480x640 1 person, 1 bowl, 110.9ms
+0: 480x640 1 person, 1 bowl, 79.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 92.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.3ms
+0: 480x640 1 person, 1 bowl, 93.5ms
+0: 480x640 1 person, 1 bowl, 79.2ms
+0: 480x640 1 person, 1 bowl, 68.3ms
+0: 480x640 1 person, 1 bowl, 105.0ms
+0: 480x640 1 person, 1 bowl, 88.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 110.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 91.2ms
+0: 480x640 1 person, 1 bowl, 93.1ms
+0: 480x640 1 person, 1 bowl, 83.5ms
+0: 480x640 1 person, 1 bowl, 102.7ms
+0: 480x640 1 person, 1 bowl, 82.9ms
+0: 480x640 1 person, 1 bowl, 86.1ms
+0: 480x640 1 person, 1 bowl, 84.4ms
+0: 480x640 1 person, 1 bowl, 80.0ms
+0: 480x640 1 person, 1 bowl, 67.7ms
+0: 480x640 1 person, 1 bowl, 89.6ms
+0: 480x640 1 person, 1 bowl, 84.7ms
+0: 480x640 1 person, 1 bowl, 67.9ms
+0: 480x640 1 person, 1 bowl, 79.0ms
+0: 480x640 1 person, 1 bowl, 104.1ms
+0: 480x640 1 person, 1 bowl, 82.2ms
+0: 480x640 1 person, 1 bowl, 104.0ms
+0: 480x640 1 person, 1 bowl, 88.9ms
+0: 480x640 1 person, 1 bowl, 71.4ms
+0: 480x640 1 person, 1 bowl, 80.5ms
+0: 480x640 1 person, 1 bowl, 76.0ms
+0: 480x640 1 person, 1 bowl, 95.1ms
+0: 480x640 1 person, 1 bowl, 78.5ms
+0: 480x640 1 person, 1 bowl, 122.5ms
+0: 480x640 1 person, 1 bowl, 76.0ms
+0: 480x640 1 person, 1 bowl, 77.2ms
+0: 480x640 1 person, 1 bowl, 82.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 71.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 98.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 95.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 70.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 86.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 78.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 78.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 84.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 80.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 99.2ms
+0: 480x640 1 person, 1 bowl, 86.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 75.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 85.3ms
+0: 480x640 1 person, 1 bowl, 91.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 94.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 98.5ms
+0: 480x640 1 person, 1 car, 1 bowl, 81.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 79.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 74.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 76.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 97.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 79.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 92.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 75.3ms
+[ChangeDetection] 201 cell phone | cell phone 0.69
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 81.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 118.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 112.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 89.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 90.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 88.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 75.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 86.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 103.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 93.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 79.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 94.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 71.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 93.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 91.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 75.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 92.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 85.5ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 81.5ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 83.5ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 102.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 68.2ms
+[ChangeDetection] frames=1200 raw=167 sent=7 suppressed=95.8%
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 86.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 89.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 106.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 86.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 92.5ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 95.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 76.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 72.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 88.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 106.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 98.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 95.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 82.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 91.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 82.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 80.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 91.5ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 79.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 99.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 85.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 103.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 85.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 81.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 95.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 73.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 90.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 81.5ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 108.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 75.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 89.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 73.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 73.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 85.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 75.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 87.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 82.5ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 88.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 82.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 71.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 124.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 81.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 91.5ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 90.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 99.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 98.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 96.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 77.5ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 81.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 85.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 83.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 70.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 74.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 100.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 77.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 98.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 77.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 79.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 84.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 90.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 113.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 108.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 109.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 88.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 76.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 77.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 82.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 83.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 91.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 86.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 77.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 112.3ms
+0: 480x640 1 person, 1 bowl, 78.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 100.7ms
+[ChangeDetection] vanish cell phone
+0: 480x640 1 person, 1 bowl, 75.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 117.2ms
+0: 480x640 1 person, 1 bowl, 104.1ms
+0: 480x640 1 person, 1 bowl, 119.7ms
+0: 480x640 1 person, 1 bowl, 101.0ms
+0: 480x640 1 person, 1 bowl, 126.4ms
+0: 480x640 1 person, 1 bowl, 95.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 114.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 93.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 88.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 83.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 86.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 81.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 133.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 121.5ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 103.4ms
+[ChangeDetection] 201 cell phone | cell phone 0.69
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 113.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 123.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 111.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 103.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 116.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 99.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 98.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 102.3ms
+[ChangeDetection] frames=1300 raw=174 sent=8 suppressed=95.4%
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 108.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 98.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 93.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 91.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 112.5ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 113.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 92.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 88.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 106.3ms
+0: 480x640 1 person, 1 bowl, 88.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 91.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 99.5ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 90.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 94.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 82.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 93.5ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 81.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 83.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 85.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 88.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 95.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 73.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 99.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 94.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 77.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 84.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 86.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 85.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 89.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 72.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 98.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 84.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 101.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 83.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 99.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 78.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 87.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 90.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 79.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 91.5ms
+0: 480x640 1 person, 1 car, 1 knife, 1 bowl, 81.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 91.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 70.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 91.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 115.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 109.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 96.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 85.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 103.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 103.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 98.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 86.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 106.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 84.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 97.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 78.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 79.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 82.5ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 84.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 97.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 79.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 101.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 117.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 120.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 88.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.8ms
+0: 480x640 1 person, 1 bowl, 72.6ms
+0: 480x640 1 person, 1 bowl, 88.6ms
+0: 480x640 1 person, 1 bowl, 72.6ms
+0: 480x640 1 person, 1 bowl, 68.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 102.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 99.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 92.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 67.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 84.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 87.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 93.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 79.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 81.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 106.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 77.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 98.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 91.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 92.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 83.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 117.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 99.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 104.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 99.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 93.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 88.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 79.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 94.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 69.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 77.7ms
+[ChangeDetection] frames=1400 raw=192 sent=8 suppressed=95.8%
+0: 480x640 1 person, 1 bowl, 1 cell phone, 87.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 97.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 95.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 88.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 69.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 92.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 86.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 110.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 88.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 108.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 78.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 101.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 70.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 74.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 73.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 75.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 80.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 99.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 98.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 103.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 71.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 82.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 76.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 91.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 69.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 87.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 93.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 81.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 87.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 83.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 84.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 97.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 87.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 98.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 84.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 86.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 81.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 96.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 101.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 80.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 75.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 88.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 86.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 81.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 76.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 88.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 77.9ms
+0: 480x640 1 person, 1 bowl, 85.4ms
+0: 480x640 1 person, 1 bowl, 95.8ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 79.3ms
+0: 480x640 1 person, 1 bowl, 1 refrigerator, 115.2ms
+0: 480x640 1 person, 1 bowl, 1 chair, 74.6ms
+0: 480x640 1 person, 1 bowl, 1 chair, 98.4ms
+0: 480x640 1 person, 1 bowl, 1 chair, 97.8ms
+[ChangeDetection] 201 chair | chair 0.68
+0: 480x640 1 person, 1 bowl, 1 chair, 108.0ms
+0: 480x640 1 person, 1 bowl, 1 chair, 100.5ms
+0: 480x640 1 person, 1 bowl, 1 chair, 82.3ms
+0: 480x640 1 person, 1 bowl, 1 chair, 80.1ms
+0: 480x640 1 person, 1 bowl, 1 chair, 94.0ms
+0: 480x640 1 person, 1 bowl, 1 chair, 84.5ms
+0: 480x640 1 person, 1 bowl, 1 chair, 101.3ms
+[ChangeDetection] vanish cell phone
+0: 480x640 1 person, 1 bowl, 1 chair, 81.4ms
+0: 480x640 1 person, 1 bowl, 1 chair, 95.0ms
+0: 480x640 1 person, 1 bowl, 1 chair, 85.5ms
+0: 480x640 1 person, 1 bowl, 1 chair, 82.2ms
+0: 480x640 1 person, 1 bowl, 1 chair, 87.6ms
+0: 480x640 1 person, 1 bowl, 1 chair, 88.0ms
+0: 480x640 1 person, 1 bowl, 1 chair, 99.7ms
+0: 480x640 1 person, 1 bowl, 1 chair, 82.7ms
+0: 480x640 1 person, 1 bowl, 1 chair, 92.4ms
+0: 480x640 1 person, 1 bowl, 1 chair, 97.9ms
+0: 480x640 1 person, 1 bowl, 1 chair, 93.7ms
+0: 480x640 1 person, 1 bowl, 1 chair, 104.2ms
+0: 480x640 1 person, 1 bowl, 1 chair, 112.2ms
+0: 480x640 1 person, 1 bowl, 1 chair, 83.1ms
+0: 480x640 1 person, 1 bowl, 1 chair, 89.4ms
+0: 480x640 1 person, 1 bowl, 1 chair, 80.4ms
+0: 480x640 1 person, 1 bowl, 1 chair, 82.8ms
+0: 480x640 1 person, 1 bowl, 1 chair, 112.7ms
+0: 480x640 1 person, 1 bowl, 1 chair, 80.7ms
+0: 480x640 1 person, 1 bowl, 1 chair, 94.5ms
+0: 480x640 1 person, 1 bowl, 1 chair, 76.5ms
+0: 480x640 1 person, 1 car, 1 bowl, 104.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 95.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 111.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 84.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 110.5ms
+[ChangeDetection] 201 cell phone | cell phone 0.74
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 76.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 119.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 106.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 101.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 77.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 90.5ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 72.8ms
+[ChangeDetection] frames=1500 raw=199 sent=10 suppressed=95.0%
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 92.1ms
+[ChangeDetection] vanish chair
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 76.7ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 83.9ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 77.5ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 89.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 97.6ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 84.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 91.0ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 82.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 89.7ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 79.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 99.6ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 96.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 79.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 97.1ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 88.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 90.3ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 82.6ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 95.6ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 80.9ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 94.5ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 90.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 80.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 95.2ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 84.0ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 91.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 75.5ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 67.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 85.9ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 84.8ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 100.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 102.7ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 102.0ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 103.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 73.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 104.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 79.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 71.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 1 scissors, 85.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 86.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 97.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 83.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 94.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 75.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 82.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 92.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 82.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 98.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 96.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 99.9ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 83.8ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 106.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 74.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 98.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 76.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 78.2ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 100.9ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 83.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 104.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 92.4ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 93.2ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 72.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 95.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 120.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 100.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 83.3ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 87.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 95.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 82.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 83.8ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 104.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 94.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 91.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 85.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 99.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 86.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 99.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 80.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 112.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 82.5ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 98.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 98.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 82.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 73.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 92.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 74.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 93.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 75.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 82.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 104.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 78.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 80.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 72.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 114.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 81.3ms
+[ChangeDetection] frames=1600 raw=231 sent=10 suppressed=95.7%
+0: 480x640 1 person, 1 bowl, 1 cell phone, 98.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 80.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 75.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 95.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 82.5ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 69.1ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 105.0ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 85.2ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 104.1ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 74.7ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 105.0ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 79.9ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 93.4ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 78.4ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 83.2ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 97.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 94.6ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 80.1ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 76.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 106.1ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 87.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 110.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 82.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 99.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 83.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 84.1ms
+[ChangeDetection] 201 car | car 0.55
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 79.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 114.4ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 76.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 96.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 remote, 70.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 82.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 92.1ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 117.8ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 90.6ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 74.8ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 88.1ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 84.9ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 83.4ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 103.6ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 84.5ms
+[ChangeDetection] vanish car
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 94.1ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 84.3ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 107.8ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 89.7ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 106.2ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 88.3ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 107.8ms
+[ChangeDetection] vanish cell phone
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 81.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.3ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 93.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 83.0ms
+0: 480x640 1 person, 1 bowl, 87.5ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 70.0ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 101.2ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 85.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 96.6ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 100.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 90.9ms
+0: 480x640 1 person, 1 bowl, 86.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 70.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 77.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 113.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 110.9ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 104.2ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 118.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 99.3ms
+[ChangeDetection] 201 cell phone | cell phone 0.51
+0: 480x640 1 person, 1 bowl, 1 cell phone, 81.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 82.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 82.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 91.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 108.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 68.7ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 89.7ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 72.7ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 79.9ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 80.3ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 70.2ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 99.9ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 83.9ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 115.9ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 87.4ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 88.5ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 82.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 73.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 110.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 90.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 127.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 93.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 113.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 103.4ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 105.3ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 74.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 119.0ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 103.9ms
+[ChangeDetection] frames=1700 raw=266 sent=12 suppressed=95.5%
+0: 480x640 1 person, 1 bowl, 1 cell phone, 108.7ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 98.2ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 99.3ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 92.0ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 90.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 82.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 85.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 93.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 85.0ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 100.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 86.3ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 91.3ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 97.1ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 95.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 76.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 83.4ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 80.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 75.1ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 91.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 101.5ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 109.5ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 102.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 93.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 76.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 88.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 80.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 68.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 96.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 78.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 85.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 72.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 112.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 84.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 84.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 94.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 86.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 76.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 99.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 98.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 77.8ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 95.9ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 80.2ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 87.0ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 80.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.7ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 76.6ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 82.2ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 110.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 84.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 99.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 75.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 95.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 81.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 88.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 77.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 73.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 95.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 79.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 80.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 67.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 98.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 78.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 103.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 81.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 99.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 92.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 99.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 91.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 96.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 79.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 127.8ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 84.2ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 96.2ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 84.2ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 85.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 103.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 88.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 84.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 76.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.8ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 99.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 98.5ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 80.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 109.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 113.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 98.1ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 82.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 108.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 84.7ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 69.5ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 79.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 90.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 106.5ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 84.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 92.3ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 79.9ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 96.7ms
+[ChangeDetection] frames=1800 raw=286 sent=12 suppressed=95.8%
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 83.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 93.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 82.9ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 79.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 102.8ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 121.0ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 111.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 109.5ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 108.6ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 73.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 82.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 84.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 109.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 74.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 87.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 82.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 75.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 71.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 108.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 94.7ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 89.6ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 87.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 76.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 108.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 96.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 96.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 85.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 112.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 94.0ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 103.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 105.5ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 108.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 82.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 91.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 83.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 89.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 84.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 79.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 89.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 89.6ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 86.5ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 81.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 97.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 74.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 90.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 86.2ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 78.7ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 115.4ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 75.9ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 84.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 76.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 87.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 85.8ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 79.0ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 91.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 76.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 87.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 99.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 81.5ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 92.9ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 82.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 85.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 84.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 87.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 82.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 74.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 79.5ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 75.9ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 106.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 87.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 91.5ms
+0: 480x640 1 person, 1 car, 1 knife, 1 bowl, 85.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 87.2ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 82.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 73.0ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 94.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 95.0ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 92.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 79.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 94.2ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 77.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 92.0ms
+0: 480x640 1 person, 1 bowl, 79.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 97.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 98.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 107.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 93.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 98.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 94.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 91.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 101.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 84.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 125.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 90.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 100.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 82.1ms
+[ChangeDetection] frames=1900 raw=328 sent=12 suppressed=96.3%
+0: 480x640 1 person, 1 bowl, 1 cell phone, 77.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 100.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 70.1ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 115.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 78.6ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 96.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 90.1ms
+0: 480x640 1 person, 1 car, 1 knife, 1 bowl, 1 cell phone, 92.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 73.4ms
+0: 480x640 1 person, 1 car, 1 knife, 1 bowl, 1 dining table, 1 cell phone, 123.5ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 114.4ms
+0: 480x640 1 person, 1 bowl, 96.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 74.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 92.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 102.5ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 100.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 76.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 76.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 106.8ms
+0: 480x640 1 person, 1 bowl, 77.1ms
+0: 480x640 1 person, 1 bowl, 84.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 70.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 96.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 96.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 94.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 84.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 85.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 79.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 78.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 99.1ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 78.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 87.9ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 86.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 109.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 82.7ms
+0: 480x640 1 person, 1 bowl, 68.2ms
+0: 480x640 1 person, 1 bowl, 104.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 74.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 99.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 86.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 83.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.0ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 89.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 88.5ms
+0: 480x640 1 person, 1 bowl, 76.7ms
+0: 480x640 1 person, 1 bowl, 89.1ms
+0: 480x640 1 person, 1 bowl, 81.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 103.4ms
+0: 480x640 1 person, 1 bowl, 105.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 92.5ms
+0: 480x640 1 person, 1 bowl, 88.4ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 72.9ms
+0: 480x640 1 person, 1 bowl, 110.5ms
+0: 480x640 1 person, 1 bowl, 79.6ms
+0: 480x640 1 person, 1 bowl, 96.0ms
+0: 480x640 1 person, 1 bowl, 62.9ms
+0: 480x640 1 person, 1 bowl, 77.2ms
+[ChangeDetection] vanish cell phone
+0: 480x640 1 person, 1 bowl, 89.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 76.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 93.2ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 78.1ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 84.7ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 77.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 91.1ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 79.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 95.2ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 79.4ms
+0: 480x640 1 person, 1 bowl, 94.5ms
+0: 480x640 1 person, 1 bowl, 68.6ms
+0: 480x640 1 person, 1 bowl, 83.7ms
+0: 480x640 1 person, 1 bowl, 79.1ms
+0: 480x640 1 person, 1 bowl, 112.5ms
+0: 480x640 1 person, 1 car, 1 bowl, 88.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 76.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 98.5ms
+0: 480x640 1 person, 1 bowl, 76.1ms
+0: 480x640 1 person, 1 bowl, 85.7ms
+0: 480x640 1 person, 1 bowl, 72.7ms
+0: 480x640 1 person, 1 bowl, 77.8ms
+0: 480x640 1 person, 1 bowl, 89.0ms
+0: 480x640 1 person, 1 bowl, 75.3ms
+0: 480x640 1 person, 1 bowl, 98.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 93.0ms
+0: 480x640 1 person, 1 bowl, 88.9ms
+0: 480x640 1 person, 1 bowl, 85.4ms
+0: 480x640 1 person, 1 bowl, 85.6ms
+0: 480x640 1 person, 1 bowl, 94.4ms
+0: 480x640 1 person, 1 bowl, 81.3ms
+0: 480x640 1 person, 1 bowl, 93.4ms
+0: 480x640 1 person, 1 bowl, 83.9ms
+0: 480x640 1 person, 1 bowl, 110.5ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 85.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 85.6ms
+0: 480x640 1 person, 1 bowl, 70.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 84.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 111.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 83.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 82.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 68.1ms
+[ChangeDetection] frames=2000 raw=363 sent=12 suppressed=96.7%
+0: 480x640 1 person, 1 car, 1 bowl, 79.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 96.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 80.0ms
+0: 480x640 1 person, 1 bowl, 84.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 90.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 79.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 75.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 82.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 72.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 108.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 93.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 94.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 77.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 92.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 80.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 67.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 82.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 85.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 120.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 86.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 84.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 101.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 77.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 99.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 81.6ms
+0: 480x640 1 person, 1 bowl, 86.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 105.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 102.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 91.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 93.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 122.6ms
+0: 480x640 1 person, 1 bowl, 122.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 109.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 118.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 119.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 128.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 122.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 115.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 122.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 123.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 113.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 127.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 126.6ms
+0: 480x640 1 person, 1 bottle, 1 bowl, 1 cell phone, 112.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 119.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 108.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 113.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 119.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 114.8ms
+0: 480x640 1 person, 1 bowl, 109.4ms
+0: 480x640 1 person, 1 bowl, 122.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 120.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 110.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 126.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 112.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 119.3ms
+[ChangeDetection] 201 cell phone | cell phone 0.61
+0: 480x640 1 person, 1 bowl, 1 cell phone, 125.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 115.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 101.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 93.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 98.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 103.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 101.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 115.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 117.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 112.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.7ms
+0: 480x640 1 person, 1 bowl, 109.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 116.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 126.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 115.3ms
+0: 480x640 1 person, 1 bowl, 114.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 118.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 115.8ms
+0: 480x640 1 person, 1 bowl, 121.5ms
+0: 480x640 1 person, 1 bowl, 116.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 117.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 114.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 121.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 132.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 123.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 104.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 112.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 123.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 103.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 122.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 108.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 121.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 106.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 117.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 124.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 121.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 118.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.1ms
+[ChangeDetection] frames=2100 raw=379 sent=13 suppressed=96.6%
+0: 480x640 1 person, 1 bowl, 1 cell phone, 122.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 107.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 106.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 123.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 108.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 110.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 125.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 109.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 118.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 98.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 108.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 112.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 109.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 110.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 113.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 106.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 116.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 115.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 108.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 98.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 112.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 106.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 108.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 119.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 116.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 112.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 115.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 107.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 110.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 102.6ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 120.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 117.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 119.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 95.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 117.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 96.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 109.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 108.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 106.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 120.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 102.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 110.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 110.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 107.4ms
+0: 480x640 1 person, 1 bowl, 120.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 104.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 116.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 101.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 118.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 123.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 112.2ms
+0: 480x640 1 person, 1 bowl, 112.4ms
+0: 480x640 1 person, 1 bowl, 114.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 124.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 117.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 116.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 104.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 119.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 113.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 115.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 114.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 124.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 114.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 113.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 110.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 123.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 114.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 112.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 111.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 108.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 119.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 119.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 115.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 104.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 112.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 122.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 118.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 114.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 121.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 121.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 125.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 127.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 121.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 114.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 118.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 123.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 126.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 127.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 122.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 126.0ms
+[ChangeDetection] frames=2200 raw=382 sent=13 suppressed=96.6%
+0: 480x640 1 person, 1 bowl, 1 cell phone, 110.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 123.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 127.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 119.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 121.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 117.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 120.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 121.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 126.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 125.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 117.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 117.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 124.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 130.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 127.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 119.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 127.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 118.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 124.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 112.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 119.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 120.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 129.6ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 122.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 101.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 116.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 98.9ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 109.4ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 103.5ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 122.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 99.6ms
+0: 480x640 1 person, 1 bowl, 114.9ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 97.9ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 109.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 109.5ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 107.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 74.7ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 100.4ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 80.1ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 91.8ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 85.8ms
+0: 480x640 1 person, 1 bowl, 101.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 93.6ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 83.9ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 71.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 97.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 80.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 91.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 70.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 1 refrigerator, 88.0ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 104.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 92.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 89.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 91.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 1 refrigerator, 103.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 92.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 80.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 95.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 93.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 112.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 73.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 1 refrigerator, 72.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 81.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 1 refrigerator, 85.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 102.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 80.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 94.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 81.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 103.2ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 79.4ms
+0: 480x640 1 person, 1 bowl, 67.5ms
+0: 480x640 1 person, 1 fork, 1 bowl, 79.1ms
+0: 480x640 1 person, 1 bowl, 90.7ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 92.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 68.0ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 91.2ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 82.7ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 86.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 1 refrigerator, 108.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 71.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 77.2ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 68.8ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 110.2ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 76.7ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 77.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 77.2ms
+0: 480x640 1 person, 1 bowl, 82.4ms
+0: 480x640 1 person, 1 knife, 1 bowl, 98.4ms
+0: 480x640 1 person, 1 bowl, 1 chair, 2 cell phones, 85.4ms
+0: 480x640 1 person, 1 bowl, 1 chair, 2 cell phones, 107.6ms
+0: 480x640 1 person, 1 bowl, 1 chair, 2 cell phones, 95.1ms
+[ChangeDetection] 201 chair | chair 0.69
+0: 480x640 1 person, 1 bowl, 1 chair, 2 cell phones, 103.7ms
+0: 480x640 1 person, 1 bowl, 1 chair, 2 cell phones, 74.3ms
+0: 480x640 1 person, 1 bowl, 1 chair, 2 cell phones, 77.1ms
+0: 480x640 1 person, 1 bowl, 1 chair, 1 dining table, 2 cell phones, 81.9ms
+0: 480x640 1 person, 1 bowl, 1 chair, 1 dining table, 2 cell phones, 95.8ms
+0: 480x640 1 person, 1 bowl, 1 chair, 1 dining table, 2 cell phones, 89.2ms
+0: 480x640 1 person, 1 bowl, 1 chair, 1 dining table, 2 cell phones, 1 refrigerator, 92.5ms
+[ChangeDetection] frames=2300 raw=410 sent=14 suppressed=96.6%
+0: 480x640 1 person, 1 bowl, 1 chair, 1 dining table, 2 cell phones, 79.5ms
+0: 480x640 1 person, 1 fork, 1 bowl, 1 chair, 1 dining table, 1 cell phone, 87.8ms
+0: 480x640 1 person, 1 spoon, 1 bowl, 1 chair, 1 refrigerator, 85.8ms
+0: 480x640 1 person, 1 bowl, 1 chair, 1 cell phone, 74.9ms
+0: 480x640 1 person, 1 bowl, 1 chair, 1 cell phone, 83.3ms
+0: 480x640 1 person, 1 bowl, 1 chair, 1 cell phone, 1 refrigerator, 89.2ms
+0: 480x640 1 person, 1 bowl, 1 chair, 1 cell phone, 104.6ms
+0: 480x640 1 person, 1 bowl, 1 chair, 2 cell phones, 1 refrigerator, 75.5ms
+0: 480x640 1 person, 1 bowl, 1 chair, 1 cell phone, 83.0ms
+0: 480x640 1 person, 1 bowl, 1 chair, 2 cell phones, 84.5ms
+0: 480x640 1 person, 1 bowl, 1 chair, 1 cell phone, 1 refrigerator, 107.6ms
+0: 480x640 1 person, 1 bowl, 1 chair, 1 cell phone, 1 refrigerator, 94.0ms
+0: 480x640 1 person, 1 fork, 1 bowl, 1 chair, 1 dining table, 1 cell phone, 1 refrigerator, 113.3ms
+0: 480x640 1 person, 1 bowl, 1 chair, 1 cell phone, 1 refrigerator, 87.1ms
+0: 480x640 1 person, 1 bowl, 1 chair, 1 cell phone, 1 refrigerator, 86.3ms
+0: 480x640 1 person, 1 bowl, 1 chair, 1 dining table, 1 cell phone, 1 refrigerator, 83.0ms
+0: 480x640 1 person, 1 bowl, 1 chair, 1 cell phone, 1 refrigerator, 88.6ms
+0: 480x640 1 person, 1 bowl, 1 chair, 1 cell phone, 1 refrigerator, 116.7ms
+0: 480x640 1 person, 1 bowl, 1 chair, 1 cell phone, 1 refrigerator, 77.3ms
+0: 480x640 1 person, 1 bowl, 1 chair, 1 cell phone, 1 refrigerator, 97.1ms
+0: 480x640 1 person, 1 bowl, 1 chair, 1 cell phone, 1 refrigerator, 75.7ms
+0: 480x640 1 person, 1 fork, 1 bowl, 1 chair, 1 cell phone, 1 refrigerator, 105.4ms
+0: 480x640 1 person, 1 bowl, 1 chair, 1 cell phone, 1 refrigerator, 76.7ms
+0: 480x640 1 person, 1 bowl, 1 chair, 2 cell phones, 80.4ms
+0: 480x640 1 person, 1 bowl, 1 chair, 2 cell phones, 1 refrigerator, 85.8ms
+0: 480x640 1 person, 1 bowl, 1 chair, 1 cell phone, 1 refrigerator, 91.3ms
+0: 480x640 1 person, 1 bowl, 1 chair, 2 cell phones, 1 refrigerator, 98.3ms
+0: 480x640 1 person, 1 bowl, 1 chair, 1 dining table, 2 cell phones, 77.7ms
+0: 480x640 1 person, 1 bowl, 1 chair, 1 dining table, 2 cell phones, 1 refrigerator, 92.6ms
+0: 480x640 1 person, 1 bowl, 1 chair, 1 dining table, 2 cell phones, 92.5ms
+0: 480x640 1 person, 1 bowl, 1 chair, 1 dining table, 2 cell phones, 97.9ms
+0: 480x640 1 person, 1 fork, 1 bowl, 1 chair, 1 dining table, 2 cell phones, 80.2ms
+0: 480x640 1 person, 1 fork, 1 bowl, 1 chair, 1 dining table, 2 cell phones, 1 refrigerator, 70.4ms
+0: 480x640 1 person, 1 fork, 1 bowl, 1 chair, 1 dining table, 2 cell phones, 85.3ms
+0: 480x640 1 person, 1 bowl, 1 chair, 1 dining table, 2 cell phones, 71.4ms
+0: 480x640 1 person, 1 bowl, 1 chair, 2 cell phones, 1 refrigerator, 105.5ms
+0: 480x640 1 person, 1 fork, 1 bowl, 1 chair, 2 cell phones, 80.8ms
+0: 480x640 1 person, 1 bowl, 1 chair, 2 cell phones, 1 refrigerator, 92.8ms
+0: 480x640 1 person, 1 fork, 1 bowl, 1 chair, 2 cell phones, 93.7ms
+0: 480x640 1 person, 1 fork, 1 bowl, 1 chair, 2 cell phones, 97.5ms
+0: 480x640 1 person, 1 bowl, 1 chair, 1 cell phone, 109.9ms
+0: 480x640 1 person, 1 bowl, 1 chair, 1 dining table, 86.7ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 81.3ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 68.8ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 113.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 77.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 91.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 82.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 70.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 82.1ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 86.7ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 104.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 81.0ms
+[ChangeDetection] vanish chair
+0: 480x640 1 person, 1 bowl, 1 cell phone, 101.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 88.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 101.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 103.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 117.5ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 91.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 99.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 79.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 82.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 83.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 104.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 68.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 105.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 91.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 115.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 100.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 92.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 102.5ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 81.9ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 83.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 100.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 84.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 101.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 78.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 98.5ms
+0: 480x640 1 person, 1 bowl, 73.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 91.4ms
+0: 480x640 1 person, 1 car, 1 bowl, 69.1ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 77.5ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 90.2ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 93.1ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 109.3ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 95.4ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 103.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 89.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 113.5ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 92.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 1 refrigerator, 99.5ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 108.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 116.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 82.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 93.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 81.2ms
+[ChangeDetection] frames=2400 raw=444 sent=14 suppressed=96.8%
+0: 480x640 1 person, 1 bowl, 1 cell phone, 83.7ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 89.4ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 72.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 102.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 77.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 103.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 cell phone, 79.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 81.0ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 94.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 dining table, 1 refrigerator, 85.9ms
+0: 480x640 1 person, 1 car, 1 fork, 1 bowl, 1 dining table, 1 refrigerator, 111.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 71.0ms
+0: 480x640 1 person, 1 bowl, 1 dining table, 1 cell phone, 1 refrigerator, 106.1ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 98.3ms
+0: 480x640 1 person, 1 car, 1 bowl, 2 cell phones, 123.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 106.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 87.2ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 102.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 97.6ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 85.3ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 92.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 85.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 92.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 89.0ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 95.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 78.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 85.8ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 90.9ms
+0: 480x640 1 person, 1 car, 1 bowl, 1 cell phone, 114.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 115.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 90.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 95.7ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 107.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 116.1ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.4ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 93.2ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 96.8ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 99.6ms
+0: 480x640 1 person, 1 bowl, 1 cell phone, 105.3ms
