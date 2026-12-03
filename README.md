@@ -58,13 +58,35 @@
 
 ## 실행
 
-구현하면서 채운다.
-
-### Edge_System
+먼저 저장소 루트에서 `.env.example`을 `.env`로 복사해 값을 채운다. Windows PowerShell 기준.
 
 ### Service_System
 
+```powershell
+cd Service_System
+python -m venv venv
+.\venv\Scripts\python.exe -m pip install -r requirements.txt
+.\venv\Scripts\python.exe manage.py migrate
+.\venv\Scripts\python.exe manage.py createsuperuser   # BLOG_USERNAME / BLOG_PASSWORD와 같게
+.\venv\Scripts\python.exe manage.py runserver 127.0.0.1:8000
+```
+
+### Edge_System
+
+CPU 버전 torch를 쓴다. 가중치 `yolov5s.pt`는 저장소에 없으므로 `Edge_System/yolov5/`에 받아 둔다 (처음 실행 시 자동으로 받아지기도 한다).
+
+```powershell
+cd Edge_System
+python -m venv venv
+.\venv\Scripts\python.exe -m pip install torch==2.15.0 torchvision==0.29.2 --index-url https://download.pytorch.org/whl/cpu
+.\venv\Scripts\python.exe -m pip install -r yolov5\requirements.txt python-dotenv
+cd yolov5
+..\venv\Scripts\python.exe detect.py --weights yolov5s.pt --source 0 --view-img
+```
+
 ### Client_System
+
+(구현 후 작성)
 
 ## 환경변수
 
