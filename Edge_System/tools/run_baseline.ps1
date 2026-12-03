@@ -13,12 +13,52 @@
 param(
     [Parameter(Mandatory = $true)][ValidateSet(1, 2, 3)][int]$Round,
     [int]$Seconds = 300,
-    [int[]]$ShotAt = @(30, 150, 270)
+    [int[]]$ShotAt = @(30, 150, 270),
+    [int]$Delay = 0,         # countdown before start (time to take the posture)
+    [switch]$Arrange,        # console left, detection window right, both on top
+    [string]$Note = ''       # instruction shown during the countdown
 )
 $ErrorActionPreference = 'Stop'
 
-Add-Type 'using System.Runtime.InteropServices; public class DpiUtil { [DllImport("user32.dll")] public static extern bool SetProcessDPIAware(); }'
-[DpiUtil]::SetProcessDPIAware() | Out-Null
+Add-Type @'
+using System;
+using System.Runtime.InteropServices;
+public class Win {
+    [DllImport("user32.dll")] public static extern bool SetProcessDPIAware();
+    [DllImport("kernel32.dll")] public static extern IntPtr GetConsoleWindow();
+    [DllImport("user32.dll", CharSet = CharSet.Unicode)] public static extern IntPtr FindWindow(string cls, string title);
+    [DllImport("user32.dll")] public static extern bool SetWindowPos(IntPtr h, IntPtr after, int x, int y, int w, int hgt, uint flags);
+    [DllImport("user32.dll")] public static extern bool ShowWindow(IntPtr h, int cmd);
+    [StructLayout(LayoutKind.Sequential)] public struct RECT { public int Left, Top, Right, Bottom; }
+    [DllImport("user32.dll")] public static extern bool GetWindowRect(IntPtr h, out RECT r);
+    [DllImport("user32.dll")] public static extern IntPtr GetForegroundWindow();
+}
+'@
+[Win]::SetProcessDPIAware() | Out-Null
+$TOPMOST = [IntPtr](-1); $NOTOPMOST = [IntPtr](-2)
+
+function Set-Win([IntPtr]$h, [IntPtr]$z, [int]$x, [int]$y, [int]$w, [int]$hh, [uint32]$extra = 0) {
+    if ($h -ne [IntPtr]::Zero) { [Win]::ShowWindow($h, 9) | Out-Null; [Win]::SetWindowPos($h, $z, $x, $y, $w, $hh, (0x40 -bor $extra)) | Out-Null }
+}
+# the OpenCV window belongs to a python.exe somewhere under the cmd.exe we started
+# (the venv launcher spawns the real interpreter as a child)
+function Find-DetWindow([int]$rootPid, [IntPtr]$exclude) {
+    $procs = Get-CimInstance Win32_Process -Property ProcessId, ParentProcessId, Name
+    $ids = @($rootPid)
+    do {
+        $new = @($procs | Where-Object { ($ids -contains $_.ParentProcessId) -and ($ids -notcontains $_.ProcessId) } | ForEach-Object { $_.ProcessId })
+        $ids += $new
+    } while ($new.Count -gt 0)
+    foreach ($pr in ($procs | Where-Object { ($ids -contains $_.ProcessId) -and $_.Name -eq 'python.exe' })) {
+        $h = (Get-Process -Id $pr.ProcessId -ErrorAction SilentlyContinue).MainWindowHandle
+        if ($h -and $h -ne [IntPtr]::Zero -and $h -ne $exclude) { return $h }
+    }
+    return [IntPtr]::Zero
+}
+function Get-Rect([IntPtr]$h) { $r = New-Object Win+RECT; [Win]::GetWindowRect($h, [ref]$r) | Out-Null; $r }
+
+# capture area: whole virtual screen, or (when arranged) only the console + detection window
+$script:crop = $null
 Add-Type -AssemblyName System.Windows.Forms, System.Drawing
 
 $repo   = (Resolve-Path (Join-Path $PSScriptRoot '..\..')).Path
@@ -32,6 +72,7 @@ if (Test-Path $log) { throw "$log already exists. Delete it first if you want to
 
 function Save-Screen([string]$name) {
     $b = [System.Windows.Forms.SystemInformation]::VirtualScreen
+    if ($script:crop) { $b = $script:crop }
     $bmp = New-Object System.Drawing.Bitmap $b.Width, $b.Height
     $g = [System.Drawing.Graphics]::FromImage($bmp)
     $g.CopyFromScreen($b.Left, $b.Top, 0, 0, $bmp.Size)
@@ -39,6 +80,17 @@ function Save-Screen([string]$name) {
     $bmp.Save($path, [System.Drawing.Imaging.ImageFormat]::Png)
     $g.Dispose(); $bmp.Dispose()
     Write-Host "  [capture] $path" -ForegroundColor Cyan
+}
+
+$con = [Win]::GetConsoleWindow()
+$scr = [System.Windows.Forms.Screen]::PrimaryScreen.WorkingArea
+$leftW = [int]($scr.Width * 0.4)
+if ($Arrange) { Set-Win $con $TOPMOST $scr.Left $scr.Top $leftW $scr.Height }
+
+if ($Note) { Write-Host ''; Write-Host "  >>> $Note <<<" -ForegroundColor Yellow; Write-Host '' }
+for ($i = $Delay; $i -gt 0; $i--) {
+    Write-Host ("Round {0} starts in {1,2} s ..." -f $Round, $i) -ForegroundColor Magenta
+    Start-Sleep -Seconds 1
 }
 
 Write-Host "=== Baseline round $Round ($Seconds s) ===" -ForegroundColor Yellow
@@ -51,8 +103,26 @@ $p = Start-Process cmd.exe -ArgumentList $cmdArgs -WorkingDirectory $yolo -NoNew
 
 $start = Get-Date
 $done = @{}
+$placed = $false
 while ($true) {
     $el = [int]((Get-Date) - $start).TotalSeconds
+    if ($Arrange -and -not $placed) {
+        $det = Find-DetWindow $p.Id $con
+        if ($det -ne [IntPtr]::Zero) {
+            # move only (SWP_NOSIZE): the OpenCV window on Windows does not scale the image
+            Set-Win $det $TOPMOST ($scr.Left + $leftW) $scr.Top 0 0 0x1
+            Set-Win $con $TOPMOST $scr.Left $scr.Top $leftW $scr.Height
+            Start-Sleep -Milliseconds 300
+            $a = Get-Rect $con; $d = Get-Rect $det
+            $l = [Math]::Min($a.Left, $d.Left); $t = [Math]::Min($a.Top, $d.Top)
+            $r = [Math]::Max($a.Right, $d.Right); $btm = [Math]::Max($a.Bottom, $d.Bottom)
+            $script:crop = New-Object System.Drawing.Rectangle $l, $t, ($r - $l), ($btm - $t)
+            $placed = $true
+        }
+    }
+    if ((Test-Path $log) -and (Select-String $log -Pattern '^Traceback' -Quiet)) {
+        Write-Host 'detect.py crashed (camera busy?). See the log.' -ForegroundColor Red; break
+    }
     if ($p.HasExited) { Write-Host "detect.py exited early (code $($p.ExitCode)). Check the log." -ForegroundColor Red; break }
     foreach ($s in $ShotAt) {
         if ($el -ge $s -and -not $done.ContainsKey($s)) {
@@ -77,8 +147,16 @@ $posts  = (Select-String $log -Pattern '^\[ChangeDetection\] 201').Count
 Write-Host ''
 Write-Host "frames=$frames  person_frames=$person  phone_frames=$phone  posts=$posts" -ForegroundColor Green
 
+if ($Arrange) { Set-Win $con $NOTOPMOST $scr.Left $scr.Top $leftW $scr.Height }
+
 if ($Round -eq 1) {
-    Start-Process 'http://127.0.0.1:8000/'
-    Start-Sleep -Seconds 6
+    if ($Arrange) { [Win]::ShowWindow($con, 6) | Out-Null }   # minimize so the browser is visible
+    $script:crop = $null
+    # new browser window (only the blog tab), maximized
+    try { Start-Process chrome.exe -ArgumentList '--new-window', 'http://127.0.0.1:8000/' }
+    catch { Start-Process 'http://127.0.0.1:8000/' }
+    Start-Sleep -Seconds 4
+    [Win]::ShowWindow([Win]::GetForegroundWindow(), 3) | Out-Null
+    Start-Sleep -Seconds 2
     Save-Screen ('base1_bloglist_{0}.png' -f (Get-Date -Format 'HHmmss'))
 }
