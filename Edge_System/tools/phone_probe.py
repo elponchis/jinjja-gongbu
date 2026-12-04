@@ -4,7 +4,7 @@
 F2 판정 규칙을 정하기 위해 조건별로 1분씩 웹캠을 돌리며 모든 검출(신뢰도 0.10 이상)의
 클래스, 신뢰도, 박스를 프레임 단위로 CSV에 남긴다. 서버에는 아무것도 보내지 않는다.
 
-    ..\\venv\\Scripts\\python.exe ..\\tools\\phone_probe.py          (Edge_System/yolov5 에서)
+    ..\\venv\\Scripts\\python.exe ..\\tools\\phone_probe.py          (Edge_System/yolov5 에서, 2차 측정은 --phases D1,D2,C2)
 
 출력
   docs/logs/probe_<시각>.csv          프레임별 검출
@@ -31,7 +31,12 @@ PHASES = [
     ('B1', '휴대폰을 책상 위에 엎어 두고 필기 (손대지 않기)'),
     ('B2', '휴대폰 화면이 위로 오게 책상에 두고 필기 (손대지 않기)'),
     ('C', '휴대폰을 손에 들고 사용 (스크롤, 타이핑)'),
+    # 2차: 펜을 들고 생각하는 자세 (SPEC F2 남은 문제)
+    ('D1', '펜을 쥔 채 턱을 괴고 생각 (필기하지 않기)'),
+    ('D2', '펜을 가로로 쥐거나 돌리면서 생각'),
+    ('C2', '휴대폰을 들고만 있고 화면은 보지 않기'),
 ]
+DEFAULT = 'A,B1,B2,C'
 
 
 def overlay(img, lines, color=(255, 255, 0)):
@@ -51,7 +56,10 @@ def main():
     ap.add_argument('--seconds', type=int, default=60)
     ap.add_argument('--prep', type=int, default=30)
     ap.add_argument('--conf', type=float, default=0.10)
+    ap.add_argument('--phases', default=DEFAULT, help='예: --phases D1,D2,C2')
     args = ap.parse_args()
+    table = dict(PHASES)
+    phases = [(c, table[c]) for c in args.phases.split(',')]
 
     model = torch.hub.load(str(YOLO), 'custom', path=str(YOLO / 'yolov5s.pt'), source='local', verbose=False)
     model.conf = args.conf
@@ -79,7 +87,7 @@ def main():
     stats = {}
     frame_no = 0
     print(f'log: {log_path}', flush=True)
-    for code, desc in PHASES:
+    for code, desc in phases:
         # 준비 시간: 자세를 바꾸는 동안은 기록하지 않는다
         t0 = time.monotonic()
         while (left := args.prep - (time.monotonic() - t0)) > 0:
@@ -128,7 +136,7 @@ def main():
     f.close()
 
     print('\nphase  frames  phone>=0.10  phone>=0.25  phone>=0.50  max   median')
-    for code, _ in PHASES:
+    for code, _ in phases:
         st = stats[code]
         ph = st['phone']
         n = st['frames'] or 1
