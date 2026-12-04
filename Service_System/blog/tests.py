@@ -399,3 +399,98 @@ class ApiSecurityTest(TestCase):
         client = APIClient()
         client.credentials(HTTP_AUTHORIZATION='Token ' + self.token.key)
         self.assertEqual(client.get(API_URL).status_code, 200)
+
+
+IMAGES_URL = '/api_root/images/'
+
+
+@override_settings(MEDIA_ROOT=TEST_MEDIA_ROOT)
+class ImageApiTest(TestCase):
+    """2-4 이미지 목록, 획득 API."""
+
+    def setUp(self):
+        self.user = User.objects.create_user(username='edge5667', password='test1234')
+        self.other = User.objects.create_user(username='other', password='test1234')
+        self.client = APIClient()
+        self.client.credentials(
+            HTTP_AUTHORIZATION='Token ' + Token.objects.create(user=self.user).key)
+
+    def make(self, title, when=None, author=None, image=True):
+        when = when or timezone.now()
+        post = Post(author=author or self.user, title=title, text='본문 ' + title,
+                    created_date=when, published_date=when)
+        if image:
+            from django.core.files.uploadedfile import SimpleUploadedFile
+            post.image = SimpleUploadedFile('cap.jpg', make_image_file(size=(320, 240)).read(),
+                                            content_type='image/jpeg')
+        post.save()
+        return post
+
+    def test_list_requires_token(self):
+        self.assertEqual(APIClient().get(IMAGES_URL).status_code, 401)
+
+    def test_list_is_paginated_newest_first(self):
+        base = timezone.now() - timedelta(hours=1)
+        for i in range(12):
+            self.make(f'5667 캡처 {i}', base + timedelta(minutes=i), image=False)
+        data = self.client.get(IMAGES_URL).json()
+        self.assertEqual(data['count'], 12)
+        self.assertEqual(len(data['results']), 10)
+        self.assertEqual(data['results'][0]['title'], '5667 캡처 11')
+        self.assertIsNotNone(data['next'])
+        page2 = self.client.get(IMAGES_URL, {'page': 2}).json()
+        self.assertEqual(len(page2['results']), 2)
+
+    def test_page_size_param_and_limit(self):
+        for i in range(3):
+            self.make(f'5667 {i}', image=False)
+        self.assertEqual(len(self.client.get(IMAGES_URL, {'size': 2}).json()['results']), 2)
+        self.assertEqual(self.client.get(IMAGES_URL, {'size': 999}).json()['count'], 3)
+
+    def test_list_item_fields(self):
+        self.make('5667 필드')
+        item = self.client.get(IMAGES_URL).json()['results'][0]
+        self.assertEqual(set(item), {'id', 'title', 'author_name', 'published_date', 'image'})
+        self.assertEqual(item['author_name'], 'edge5667')
+        self.assertTrue(item['image'].startswith('http'))
+
+    def test_filter_by_date(self):
+        today = timezone.localtime().replace(hour=12, minute=0, second=0, microsecond=0)
+        self.make('5667 오늘', today)
+        self.make('5667 어제', today - timedelta(days=1))
+        data = self.client.get(IMAGES_URL, {'date': today.date().isoformat()}).json()
+        self.assertEqual([r['title'] for r in data['results']], ['5667 오늘'])
+
+    def test_invalid_date_is_400(self):
+        for bad in ('2026-13-01', '20261204', 'today'):
+            self.assertEqual(self.client.get(IMAGES_URL, {'date': bad}).status_code, 400)
+
+    def test_filter_by_title_and_author(self):
+        self.make('5667 cell phone')
+        self.make('5667 person')
+        self.make('5667 cell phone', author=self.other)
+        q = self.client.get(IMAGES_URL, {'q': 'phone'}).json()
+        self.assertEqual(q['count'], 2)
+        both = self.client.get(IMAGES_URL, {'q': 'phone', 'author': 'other'}).json()
+        self.assertEqual(both['count'], 1)
+
+    def test_unpublished_hidden(self):
+        self.make('5667 예약', timezone.now() + timedelta(days=1))
+        self.assertEqual(self.client.get(IMAGES_URL).json()['count'], 0)
+
+    def test_retrieve_returns_detail(self):
+        post = self.make('5667 상세')
+        data = self.client.get(f'{IMAGES_URL}{post.pk}/').json()
+        self.assertEqual(data['id'], post.pk)
+        self.assertEqual(data['text'], '본문 5667 상세')
+        self.assertEqual((data['width'], data['height']), (320, 240))
+        self.assertGreater(data['file_size'], 0)
+
+    def test_retrieve_missing_is_404(self):
+        self.assertEqual(self.client.get(f'{IMAGES_URL}999/').status_code, 404)
+
+    def test_read_only(self):
+        post = self.make('5667 읽기 전용')
+        self.assertEqual(self.client.post(IMAGES_URL, {'title': 'x'}).status_code, 405)
+        self.assertEqual(self.client.delete(f'{IMAGES_URL}{post.pk}/').status_code, 405)
+        self.assertTrue(Post.objects.filter(pk=post.pk).exists())

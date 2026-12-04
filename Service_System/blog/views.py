@@ -7,8 +7,12 @@ from django.utils import timezone
 from django.utils.http import url_has_allowed_host_and_scheme
 from .models import Post
 from .forms import PostForm
+from django.utils.dateparse import parse_date
 from rest_framework import viewsets
-from .serializers import PostSerializer
+from rest_framework.exceptions import ValidationError
+from rest_framework.pagination import PageNumberPagination
+from rest_framework.permissions import IsAuthenticated
+from .serializers import PostSerializer, ImageListSerializer, ImageDetailSerializer
 
 POSTS_PER_PAGE = 10
 MAX_PAGES = 10
@@ -109,3 +113,47 @@ def js_test(request):
 class IntruderImage(viewsets.ModelViewSet):
     queryset = Post.objects.all()
     serializer_class = PostSerializer
+
+
+# ---------------------------------------------------------------------------
+# 2-4 이미지 목록, 획득 API
+#   GET /api_root/images/?date=YYYY-MM-DD&q=제목&author=이름&page=N&size=N  목록 (최신순, 페이지)
+#   GET /api_root/images/<id>/                                             이미지 한 장 획득
+
+class ImagePagination(PageNumberPagination):
+    page_size = 10
+    page_size_query_param = 'size'
+    max_page_size = 50
+
+
+class ImageViewSet(viewsets.ReadOnlyModelViewSet):
+    permission_classes = [IsAuthenticated]
+    pagination_class = ImagePagination
+
+    def get_queryset(self):
+        posts = (Post.objects.select_related('author')
+                 .filter(published_date__lte=timezone.now())
+                 .order_by('-published_date', '-pk'))
+        params = self.request.query_params
+
+        date_text = params.get('date', '').strip()
+        if date_text:
+            try:
+                day = parse_date(date_text) if len(date_text) == 10 else None
+            except ValueError:          # 형식은 맞지만 없는 날짜 (예: 2026-13-01)
+                day = None
+            if day is None:
+                raise ValidationError({'date': 'YYYY-MM-DD 형식이어야 합니다.'})
+            posts = posts.filter(published_date__date=day)
+
+        query = params.get('q', '').strip()
+        if query:
+            posts = posts.filter(title__icontains=query)
+
+        author = params.get('author', '').strip()
+        if author:
+            posts = posts.filter(author__username=author)
+        return posts
+
+    def get_serializer_class(self):
+        return ImageDetailSerializer if self.action == 'retrieve' else ImageListSerializer

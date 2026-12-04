@@ -4,6 +4,7 @@ from . import views
 
 router = routers.DefaultRouter()
 router.register('Post', views.IntruderImage)
+router.register('images', views.ImageViewSet, basename='image')  # 2-4 이미지 목록, 획득
 
 urlpatterns = [
     path('', views.post_list, name='post_list'),
