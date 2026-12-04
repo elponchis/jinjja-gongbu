@@ -373,3 +373,29 @@ class PostEditViewTest(TestCase):
     def test_str_returns_title(self):
         post = Post.objects.create(author=self.user, title='문자열 확인', text='본문')
         self.assertEqual(str(post), '문자열 확인')
+
+
+class ApiSecurityTest(TestCase):
+    """2-1 사용자 보안: 토큰 없이는 API를 읽거나 쓸 수 없다."""
+
+    def setUp(self):
+        self.user = User.objects.create_user(username='5667_sec', password='test1234')
+        self.token = Token.objects.create(user=self.user)
+
+    def test_list_without_token_is_401(self):
+        self.assertEqual(APIClient().get(API_URL).status_code, 401)
+
+    def test_post_without_token_is_401(self):
+        response = APIClient().post(API_URL, {'title': '5667 무단 게시'}, format='multipart')
+        self.assertEqual(response.status_code, 401)
+        self.assertEqual(Post.objects.count(), 0)
+
+    def test_wrong_token_is_401(self):
+        client = APIClient()
+        client.credentials(HTTP_AUTHORIZATION='Token wrong')
+        self.assertEqual(client.get(API_URL).status_code, 401)
+
+    def test_valid_token_is_200(self):
+        client = APIClient()
+        client.credentials(HTTP_AUTHORIZATION='Token ' + self.token.key)
+        self.assertEqual(client.get(API_URL).status_code, 200)
