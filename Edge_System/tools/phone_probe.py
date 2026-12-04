@@ -39,10 +39,17 @@ PHASES = [
 DEFAULT = 'A,B1,B2,C'
 
 
+TAG = '5667'  # 학번 뒤 4자리 (증빙 규칙: 캡처에 표시)
+
+
 def overlay(img, lines, color=(255, 255, 0)):
     pil = Image.fromarray(cv2.cvtColor(img, cv2.COLOR_BGR2RGB))
     d = ImageDraw.Draw(pil)
     font = ImageFont.truetype(FONT, 22)
+    # 맨 아래 줄: 학번 뒤 4자리와 시각
+    foot = f'{TAG}  {datetime.now():%Y-%m-%d %H:%M:%S}'
+    d.rectangle((0, pil.height - 34, pil.width, pil.height), fill=(0, 0, 0))
+    d.text((10, pil.height - 30), foot, font=font, fill=(255, 255, 255))
     y = 8
     for s in lines:
         d.rectangle((0, y - 4, pil.width, y + 28), fill=(0, 0, 0))
