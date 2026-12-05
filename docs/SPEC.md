@@ -23,9 +23,13 @@
 
 ### F1 착석과 세션
 
-- person 박스 중심이 ROI 안이면 착석
-- 이탈이 away_sec 미만이면 같은 세션으로 흡수, 이상이면 세션 종료
-- 5초 미만 구간은 앞 구간에 병합
+- person 박스(conf >= 0.5) 중심이 ROI 안이면 착석. ROI 기본값 (0.2, 0.0, 0.8, 1.0), 환경변수 SEAT_ROI
+- 착석이 5초 이어지면 세션 시작, 시작 시각은 처음 앉은 시각 (1초 이하로 끊기는 검출 누락은 봐준다)
+- 이탈이 5초 미만이면 무시 (앞 구간에 병합)
+- 이탈이 5초 이상 away_sec(기본 120초) 미만이면 같은 세션의 away 구간으로 게시
+- 이탈이 away_sec 이상이면 세션 종료, 종료 시각은 마지막으로 앉아 있던 시각
+- 프로그램 종료(q, Ctrl+C) 때 열린 세션을 닫는다. 강제 종료로 남은 세션은 다음 실행 때 마지막 구간 끝(없으면 시작 시각)으로 닫는다
+- 구현: Edge_System/yolov5/study_session.py, 시험: Edge_System/tests/test_study_session.py
 
 ### F2 휴대폰 사용
 
@@ -113,7 +117,10 @@
 | Segment | session, kind(phone/drowsy/away), started_at, ended_at, metric, evidence(Post), dismissed, corrected_at |
 | DetectorConfig | author, version, roi, base_height, use_conf, ar_max, hist_pen, hist_phone, away_sec, drowsy_sec |
 
-    net_sec = seated_sec - sum(dismissed가 아닌 구간 길이)
+    seated_sec = ended_at - started_at (진행 중이면 지금까지)
+    net_sec = seated_sec - (dismissed가 아닌 구간들의 합집합 길이)
+
+겹친 구간(예: 휴대폰 사용 중 졸음)은 한 번만 뺀다. 구간이 게시되거나 교정되면 서버가 바로 다시 계산한다.
 
 근거 캡처는 기존 Image Blog의 Post를 그대로 쓴다.
 
@@ -128,7 +135,8 @@
 | POST /api_root/sessions/ | 세션 시작 | Edge |
 | PATCH /api_root/sessions/<id>/ | 세션 종료 | Edge |
 | POST /api_root/segments/ | 구간 게시 | Edge |
-| GET /api_root/sessions/?date= | 목록 | App |
+| GET /api_root/sessions/?date=&open=1 | 목록 (open=1은 진행 중만) | App, Edge |
+| GET /api_root/sessions/summary/?date= | 하루 합계 (순공, 착석, 종류별 차감) | App |
 | GET /api_root/sessions/<id>/ | 획득 (구간 포함) | App |
 | PATCH /api_root/segments/<id>/ | 교정 (선택) | App |
 | GET /api_root/config/ | 설정 조회 | Edge, App |
