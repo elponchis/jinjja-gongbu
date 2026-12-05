@@ -58,7 +58,7 @@ class ChangeDetection:
         })
         res.raise_for_status()
         self.token = res.json()['token']
-        print('[ChangeDetection] token =', self.token)
+        print('[ChangeDetection] token = <masked>')  # 토큰은 로그에 남기지 않는다
         print('[ChangeDetection] min_conf={} appear={}f vanish={}f cooldown={}s'.format(
             self.MIN_CONF, self.APPEAR_FRAMES, self.VANISH_FRAMES, self.COOLDOWN_SEC))
 
