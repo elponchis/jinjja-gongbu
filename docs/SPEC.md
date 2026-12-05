@@ -123,6 +123,8 @@
 |---|---|---|
 | POST /api-token-auth/ | 토큰 발급 | Edge, App |
 | POST /api_root/Post/ | 캡처 게시 | Edge |
+| GET /api_root/images/?date=&q=&author=&page=&size= | 이미지 목록 (2-4, 최신순 10개씩, 인증 필요) | App |
+| GET /api_root/images/<id>/ | 이미지 획득 (2-4, 본문, 크기, 파일 크기) | App |
 | POST /api_root/sessions/ | 세션 시작 | Edge |
 | PATCH /api_root/sessions/<id>/ | 세션 종료 | Edge |
 | POST /api_root/segments/ | 구간 게시 | Edge |
