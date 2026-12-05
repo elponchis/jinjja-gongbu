@@ -1,7 +1,9 @@
 package com.example.photoviewer;
 
 import android.app.AlertDialog;
+import android.app.DatePickerDialog;
 import android.app.Dialog;
+import android.content.DialogInterface;
 import android.content.SharedPreferences;
 import android.database.Cursor;
 import android.graphics.Bitmap;
@@ -25,6 +27,7 @@ import android.widget.Toast;
 
 import androidx.activity.result.ActivityResultLauncher;
 import androidx.activity.result.contract.ActivityResultContracts;
+import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
@@ -47,7 +50,7 @@ import java.net.HttpURLConnection;
 import java.net.URL;
 import java.text.SimpleDateFormat;
 import java.util.ArrayList;
-import java.util.Collections;
+import java.util.Calendar;
 import java.util.Date;
 import java.util.List;
 import java.util.Locale;
@@ -62,19 +65,25 @@ public class MainActivity extends AppCompatActivity {
     private static final String LOCAL_URL = "http://10.0.2.2:8000";
     private static final String CLOUD_URL = "https://elponchis.pythonanywhere.com";
 
+    // 3.2 이미지 목록, 획득 API (서버 2-4)
+    private static final String IMAGES_API = "/api_root/images/";
+
     private TextView textView;
     private TextView textServer;
     private ProgressBar progressBar;
     private RecyclerView recyclerView;
     private SwipeRefreshLayout swipeRefresh;
     private EditText editSearch;
+    private Button btnDate;
     private LinearLayout layoutAuthorFilter;
     private TextView textAuthorFilter;
 
-    // allPosts: 서버에서 받은 전체 목록, postList: 검색·작성자 조건을 거쳐 화면에 보이는 목록
-    private final List<PostItem> allPosts = new ArrayList<>();
+    // 서버가 조건(q, date, author)으로 걸러 준 목록. 페이지를 더 받으면 뒤에 붙인다
     private final List<PostItem> postList = new ArrayList<>();
     private String authorFilter = null;
+    private String dateFilter = null;      // YYYY-MM-DD, null이면 전체
+    private String nextUrl = null;         // 다음 페이지 주소 (목록 응답의 next)
+    private int totalCount = 0;            // 조건에 맞는 전체 개수 (목록 응답의 count)
     private ImageAdapter adapter;
 
     private String siteUrl;
@@ -88,6 +97,7 @@ public class MainActivity extends AppCompatActivity {
 
     private CloadImage taskDownload;
     private PutPost taskUpload;
+    private GetDetail taskDetail;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -107,16 +117,29 @@ public class MainActivity extends AppCompatActivity {
         recyclerView = findViewById(R.id.recyclerView);
         swipeRefresh = findViewById(R.id.swipeRefresh);
         editSearch = findViewById(R.id.editSearch);
+        btnDate = findViewById(R.id.btnDate);
         layoutAuthorFilter = findViewById(R.id.layoutAuthorFilter);
         textAuthorFilter = findViewById(R.id.textAuthorFilter);
 
         adapter = new ImageAdapter(postList, this::showDetail,
                 item -> setAuthorFilter(item.getAuthor()));
-        recyclerView.setLayoutManager(new LinearLayoutManager(this));
+        LinearLayoutManager layoutManager = new LinearLayoutManager(this);
+        recyclerView.setLayoutManager(layoutManager);
         recyclerView.setAdapter(adapter);
+
+        // 목록 끝까지 내리면 다음 페이지를 받는다
+        recyclerView.addOnScrollListener(new RecyclerView.OnScrollListener() {
+            @Override
+            public void onScrolled(@NonNull RecyclerView rv, int dx, int dy) {
+                if (dy > 0 && !rv.canScrollVertically(1)) {
+                    loadNextPage();
+                }
+            }
+        });
 
         swipeRefresh.setOnRefreshListener(() -> onClickDownload(null));
 
+        // 검색어는 키보드의 검색 버튼을 누를 때 서버로 보낸다. 지우면 전체 목록으로 돌아간다
         editSearch.addTextChangedListener(new TextWatcher() {
             @Override
             public void beforeTextChanged(CharSequence s, int start, int count, int after) {
@@ -128,16 +151,20 @@ public class MainActivity extends AppCompatActivity {
 
             @Override
             public void afterTextChanged(Editable s) {
-                applyFilter();
+                if (s.length() == 0 && !postList.isEmpty()) {
+                    onClickDownload(null);
+                }
             }
         });
         editSearch.setOnEditorActionListener((v, actionId, event) -> {
             if (actionId == EditorInfo.IME_ACTION_SEARCH) {
                 hideKeyboard();
+                onClickDownload(null);
                 return true;
             }
             return false;
         });
+        btnDate.setOnClickListener(v -> pickDate());
         findViewById(R.id.btnClearAuthor).setOnClickListener(v -> setAuthorFilter(null));
 
         imagePicker = registerForActivityResult(
@@ -183,15 +210,64 @@ public class MainActivity extends AppCompatActivity {
                 .apply();
     }
 
-    // 동기화 버튼
+    // 목록 API 주소: 화면의 조건을 쿼리로 붙인다
+    //   /api_root/images/?q=제목&date=YYYY-MM-DD&author=이름
+    private String listUrl() {
+        Uri.Builder b = Uri.parse(siteUrl + IMAGES_API).buildUpon();
+        String query = editSearch.getText().toString().trim();
+        if (!query.isEmpty()) {
+            b.appendQueryParameter("q", query);
+        }
+        if (dateFilter != null) {
+            b.appendQueryParameter("date", dateFilter);
+        }
+        if (authorFilter != null) {
+            b.appendQueryParameter("author", authorFilter);
+        }
+        return b.build().toString();
+    }
+
+    // 동기화 버튼: 조건에 맞는 첫 페이지부터 다시 받는다
     public void onClickDownload(View v) {
+        if (token.isEmpty()) {
+            swipeRefresh.setRefreshing(false);
+            textView.setText("설정에서 API 토큰을 입력하세요 (목록 API는 인증이 필요합니다)");
+            return;
+        }
         if (taskDownload != null && taskDownload.getStatus() == AsyncTask.Status.RUNNING) {
             taskDownload.cancel(true);
         }
 
-        taskDownload = new CloadImage();
-        taskDownload.execute(siteUrl + "/api_root/Post/");
-        Toast.makeText(getApplicationContext(), "Download", Toast.LENGTH_LONG).show();
+        taskDownload = new CloadImage(false);
+        taskDownload.execute(listUrl());
+    }
+
+    // 다음 페이지: 서버가 준 next 주소를 그대로 따라간다
+    private void loadNextPage() {
+        if (nextUrl == null) {
+            return;
+        }
+        if (taskDownload != null && taskDownload.getStatus() == AsyncTask.Status.RUNNING) {
+            return;
+        }
+        taskDownload = new CloadImage(true);
+        taskDownload.execute(nextUrl);
+    }
+
+    // 날짜 버튼: 고른 날짜의 이미지만 받는다. "전체"를 누르면 날짜 조건을 없앤다
+    private void pickDate() {
+        Calendar cal = Calendar.getInstance();
+        DatePickerDialog dialog = new DatePickerDialog(this, (view, y, m, d) -> {
+            dateFilter = String.format(Locale.ROOT, "%04d-%02d-%02d", y, m + 1, d);
+            btnDate.setText(dateFilter);
+            onClickDownload(null);
+        }, cal.get(Calendar.YEAR), cal.get(Calendar.MONTH), cal.get(Calendar.DAY_OF_MONTH));
+        dialog.setButton(DialogInterface.BUTTON_NEUTRAL, "전체", (d, w) -> {
+            dateFilter = null;
+            btnDate.setText("날짜: 전체");
+            onClickDownload(null);
+        });
+        dialog.show();
     }
 
     // 새로운 이미지 게시 버튼
@@ -275,7 +351,7 @@ public class MainActivity extends AppCompatActivity {
                 .show();
     }
 
-    // 웹의 post_detail 페이지에 해당하는 전체 화면 상세 보기
+    // 상세 보기: 목록에서 받은 사진을 먼저 보여 주고, 본문과 크기 정보는 획득 API로 받아 채운다
     private void showDetail(PostItem item) {
         Dialog dialog = new Dialog(this, R.style.Theme_PhotoViewer);
         dialog.setContentView(R.layout.dialog_detail);
@@ -289,8 +365,10 @@ public class MainActivity extends AppCompatActivity {
 
         ((TextView) dialog.findViewById(R.id.textDetailTitle)).setText(item.getTitle());
         ((TextView) dialog.findViewById(R.id.textDetailDate)).setText(item.getPublishedDate());
-        ((TextView) dialog.findViewById(R.id.textDetailBody)).setText(item.getText());
         ((ImageView) dialog.findViewById(R.id.imageDetail)).setImageBitmap(item.getImage());
+        TextView body = dialog.findViewById(R.id.textDetailBody);
+        TextView meta = dialog.findViewById(R.id.textDetailMeta);
+        body.setText("불러오는 중...");
 
         TextView author = dialog.findViewById(R.id.textDetailAuthor);
         author.setText(item.getAuthor());
@@ -300,44 +378,40 @@ public class MainActivity extends AppCompatActivity {
         });
 
         dialog.findViewById(R.id.btnDetailBack).setOnClickListener(v -> dialog.dismiss());
+        dialog.setOnDismissListener(d -> {
+            if (taskDetail != null) {
+                taskDetail.cancel(true);
+            }
+        });
         dialog.show();
+
+        if (taskDetail != null) {
+            taskDetail.cancel(true);
+        }
+        taskDetail = new GetDetail(body, meta);
+        taskDetail.execute(siteUrl + IMAGES_API + item.getId() + "/");
     }
 
     private void setAuthorFilter(String author) {
         authorFilter = author;
-        applyFilter();
-        recyclerView.scrollToPosition(0);
-    }
-
-    // 웹 목록의 제목 검색(q)·작성자별 보기와 같은 기준으로 받은 목록을 거른다
-    private void applyFilter() {
-        String query = editSearch.getText().toString().trim().toLowerCase(Locale.ROOT);
-
-        postList.clear();
-        for (PostItem item : allPosts) {
-            if (authorFilter != null && !authorFilter.equals(item.getAuthor())) {
-                continue;
-            }
-            if (!query.isEmpty() && !item.getTitle().toLowerCase(Locale.ROOT).contains(query)) {
-                continue;
-            }
-            postList.add(item);
-        }
-        adapter.notifyDataSetChanged();
-
         if (authorFilter != null) {
             layoutAuthorFilter.setVisibility(View.VISIBLE);
-            textAuthorFilter.setText(authorFilter + "님의 글 (" + postList.size() + "개)");
+            textAuthorFilter.setText(authorFilter + "님의 글");
         } else {
             layoutAuthorFilter.setVisibility(View.GONE);
         }
+        onClickDownload(null);
+    }
 
-        if (!query.isEmpty() || authorFilter != null) {
-            textView.setText(postList.isEmpty()
-                    ? "조건에 맞는 글이 없습니다."
-                    : "전체 " + allPosts.size() + "개 중 " + postList.size() + "개 표시");
-        } else if (!allPosts.isEmpty()) {
-            textView.setText("이미지 로드 성공! (" + allPosts.size() + "개)");
+    private void updateStatus() {
+        if (postList.isEmpty()) {
+            textView.setText("조건에 맞는 이미지가 없습니다.");
+        } else {
+            textView.setText("전체 " + totalCount + "개 중 " + postList.size() + "개 불러옴"
+                    + (nextUrl != null ? " (아래로 내리면 더 불러옵니다)" : ""));
+        }
+        if (authorFilter != null) {
+            textAuthorFilter.setText(authorFilter + "님의 글 (" + totalCount + "개)");
         }
     }
 
@@ -361,15 +435,54 @@ public class MainActivity extends AppCompatActivity {
         Toast.makeText(getApplicationContext(), message, Toast.LENGTH_LONG).show();
     }
 
+    // 토큰을 붙여 GET 요청을 보내고 응답 본문을 문자열로 돌려준다. 200이 아니면 IOException
+    private String httpGet(String apiUrl) throws IOException {
+        HttpURLConnection conn = (HttpURLConnection) new URL(apiUrl).openConnection();
+        try {
+            conn.setRequestProperty("Authorization", "Token " + token);
+            conn.setRequestProperty("Accept", "application/json");
+            conn.setRequestMethod("GET");
+            conn.setConnectTimeout(5000);
+            conn.setReadTimeout(5000);
+
+            int code = conn.getResponseCode();
+            if (code == HttpURLConnection.HTTP_UNAUTHORIZED) {
+                throw new IOException("인증 실패 (401): 설정의 API 토큰을 확인하세요");
+            }
+            if (code != HttpURLConnection.HTTP_OK) {
+                throw new IOException("서버 응답 " + code);
+            }
+            try (InputStream is = conn.getInputStream()) {
+                BufferedReader reader = new BufferedReader(new InputStreamReader(is, "UTF-8"));
+                StringBuilder sb = new StringBuilder();
+                String line;
+                while ((line = reader.readLine()) != null) {
+                    sb.append(line);
+                }
+                return sb.toString();
+            }
+        } finally {
+            conn.disconnect();
+        }
+    }
+
+    // 목록 API 호출: {count, next, previous, results[]} 를 받아 사진까지 내려받는다
     private class CloadImage extends AsyncTask<String, Integer, List<PostItem>> {
 
+        private final boolean append;     // true면 다음 페이지 (기존 목록 뒤에 붙임)
         private String error = null;
+        private String next = null;
+        private int count = 0;
+
+        CloadImage(boolean append) {
+            this.append = append;
+        }
 
         @Override
         protected void onPreExecute() {
             progressBar.setVisibility(View.VISIBLE);
             progressBar.setProgress(0);
-            textView.setText("동기화 중...");
+            textView.setText(append ? "다음 페이지 불러오는 중..." : "동기화 중...");
         }
 
         @Override
@@ -377,47 +490,17 @@ public class MainActivity extends AppCompatActivity {
             List<PostItem> result = new ArrayList<>();
 
             try {
-                String apiUrl = urls[0];
-                URL urlAPI = new URL(apiUrl);
-                HttpURLConnection conn = (HttpURLConnection) urlAPI.openConnection();
-                if (!token.isEmpty()) {
-                    conn.setRequestProperty("Authorization", "Token " + token);
-                }
-                conn.setRequestMethod("GET");
-                conn.setConnectTimeout(5000);
-                conn.setReadTimeout(5000);
+                JSONObject page = new JSONObject(httpGet(urls[0]));
+                count = page.optInt("count", 0);
+                next = page.isNull("next") ? null : page.optString("next", null);
+                JSONArray results = page.getJSONArray("results");   // 서버가 이미 최신순으로 준다
 
-                int responseCode = conn.getResponseCode();
-                if (responseCode != HttpURLConnection.HTTP_OK) {
-                    error = "서버 응답 " + responseCode;
-                    return result;
-                }
-
-                InputStream is = conn.getInputStream();
-                BufferedReader reader = new BufferedReader(new InputStreamReader(is, "UTF-8"));
-                StringBuilder sb = new StringBuilder();
-                String line;
-                while ((line = reader.readLine()) != null) {
-                    sb.append(line);
-                }
-                is.close();
-
-                JSONArray aryJson = new JSONArray(sb.toString());
-
-                // 최신순: 서버가 같은 형식의 ISO 8601 문자열을 주므로 문자열 비교로 정렬된다
-                List<JSONObject> posts = new ArrayList<>();
-                for (int i = 0; i < aryJson.length(); i++) {
-                    posts.add(aryJson.getJSONObject(i));
-                }
-                Collections.sort(posts, (a, b) -> b.optString("published_date", "")
-                        .compareTo(a.optString("published_date", "")));
-
-                for (int i = 0; i < posts.size(); i++) {
+                for (int i = 0; i < results.length(); i++) {
                     if (isCancelled()) {
                         break;
                     }
 
-                    JSONObject postJson = posts.get(i);
+                    JSONObject postJson = results.getJSONObject(i);
                     String imageUrl = postJson.optString("image", "");
 
                     if (imageUrl.isEmpty() || "null".equals(imageUrl)) {
@@ -428,20 +511,24 @@ public class MainActivity extends AppCompatActivity {
                             (HttpURLConnection) new URL(imageUrl).openConnection();
                     imgConn.setConnectTimeout(5000);
                     imgConn.setReadTimeout(5000);
-                    InputStream imgStream = imgConn.getInputStream();
-                    Bitmap bitmap = BitmapFactory.decodeStream(imgStream);
-                    imgStream.close();
+                    Bitmap bitmap;
+                    try (InputStream imgStream = imgConn.getInputStream()) {
+                        bitmap = BitmapFactory.decodeStream(imgStream);
+                    } finally {
+                        imgConn.disconnect();
+                    }
 
                     if (bitmap != null) {
                         result.add(new PostItem(
+                                postJson.getInt("id"),
                                 postJson.optString("author_name", ""),
                                 postJson.optString("title", ""),
-                                postJson.optString("text", ""),
+                                "",     // 본문은 상세 획득 API에서 받는다
                                 postJson.optString("published_date", ""),
                                 bitmap));
                     }
 
-                    publishProgress((i + 1) * 100 / posts.size());
+                    publishProgress((i + 1) * 100 / results.length());
                 }
 
             } catch (IOException | JSONException e) {
@@ -467,13 +554,63 @@ public class MainActivity extends AppCompatActivity {
                 return;
             }
 
-            allPosts.clear();
-            allPosts.addAll(images);
-
-            if (images.isEmpty()) {
-                textView.setText("불러올 이미지가 없습니다.");
+            if (!append) {
+                postList.clear();
+                recyclerView.scrollToPosition(0);
             }
-            applyFilter();
+            postList.addAll(images);
+            adapter.notifyDataSetChanged();
+            nextUrl = next;
+            totalCount = count;
+            updateStatus();
+        }
+    }
+
+    // 획득 API 호출: 이미지 한 장의 본문, 작성 시각, 이미지 크기, 파일 크기를 받는다
+    private class GetDetail extends AsyncTask<String, Void, JSONObject> {
+
+        private final TextView body;
+        private final TextView meta;
+        private String error = null;
+
+        GetDetail(TextView body, TextView meta) {
+            this.body = body;
+            this.meta = meta;
+        }
+
+        @Override
+        protected JSONObject doInBackground(String... urls) {
+            try {
+                return new JSONObject(httpGet(urls[0]));
+            } catch (IOException | JSONException e) {
+                error = e.getMessage();
+                return null;
+            }
+        }
+
+        @Override
+        protected void onPostExecute(JSONObject json) {
+            if (json == null) {
+                body.setText("상세 정보를 불러오지 못했습니다: " + error);
+                return;
+            }
+            body.setText(json.optString("text", ""));
+
+            StringBuilder sb = new StringBuilder("#" + json.optInt("id"));
+            if (!json.isNull("width") && !json.isNull("height")) {
+                sb.append("  ·  ").append(json.optInt("width"))
+                        .append("×").append(json.optInt("height"));
+            }
+            if (!json.isNull("file_size")) {
+                sb.append("  ·  ").append(String.format(Locale.ROOT, "%.1f KB",
+                        json.optLong("file_size") / 1024.0));
+            }
+            String created = json.optString("created_date", "");
+            if (created.length() >= 16) {
+                sb.append("  ·  작성 ").append(created.substring(0, 10))
+                        .append(" ").append(created.substring(11, 16));
+            }
+            meta.setText(sb.toString());
         }
     }
 

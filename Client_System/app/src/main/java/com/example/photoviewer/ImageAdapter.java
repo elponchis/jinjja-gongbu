@@ -43,6 +43,8 @@ public class ImageAdapter extends RecyclerView.Adapter<ImageAdapter.ImageViewHol
         holder.imageView.setImageBitmap(item.getImage());
         holder.textTitle.setText(item.getTitle());
         holder.textBody.setText(item.getText());
+        // 목록 API는 본문을 주지 않는다 (본문은 상세 획득 API에서 받는다)
+        holder.textBody.setVisibility(item.getText().isEmpty() ? View.GONE : View.VISIBLE);
         holder.textAuthor.setText(item.getAuthor());
         holder.textDate.setText(item.getPublishedDate());
 

@@ -4,18 +4,24 @@ import android.graphics.Bitmap;
 
 public class PostItem {
 
+    private final int id;          // 서버 게시물 id (상세 획득 API에 쓴다)
     private final String author;
     private final String title;
     private final String text;
     private final String publishedDate;
     private final Bitmap image;
 
-    public PostItem(String author, String title, String text, String publishedDate, Bitmap image) {
+    public PostItem(int id, String author, String title, String text, String publishedDate, Bitmap image) {
+        this.id = id;
         this.author = author;
         this.title = title;
         this.text = text;
         this.publishedDate = publishedDate;
         this.image = image;
+    }
+
+    public int getId() {
+        return id;
     }
 
     public String getAuthor() {
