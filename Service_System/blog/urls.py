@@ -5,6 +5,8 @@ from . import views
 router = routers.DefaultRouter()
 router.register('Post', views.IntruderImage)
 router.register('images', views.ImageViewSet, basename='image')  # 2-4 이미지 목록, 획득
+router.register('sessions', views.SessionViewSet, basename='session')  # F1 순공 세션
+router.register('segments', views.SegmentViewSet, basename='segment')  # F1 차감 구간
 
 urlpatterns = [
     path('', views.post_list, name='post_list'),

@@ -5,14 +5,17 @@ from django.shortcuts import render, get_object_or_404, redirect
 from django.urls import reverse
 from django.utils import timezone
 from django.utils.http import url_has_allowed_host_and_scheme
-from .models import Post
+from .models import Post, StudySession, Segment
 from .forms import PostForm
 from django.utils.dateparse import parse_date
 from rest_framework import viewsets
+from rest_framework.decorators import action
+from rest_framework.response import Response
 from rest_framework.exceptions import ValidationError
 from rest_framework.pagination import PageNumberPagination
 from rest_framework.permissions import IsAuthenticated
-from .serializers import PostSerializer, ImageListSerializer, ImageDetailSerializer
+from .serializers import (PostSerializer, ImageListSerializer, ImageDetailSerializer,
+                          SessionSerializer, SessionDetailSerializer, SegmentSerializer)
 
 POSTS_PER_PAGE = 10
 MAX_PAGES = 10
@@ -120,6 +123,20 @@ class IntruderImage(viewsets.ModelViewSet):
 #   GET /api_root/images/?date=YYYY-MM-DD&q=제목&author=이름&page=N&size=N  목록 (최신순, 페이지)
 #   GET /api_root/images/<id>/                                             이미지 한 장 획득
 
+def date_param(params):
+    """?date=YYYY-MM-DD 를 date로 바꾼다. 없으면 None, 형식이 틀리거나 없는 날짜면 400."""
+    date_text = params.get('date', '').strip()
+    if not date_text:
+        return None
+    try:
+        day = parse_date(date_text) if len(date_text) == 10 else None
+    except ValueError:          # 형식은 맞지만 없는 날짜 (예: 2026-13-01)
+        day = None
+    if day is None:
+        raise ValidationError({'date': 'YYYY-MM-DD 형식이어야 합니다.'})
+    return day
+
+
 class ImagePagination(PageNumberPagination):
     page_size = 10
     page_size_query_param = 'size'
@@ -136,14 +153,8 @@ class ImageViewSet(viewsets.ReadOnlyModelViewSet):
                  .order_by('-published_date', '-pk'))
         params = self.request.query_params
 
-        date_text = params.get('date', '').strip()
-        if date_text:
-            try:
-                day = parse_date(date_text) if len(date_text) == 10 else None
-            except ValueError:          # 형식은 맞지만 없는 날짜 (예: 2026-13-01)
-                day = None
-            if day is None:
-                raise ValidationError({'date': 'YYYY-MM-DD 형식이어야 합니다.'})
+        day = date_param(params)
+        if day:
             posts = posts.filter(published_date__date=day)
 
         query = params.get('q', '').strip()
@@ -157,3 +168,65 @@ class ImageViewSet(viewsets.ReadOnlyModelViewSet):
 
     def get_serializer_class(self):
         return ImageDetailSerializer if self.action == 'retrieve' else ImageListSerializer
+
+
+# ---------------------------------------------------------------------------
+# F1 순공 세션
+#   POST  /api_root/sessions/                 세션 시작 (Edge)          {started_at}
+#   PATCH /api_root/sessions/<id>/            세션 종료 (Edge)          {ended_at}
+#   GET   /api_root/sessions/?date=&open=1    날짜별 목록 (App)
+#   GET   /api_root/sessions/<id>/            획득, 구간 포함 (App)
+#   GET   /api_root/sessions/summary/?date=   하루 합계: 오늘 순공 (App)
+#   POST  /api_root/segments/                 구간 게시 (Edge)
+#   PATCH /api_root/segments/<id>/            교정 {dismissed} (App, 선택)
+# 모두 로그인한 본인의 데이터만 보인다.
+
+class SessionViewSet(viewsets.ModelViewSet):
+    permission_classes = [IsAuthenticated]
+    pagination_class = None                         # 하루 세션은 몇 개뿐이라 한 번에 준다
+    http_method_names = ['get', 'post', 'patch', 'head', 'options']
+
+    def get_queryset(self):
+        sessions = (StudySession.objects.filter(author=self.request.user)
+                    .prefetch_related('segments'))
+        day = date_param(self.request.query_params)
+        if day:
+            sessions = sessions.filter(started_at__date=day)
+        if self.request.query_params.get('open') == '1':
+            sessions = sessions.filter(ended_at__isnull=True)
+        return sessions
+
+    def get_serializer_class(self):
+        return SessionDetailSerializer if self.action == 'retrieve' else SessionSerializer
+
+    def perform_create(self, serializer):
+        serializer.save(author=self.request.user).recompute()
+
+    def perform_update(self, serializer):
+        serializer.save().recompute()
+
+    @action(detail=False)
+    def summary(self, request):
+        day = date_param(request.query_params) or timezone.localdate()
+        sessions = StudySession.objects.filter(author=request.user, started_at__date=day)
+        now = timezone.now()
+        total = {'seated_sec': 0, 'net_sec': 0}
+        deducted = {kind: 0 for kind, _ in Segment.KIND_CHOICES}
+        for ses in sessions:
+            ses.recompute(now=now, save=False)
+            total['seated_sec'] += ses.seated_sec
+            total['net_sec'] += ses.net_sec
+            for kind, sec in ses.deducted_by_kind(now=now).items():
+                deducted[kind] += sec
+        return Response({'date': day.isoformat(), 'sessions': sessions.count(),
+                         **total, 'deducted': deducted})
+
+
+class SegmentViewSet(viewsets.ModelViewSet):
+    permission_classes = [IsAuthenticated]
+    serializer_class = SegmentSerializer
+    pagination_class = None
+    http_method_names = ['get', 'post', 'patch', 'head', 'options']
+
+    def get_queryset(self):
+        return Segment.objects.filter(session__author=self.request.user)

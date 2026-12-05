@@ -496,3 +496,146 @@ class ImageApiTest(TestCase):
         self.assertEqual(self.client.delete(f'{IMAGES_URL}{post.pk}/').status_code, 405)
         self.assertTrue(Post.objects.filter(pk=post.pk).exists())
 
+# ---------------------------------------------------------------------------
+# F1 순공 세션
+
+from datetime import datetime  # noqa: E402
+from zoneinfo import ZoneInfo  # noqa: E402
+
+from .models import StudySession, Segment, merged_seconds  # noqa: E402
+
+KST = ZoneInfo('Asia/Seoul')
+
+
+def kst(h, m=0, s=0, day=5):
+    return datetime(2026, 12, day, h, m, s, tzinfo=KST)
+
+
+class MergedSecondsTest(TestCase):
+    def test_overlap_counted_once(self):
+        # 10:00~10:05 와 10:03~10:08 이 겹치면 8분
+        self.assertEqual(merged_seconds([(kst(10, 0), kst(10, 5)), (kst(10, 3), kst(10, 8))]), 480)
+
+    def test_separate_and_nested(self):
+        iv = [(kst(10, 0), kst(10, 1)), (kst(10, 10), kst(10, 20)), (kst(10, 12), kst(10, 13))]
+        self.assertEqual(merged_seconds(iv), 60 + 600)
+
+    def test_empty(self):
+        self.assertEqual(merged_seconds([]), 0)
+
+
+class SessionApiTest(TestCase):
+    def setUp(self):
+        self.user = User.objects.create_user('tester5667', password='pw')
+        self.other = User.objects.create_user('other5667', password='pw')
+        self.client = APIClient()
+        self.client.credentials(HTTP_AUTHORIZATION='Token ' + Token.objects.create(user=self.user).key)
+
+    def start(self, at, **extra):
+        res = self.client.post('/api_root/sessions/', {'started_at': at.isoformat(), **extra}, format='json')
+        self.assertEqual(res.status_code, 201, res.content)
+        return res.json()['id']
+
+    def seg(self, sid, kind, s, e, **extra):
+        return self.client.post('/api_root/segments/', {
+            'session': sid, 'kind': kind, 'started_at': s.isoformat(), 'ended_at': e.isoformat(), **extra,
+        }, format='json')
+
+    def end(self, sid, at):
+        return self.client.patch(f'/api_root/sessions/{sid}/', {'ended_at': at.isoformat()}, format='json')
+
+    def test_requires_token(self):
+        self.assertEqual(APIClient().get('/api_root/sessions/').status_code, 401)
+
+    def test_t1_seated_without_segments(self):
+        # T1: 10분 착석, 차감 없음 -> 순공 10:00
+        sid = self.start(kst(10, 0))
+        res = self.end(sid, kst(10, 10))
+        self.assertEqual(res.status_code, 200)
+        self.assertEqual((res.json()['seated_sec'], res.json()['net_sec']), (600, 600))
+
+    def test_segments_deducted_and_overlap_once(self):
+        # T4와 같은 형태: 5분 중 휴대폰 1분, 졸음이 휴대폰과 30초 겹침
+        sid = self.start(kst(10, 0))
+        self.assertEqual(self.seg(sid, 'phone', kst(10, 1), kst(10, 2)).status_code, 201)
+        self.assertEqual(self.seg(sid, 'drowsy', kst(10, 1, 30), kst(10, 2, 30)).status_code, 201)
+        data = self.end(sid, kst(10, 5)).json()
+        self.assertEqual(data['seated_sec'], 300)
+        self.assertEqual(data['net_sec'], 300 - 90)
+        self.assertEqual(data['deducted'], {'phone': 60, 'drowsy': 60, 'away': 0})
+
+    def test_detail_includes_segments(self):
+        sid = self.start(kst(10, 0))
+        self.seg(sid, 'away', kst(10, 3), kst(10, 3, 40))
+        self.end(sid, kst(10, 10))
+        data = self.client.get(f'/api_root/sessions/{sid}/').json()
+        self.assertEqual(len(data['segments']), 1)
+        self.assertEqual(data['segments'][0]['duration_sec'], 40)
+        self.assertEqual(data['net_sec'], 560)
+
+    def test_open_session_counts_until_now(self):
+        sid = self.start(timezone.now() - timedelta(minutes=3))
+        data = self.client.get(f'/api_root/sessions/{sid}/').json()
+        self.assertTrue(data['is_open'])
+        self.assertAlmostEqual(data['seated_sec'], 180, delta=5)
+        self.assertEqual(len(self.client.get('/api_root/sessions/?open=1').json()), 1)
+
+    def test_dismiss_restores_net_and_sets_corrected_at(self):
+        sid = self.start(kst(10, 0))
+        seg_id = self.seg(sid, 'phone', kst(10, 1), kst(10, 2)).json()['id']
+        self.end(sid, kst(10, 5))
+        res = self.client.patch(f'/api_root/segments/{seg_id}/', {'dismissed': True}, format='json')
+        self.assertEqual(res.status_code, 200)
+        self.assertIsNotNone(res.json()['corrected_at'])
+        self.assertEqual(self.client.get(f'/api_root/sessions/{sid}/').json()['net_sec'], 300)
+
+    def test_segment_patch_only_dismissed(self):
+        sid = self.start(kst(10, 0))
+        seg_id = self.seg(sid, 'phone', kst(10, 1), kst(10, 2)).json()['id']
+        res = self.client.patch(f'/api_root/segments/{seg_id}/', {'kind': 'drowsy'}, format='json')
+        self.assertEqual(res.status_code, 400)
+
+    def test_segment_validation(self):
+        sid = self.start(kst(10, 0))
+        self.assertEqual(self.seg(sid, 'phone', kst(10, 2), kst(10, 1)).status_code, 400)   # 끝 < 시작
+        self.assertEqual(self.seg(sid, 'phone', kst(9, 59), kst(10, 1)).status_code, 400)  # 세션 시작 전
+        self.end(sid, kst(10, 5))
+        self.assertEqual(self.seg(sid, 'phone', kst(10, 4), kst(10, 6)).status_code, 400)  # 세션 끝 뒤
+        self.assertEqual(self.seg(sid, 'nap', kst(10, 1), kst(10, 2)).status_code, 400)    # 없는 종류
+
+    def test_session_validation(self):
+        sid = self.start(kst(10, 0))
+        self.assertEqual(self.end(sid, kst(9, 0)).status_code, 400)
+        res = self.client.patch(f'/api_root/sessions/{sid}/', {'started_at': kst(9).isoformat()}, format='json')
+        self.assertEqual(res.status_code, 400)
+        self.assertEqual(self.client.delete(f'/api_root/sessions/{sid}/').status_code, 405)
+
+    def test_only_own_sessions(self):
+        mine = self.start(kst(10, 0))
+        theirs = StudySession.objects.create(author=self.other, started_at=kst(11, 0))
+        ids = [s['id'] for s in self.client.get('/api_root/sessions/').json()]
+        self.assertEqual(ids, [mine])
+        self.assertEqual(self.client.get(f'/api_root/sessions/{theirs.id}/').status_code, 404)
+        self.assertEqual(self.seg(theirs.id, 'phone', kst(11, 1), kst(11, 2)).status_code, 400)
+
+    def test_date_filter_and_summary(self):
+        a = self.start(kst(10, 0, day=5))
+        self.end(a, kst(10, 10, day=5))
+        self.seg(a, 'phone', kst(10, 1, day=5), kst(10, 2, day=5))
+        b = self.start(kst(14, 0, day=5))
+        self.end(b, kst(14, 20, day=5))
+        c = self.start(kst(9, 0, day=6))
+        self.end(c, kst(9, 30, day=6))
+
+        self.assertEqual(len(self.client.get('/api_root/sessions/?date=2026-12-05').json()), 2)
+        self.assertEqual(self.client.get('/api_root/sessions/?date=2026-13-01').status_code, 400)
+        data = self.client.get('/api_root/sessions/summary/?date=2026-12-05').json()
+        self.assertEqual(data['sessions'], 2)
+        self.assertEqual(data['seated_sec'], 1800)
+        self.assertEqual(data['net_sec'], 1740)
+        self.assertEqual(data['deducted']['phone'], 60)
+
+    def test_evidence_must_be_own_post(self):
+        sid = self.start(kst(10, 0))
+        post = Post.objects.create(author=self.other, title='5667 x', text='t')
+        self.assertEqual(self.seg(sid, 'phone', kst(10, 1), kst(10, 2), evidence=post.id).status_code, 400)
