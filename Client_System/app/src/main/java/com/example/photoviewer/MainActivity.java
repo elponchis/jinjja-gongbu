@@ -4,6 +4,7 @@ import android.app.AlertDialog;
 import android.app.DatePickerDialog;
 import android.app.Dialog;
 import android.content.DialogInterface;
+import android.content.Intent;
 import android.content.SharedPreferences;
 import android.database.Cursor;
 import android.graphics.Bitmap;
@@ -322,6 +323,11 @@ public class MainActivity extends AppCompatActivity {
                 .show();
     }
 
+    // 오늘 순공 버튼 (F1)
+    public void onClickStudy(View v) {
+        startActivity(new Intent(this, SessionActivity.class));
+    }
+
     // 설정 버튼
     public void onClickSettings(View v) {
         View form = getLayoutInflater().inflate(R.layout.dialog_settings, null);
@@ -435,35 +441,8 @@ public class MainActivity extends AppCompatActivity {
         Toast.makeText(getApplicationContext(), message, Toast.LENGTH_LONG).show();
     }
 
-    // 토큰을 붙여 GET 요청을 보내고 응답 본문을 문자열로 돌려준다. 200이 아니면 IOException
     private String httpGet(String apiUrl) throws IOException {
-        HttpURLConnection conn = (HttpURLConnection) new URL(apiUrl).openConnection();
-        try {
-            conn.setRequestProperty("Authorization", "Token " + token);
-            conn.setRequestProperty("Accept", "application/json");
-            conn.setRequestMethod("GET");
-            conn.setConnectTimeout(5000);
-            conn.setReadTimeout(5000);
-
-            int code = conn.getResponseCode();
-            if (code == HttpURLConnection.HTTP_UNAUTHORIZED) {
-                throw new IOException("인증 실패 (401): 설정의 API 토큰을 확인하세요");
-            }
-            if (code != HttpURLConnection.HTTP_OK) {
-                throw new IOException("서버 응답 " + code);
-            }
-            try (InputStream is = conn.getInputStream()) {
-                BufferedReader reader = new BufferedReader(new InputStreamReader(is, "UTF-8"));
-                StringBuilder sb = new StringBuilder();
-                String line;
-                while ((line = reader.readLine()) != null) {
-                    sb.append(line);
-                }
-                return sb.toString();
-            }
-        } finally {
-            conn.disconnect();
-        }
+        return Api.get(apiUrl, token);
     }
 
     // 목록 API 호출: {count, next, previous, results[]} 를 받아 사진까지 내려받는다

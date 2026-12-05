@@ -27,12 +27,23 @@
             android:id="@+id/btn_save"
             android:layout_width="0dp"
             android:layout_height="50dp"
-            android:layout_weight="1.7"
+            android:layout_weight="1.4"
             android:layout_marginStart="4dp"
             android:paddingHorizontal="8dp"
             android:maxLines="1"
             android:onClick="onClickUpload"
-            android:text="새로운 이미지 게시" />
+            android:text="이미지 게시" />
+
+        <Button
+            android:id="@+id/btn_study"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:layout_marginStart="4dp"
+            android:paddingHorizontal="8dp"
+            android:maxLines="1"
+            android:onClick="onClickStudy"
+            android:text="순공" />
 
         <Button
             android:id="@+id/btn_settings"
