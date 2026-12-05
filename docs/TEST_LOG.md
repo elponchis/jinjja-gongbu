@@ -116,6 +116,24 @@ SPEC의 구간 규칙(3초 창 사용 후보 비율 ≥ 0.6이 2초 지속이면
 2. 박스 모양 조건이 실제로 일했다. D1에서 모양을 보지 않고 신뢰도만 쓰면 17.7% 프레임이 사용으로 잡힌다.
 3. 휴대폰을 들고만 있는 경우(C2)는 사용과 구분되지 않는다. 박스만으로는 화면을 보는지 알 수 없다. SPEC에서 "손에 든 휴대폰 = 사용"으로 정의를 정해 두었다.
 
+## 기본 요구조건 단계 연결 증빙 (2026-12-05)
+
+한 번의 Edge 실행으로 올린 같은 게시물(#69 `5667 person`)이 Edge, Service, Client 세 화면에 모두 보이는지 확인했다.
+
+| 단계 | 확인 내용 | 증빙 |
+|---|---|---|
+| Edge | detect.py 45초 실행 (23:56:10 ~ 23:56:56), 콘솔에 `[ChangeDetection] 201 5667 person \| person 0.90, toilet 0.85` | docs/logs/linkage_20261205_235610.log, docs/captures/linkage_edge_service_235851.jpg (왼쪽 터미널, 경로와 시각) |
+| Service | 웹 `127.0.0.1:8000/post/69/` 에 같은 제목, 이미지, 본문 | docs/captures/linkage_edge_service_235851.jpg (오른쪽 브라우저, 주소창과 작업표시줄 시각) |
+| Client | 실제 휴대폰(SM-M336K, 무선 디버깅 + adb reverse)에서 목록 API로 맨 위에 #69, 상세 API로 `#69 · 320×240 · 34.4 KB · 작성 2026-12-05 23:56` | docs/captures/linkage_app_list_235920.jpg, docs/captures/linkage_app_detail_235926.jpg (상태바 시각 11:59) |
+
+- 목록 API 응답: 전체 61개 중 10개 (페이지 나누기), 최신순 맨 위가 #69
+- 앱 설정: 서버 `http://127.0.0.1:8000` (휴대폰의 8000번을 adb reverse로 노트북 서버에 연결), 토큰 인증
+
+문제와 해결
+- 증상: 실행 로그에 API 토큰이 평문으로 찍혔다 (`[ChangeDetection] token = ...`). 기준 측정 로그는 커밋 전에 가렸지만 원인은 남아 있었다
+- 원인: Edge_System/yolov5/changedetection.py 61행이 토큰을 그대로 출력
+- 해결: 61행을 `<masked>` 출력으로 바꾸고, 이번 로그의 토큰 줄도 가렸다. git 기록에는 토큰이 들어간 적이 없다 (`git log -S` 로 확인)
+
 ## 시나리오 결과
 
 | 날짜 | 번호 | 회차 | 직접 측정 | 시스템 | 오차 | 설정 버전 | 캡처 |

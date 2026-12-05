@@ -1,0 +1,96 @@
+[34m[1mdetect: [0mweights=['yolov5s.pt'], source=0, data=data\coco128.yaml, imgsz=[640, 640], conf_thres=0.25, iou_thres=0.45, max_det=1000, device=, view_img=True, save_txt=False, save_format=0, save_csv=False, save_conf=False, save_crop=False, nosave=False, classes=None, agnostic_nms=False, augment=False, update=False, project=runs\detect, name=exp, exist_ok=False, line_thickness=3, hide_labels=False, hide_conf=False, half=False, dnn=False, vid_stride=1
+YOLOv5  2026-12-1 Python-3.13.7 torch-2.15.0+cpu CPU
+
+Fusing layers... 
+YOLOv5s summary: 124 layers, 7,225,885 parameters, 0 gradients, 16.4 GFLOPs
+1/1: 0...  Success (inf frames 640x480 at 30.00 FPS)
+
+[ChangeDetection] token = <masked>
+[ChangeDetection] min_conf=0.5 appear=3f vanish=15f cooldown=10.0s
+0: 480x640 1 person, 4 bottles, 1 toilet, 157.2ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 96.0ms
+[ChangeDetection] 201 5667 person | person 0.90, toilet 0.85
+0: 480x640 1 person, 4 bottles, 1 toilet, 88.1ms
+0: 480x640 1 person, 4 bottles, 1 toilet, 126.7ms
+0: 480x640 1 person, 5 bottles, 1 toilet, 82.1ms
+0: 480x640 1 person, 4 bottles, 1 toilet, 76.2ms
+0: 480x640 1 person, 4 bottles, 1 toilet, 98.6ms
+0: 480x640 1 person, 4 bottles, 1 toilet, 108.7ms
+0: 480x640 1 person, 4 bottles, 1 toilet, 109.5ms
+0: 480x640 1 person, 3 bottles, 1 toilet, 142.3ms
+0: 480x640 1 person, 3 bottles, 1 toilet, 115.0ms
+0: 480x640 1 person, 4 bottles, 1 toilet, 97.0ms
+0: 480x640 1 person, 3 bottles, 1 toilet, 94.5ms
+0: 480x640 1 person, 3 bottles, 1 toilet, 86.6ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 92.4ms
+0: 480x640 1 person, 3 bottles, 1 toilet, 98.8ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 91.7ms
+0: 480x640 1 person, 3 bottles, 1 toilet, 105.6ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 97.6ms
+0: 480x640 1 person, 3 bottles, 1 toilet, 89.2ms
+0: 480x640 1 person, 3 bottles, 1 toilet, 93.4ms
+0: 480x640 1 person, 3 bottles, 1 toilet, 88.2ms
+0: 480x640 1 person, 3 bottles, 1 toilet, 91.9ms
+0: 480x640 1 person, 4 bottles, 1 toilet, 103.8ms
+0: 480x640 1 person, 3 bottles, 1 toilet, 127.7ms
+0: 480x640 1 person, 4 bottles, 1 toilet, 93.0ms
+0: 480x640 1 person, 3 bottles, 1 toilet, 91.1ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 100.8ms
+0: 480x640 1 person, 4 bottles, 1 toilet, 143.5ms
+0: 480x640 1 person, 4 bottles, 1 toilet, 232.4ms
+0: 480x640 1 person, 3 bottles, 1 toilet, 86.9ms
+0: 480x640 1 person, 3 bottles, 1 toilet, 95.9ms
+0: 480x640 1 person, 3 bottles, 1 toilet, 98.4ms
+0: 480x640 1 person, 3 bottles, 1 toilet, 90.9ms
+0: 480x640 1 person, 4 bottles, 1 toilet, 94.3ms
+0: 480x640 1 person, 4 bottles, 1 toilet, 85.3ms
+0: 480x640 1 person, 3 bottles, 1 toilet, 97.3ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 153.9ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 84.6ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 95.8ms
+0: 480x640 1 person, 3 bottles, 1 toilet, 95.6ms
+0: 480x640 1 person, 3 bottles, 1 toilet, 91.8ms
+0: 480x640 1 person, 3 bottles, 1 toilet, 93.8ms
+0: 480x640 1 person, 4 bottles, 1 toilet, 77.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 101.2ms
+0: 480x640 1 person, 4 bottles, 1 toilet, 97.9ms
+0: 480x640 1 person, 4 bottles, 1 toilet, 95.2ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 181.4ms
+0: 480x640 1 person, 3 bottles, 1 toilet, 131.9ms
+0: 480x640 1 person, 3 bottles, 1 toilet, 105.2ms
+0: 480x640 1 person, 4 bottles, 1 toilet, 123.6ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 145.9ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 93.7ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 104.3ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 187.3ms
+0: 480x640 1 person, 3 bottles, 1 toilet, 113.4ms
+0: 480x640 1 person, 3 bottles, 1 toilet, 136.6ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 122.0ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 111.9ms
+0: 480x640 1 person, 4 bottles, 1 toilet, 96.0ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 91.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 126.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 176.2ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 112.3ms
+0: 480x640 1 person, 3 bottles, 1 toilet, 102.8ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 89.5ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 86.7ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 124.7ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 171.8ms
+0: 480x640 1 person, 3 bottles, 1 toilet, 119.5ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 122.9ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 115.0ms
+0: 480x640 1 person, 4 bottles, 1 toilet, 109.9ms
+0: 480x640 1 person, 3 bottles, 1 toilet, 91.6ms
+0: 480x640 1 person, 3 bottles, 1 toilet, 89.6ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 91.1ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 90.6ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 124.8ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 103.1ms
+0: 480x640 1 person, 3 bottles, 1 toilet, 96.7ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 95.9ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 88.4ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 118.5ms
+0: 480x640 1 person, 3 bottles, 1 toilet, 116.1ms
+0: 480x640 1 person, 4 bottles, 1 toilet, 162.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 120.5ms
