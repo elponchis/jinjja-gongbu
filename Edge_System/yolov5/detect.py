@@ -66,6 +66,7 @@ from utils.general import (
 )
 from utils.torch_utils import select_device, smart_inference_mode
 from changedetection import ChangeDetection  # added
+from study_session import StudySessionRecorder  # added (F1)
 
 
 @smart_inference_mode()
@@ -201,6 +202,8 @@ def run(
 
     # Run inference
     cd = ChangeDetection(names)  # added
+    recorder = StudySessionRecorder(cd.HOST, cd.token)  # added (F1) 착석 판정, 세션 게시
+    quit_requested = False  # added (F1) 검출 창에서 q를 누르면 세션을 닫고 끝낸다
     model.warmup(imgsz=(1 if pt or model.triton else bs, 3, *imgsz))  # warmup
     seen, windows, dt = 0, [], (Profile(device=device), Profile(device=device), Profile(device=device))
     for path, im, im0s, vid_cap, s in dataset:
@@ -247,6 +250,7 @@ def run(
             annotator = Annotator(im0, line_width=line_thickness, example=str(names))
             detected = [0 for i in range(len(names))]  # added
             confs = [0.0 for i in range(len(names))]  # added
+            persons = []  # added (F1) person 박스 (x1, y1, x2, y2)
             if len(det):
                 # Rescale boxes from img_size to im0 size
                 det[:, :4] = scale_boxes(im.shape[2:], det[:, :4], im0.shape).round()
@@ -260,6 +264,8 @@ def run(
                 for *xyxy, conf, cls in reversed(det):
                     detected[int(cls)] = 1  # added
                     confs[int(cls)] = max(confs[int(cls)], float(conf))  # added
+                    if names[int(cls)] == "person" and float(conf) >= StudySessionRecorder.PERSON_CONF:  # added (F1)
+                        persons.append([float(v) for v in xyxy])  # added (F1)
                     c = int(cls)  # integer class
                     label = names[c]
                     confidence = float(conf)
@@ -288,13 +294,15 @@ def run(
 
             # Stream results
             im0 = annotator.result()
+            im0 = recorder.add(persons, im0)  # added (F1) ROI와 세션 상태를 그린다
             if view_img:
                 if platform.system() == "Linux" and p not in windows:
                     windows.append(p)
                     cv2.namedWindow(str(p), cv2.WINDOW_NORMAL | cv2.WINDOW_KEEPRATIO)  # allow window resize (Linux)
                     cv2.resizeWindow(str(p), im0.shape[1], im0.shape[0])
                 cv2.imshow(str(p), im0)
-                cv2.waitKey(1)  # 1 millisecond
+                if cv2.waitKey(1) & 0xFF == ord("q"):  # added (F1) 원래는 cv2.waitKey(1)
+                    quit_requested = True
 
             # Save results (image with detections)
             if save_img:
@@ -319,6 +327,10 @@ def run(
 
         # Print time (inference-only)
         LOGGER.info(f"{s}{'' if len(det) else '(no detections), '}{dt[1].dt * 1e3:.1f}ms")
+        if quit_requested:  # added (F1)
+            break
+
+    recorder.close()  # added (F1) 열린 세션을 닫는다
 
     # Print results
     t = tuple(x.t / seen * 1e3 for x in dt)  # speeds per image
