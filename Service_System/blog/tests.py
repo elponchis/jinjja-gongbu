@@ -455,7 +455,8 @@ class ImageApiTest(TestCase):
         self.assertTrue(item['image'].startswith('http'))
 
     def test_filter_by_date(self):
-        today = timezone.localtime().replace(hour=12, minute=0, second=0, microsecond=0)
+        # 정오로 고정하면 자정 직후에는 미래 글(미공개)이 되어 실패했다. 지금보다 조금 전으로 둔다
+        today = timezone.localtime() - timedelta(seconds=1)
         self.make('5667 오늘', today)
         self.make('5667 어제', today - timedelta(days=1))
         data = self.client.get(IMAGES_URL, {'date': today.date().isoformat()}).json()
@@ -494,3 +495,4 @@ class ImageApiTest(TestCase):
         self.assertEqual(self.client.post(IMAGES_URL, {'title': 'x'}).status_code, 405)
         self.assertEqual(self.client.delete(f'{IMAGES_URL}{post.pk}/').status_code, 405)
         self.assertTrue(Post.objects.filter(pk=post.pk).exists())
+
