@@ -12,7 +12,7 @@ from PIL import Image
 from rest_framework.authtoken.models import Token
 from rest_framework.test import APIClient
 
-from .models import Post
+from .models import Post, DetectorConfig, compute_use_conf, percentile
 
 API_URL = '/api_root/Post/'
 TEST_MEDIA_ROOT = tempfile.mkdtemp()
@@ -524,7 +524,8 @@ class MergedSecondsTest(TestCase):
         self.assertEqual(merged_seconds([]), 0)
 
 
-class SessionApiTest(TestCase):
+class SessionApiBase(TestCase):
+    """세션 API 시험 도우미 (시험 메서드 없음)"""
     def setUp(self):
         self.user = User.objects.create_user('tester5667', password='pw')
         self.other = User.objects.create_user('other5667', password='pw')
@@ -544,6 +545,9 @@ class SessionApiTest(TestCase):
     def end(self, sid, at):
         return self.client.patch(f'/api_root/sessions/{sid}/', {'ended_at': at.isoformat()}, format='json')
 
+
+
+class SessionApiTest(SessionApiBase):
     def test_requires_token(self):
         self.assertEqual(APIClient().get('/api_root/sessions/').status_code, 401)
 
@@ -639,3 +643,121 @@ class SessionApiTest(TestCase):
         sid = self.start(kst(10, 0))
         post = Post.objects.create(author=self.other, title='5667 x', text='t')
         self.assertEqual(self.seg(sid, 'phone', kst(10, 1), kst(10, 2), evidence=post.id).status_code, 400)
+
+
+# ---------------------------------------------------------------------------
+# F2 판정 설정과 캘리브레이션
+
+def boxes(confs, wide=True):
+    return [{'conf': c, 'wide': wide} for c in confs]
+
+
+class ComputeUseConfTest(TestCase):
+    def test_percentile_matches_numpy_linear(self):
+        # numpy.percentile([1, 2, 3, 4], 10) = 1.3, 95 -> 3.85
+        self.assertAlmostEqual(percentile([4, 1, 3, 2], 10), 1.3)
+        self.assertAlmostEqual(percentile([4, 1, 3, 2], 95), 3.85)
+        self.assertEqual(percentile([0.7], 95), 0.7)
+
+    def test_midpoint_of_pen_top_and_phone_bottom(self):
+        # 펜 가로 박스 conf 95퍼센타일과 휴대폰 10퍼센타일의 중간
+        ok, use_conf, c_pen, c_use, _ = compute_use_conf(
+            boxes([0.30, 0.40, 0.60]) + boxes([0.95], wide=False),   # 세로 박스는 세지 않는다
+            boxes([0.80, 0.85, 0.90]))
+        self.assertTrue(ok)
+        self.assertAlmostEqual(c_pen, 0.58)
+        self.assertAlmostEqual(c_use, 0.81)
+        self.assertAlmostEqual(use_conf, (0.58 + 0.81) / 2)
+
+    def test_no_pen_wide_box_and_clamp(self):
+        # 펜이 가로로 잡히지 않으면 c_pen = 0, 결과는 0.5 아래로 내려가지 않는다
+        ok, use_conf, c_pen, _, _ = compute_use_conf([], boxes([0.6, 0.7]))
+        self.assertTrue(ok)
+        self.assertEqual((c_pen, use_conf), (0.0, 0.5))
+
+    def test_fail_when_no_phone_wide_box(self):
+        ok, use_conf, _, _, reason = compute_use_conf(boxes([0.3]), boxes([0.9], wide=False))
+        self.assertFalse(ok)
+        self.assertIsNone(use_conf)
+        self.assertIn('가로 박스', reason)
+
+    def test_fail_when_pen_not_separable(self):
+        ok, _, _, _, reason = compute_use_conf(boxes([0.85, 0.9]), boxes([0.7, 0.8]))
+        self.assertFalse(ok)
+        self.assertIn('구분', reason)
+
+
+class DetectorConfigApiTest(TestCase):
+    URL = '/api_root/config/'
+
+    def setUp(self):
+        self.user = User.objects.create_user('tester5667', password='pw')
+        self.client = APIClient()
+        self.client.credentials(HTTP_AUTHORIZATION='Token ' + Token.objects.create(user=self.user).key)
+
+    def calibrate(self, **extra):
+        body = {'pen': boxes([0.3, 0.5, 0.6]), 'phone': boxes([0.8, 0.85, 0.9]),
+                'hist_pen': [0.1] * 144, 'hist_phone': [0.2] * 144,
+                'roi': [0.1, 0.0, 0.9, 1.0], 'base_height': 0.7, **extra}
+        return self.client.post(self.URL + 'calibrate/', body, format='json')
+
+    def test_requires_token(self):
+        self.assertEqual(APIClient().get(self.URL).status_code, 401)
+
+    def test_default_before_calibration(self):
+        data = self.client.get(self.URL).json()
+        self.assertEqual((data['version'], data['calibrated']), (0, False))
+        self.assertAlmostEqual(data['use_conf'], 0.735)
+        self.assertIsNone(data['hist_phone'])
+
+    def test_calibrate_saves_and_bumps_version(self):
+        res = self.calibrate()
+        self.assertEqual(res.status_code, 200, res.content)
+        data = res.json()
+        self.assertTrue(data['ok'])
+        self.assertEqual((data['version'], data['n_pen'], data['n_phone']), (1, 3, 3))
+        self.assertEqual(data['roi'], [0.1, 0.0, 0.9, 1.0])
+        self.assertEqual(len(data['hist_phone']), 144)
+        self.assertIsNotNone(data['calibrated_at'])
+        self.assertEqual(self.calibrate().json()['version'], 2)
+        self.assertEqual(self.client.get(self.URL).json()['version'], 2)
+
+    def test_failed_calibration_keeps_config(self):
+        self.calibrate()
+        res = self.calibrate(pen=boxes([0.95]), phone=boxes([0.8]))
+        self.assertEqual(res.status_code, 400)
+        self.assertFalse(res.json()['ok'])
+        self.assertEqual(self.client.get(self.URL).json()['version'], 1)
+
+    def test_validation(self):
+        self.assertEqual(self.calibrate(hist_pen=[0.1] * 10).status_code, 400)
+        self.assertEqual(self.calibrate(roi=[0.9, 0, 0.1, 1]).status_code, 400)
+        self.assertEqual(self.calibrate(phone=[{'conf': 1.5, 'wide': True}]).status_code, 400)
+
+    def test_config_is_per_user(self):
+        self.calibrate()
+        other = APIClient()
+        other.credentials(HTTP_AUTHORIZATION='Token ' + Token.objects.create(
+            user=User.objects.create_user('other5667', password='pw')).key)
+        self.assertEqual(other.get(self.URL).json()['version'], 0)
+        self.assertEqual(DetectorConfig.objects.count(), 2)
+
+
+class PhoneSegmentEvidenceTest(SessionApiBase):
+    """F2: Edge는 근거 캡처를 게시해 번호를 받고, 휴대폰 구간에 근거로 붙인다."""
+
+    def test_post_api_returns_id_and_segment_shows_image(self):
+        sid = self.start(kst(10, 0), config_ver=3)
+        post = Post.objects.create(author=self.user, title='5667 phone use', text='conf 0.82')
+        res = self.seg(sid, 'phone', kst(10, 1), kst(10, 2), metric=0.82, evidence=post.id)
+        self.assertEqual(res.status_code, 201, res.content)
+        detail = self.client.get(f'/api_root/sessions/{sid}/').json()
+        self.assertEqual(detail['config_ver'], 3)
+        seg = detail['segments'][0]
+        self.assertEqual((seg['kind'], seg['metric'], seg['evidence']), ('phone', 0.82, post.id))
+        self.assertTrue(seg['evidence_image'].startswith('http://testserver/media/'))
+
+    def test_segment_without_evidence(self):
+        sid = self.start(kst(10, 0))
+        self.seg(sid, 'phone', kst(10, 1), kst(10, 2))
+        self.assertIsNone(self.client.get(f'/api_root/sessions/{sid}/').json()['segments'][0]['evidence_image'])

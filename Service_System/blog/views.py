@@ -5,7 +5,7 @@ from django.shortcuts import render, get_object_or_404, redirect
 from django.urls import reverse
 from django.utils import timezone
 from django.utils.http import url_has_allowed_host_and_scheme
-from .models import Post, StudySession, Segment
+from .models import Post, StudySession, Segment, DetectorConfig, compute_use_conf
 from .forms import PostForm
 from django.utils.dateparse import parse_date
 from rest_framework import viewsets
@@ -15,7 +15,8 @@ from rest_framework.exceptions import ValidationError
 from rest_framework.pagination import PageNumberPagination
 from rest_framework.permissions import IsAuthenticated
 from .serializers import (PostSerializer, ImageListSerializer, ImageDetailSerializer,
-                          SessionSerializer, SessionDetailSerializer, SegmentSerializer)
+                          SessionSerializer, SessionDetailSerializer, SegmentSerializer,
+                          DetectorConfigSerializer, CalibrateSerializer)
 
 POSTS_PER_PAGE = 10
 MAX_PAGES = 10
@@ -230,3 +231,37 @@ class SegmentViewSet(viewsets.ModelViewSet):
 
     def get_queryset(self):
         return Segment.objects.filter(session__author=self.request.user)
+
+
+# ---------------------------------------------------------------------------
+# F2 판정 설정과 캘리브레이션
+#   GET  /api_root/config/             내 설정 (Edge는 시작할 때 읽고, 앱은 캘리브레이션 화면에 표시)
+#   POST /api_root/config/calibrate/   초기 설정 샘플로 임계값 산출. 성공하면 version + 1
+
+class DetectorConfigViewSet(viewsets.ViewSet):
+    permission_classes = [IsAuthenticated]
+
+    def list(self, request):
+        config = DetectorConfig.for_user(request.user)
+        return Response(DetectorConfigSerializer(config).data)
+
+    @action(detail=False, methods=['post'])
+    def calibrate(self, request):
+        data = CalibrateSerializer(data=request.data)
+        data.is_valid(raise_exception=True)
+        v = data.validated_data
+        ok, use_conf, c_pen, c_use, reason = compute_use_conf(v['pen'], v['phone'])
+        if not ok:
+            # 실패하면 설정은 그대로 두고 이유를 돌려준다 (카메라 위치를 바꿔 다시 하도록)
+            return Response({'ok': False, 'reason': reason, 'c_pen': c_pen, 'c_use': c_use},
+                            status=400)
+        config = DetectorConfig.for_user(request.user)
+        config.version += 1
+        config.use_conf, config.c_pen, config.c_use = use_conf, c_pen, c_use
+        config.n_pen, config.n_phone = len(v['pen']), len(v['phone'])
+        for field in ('hist_pen', 'hist_phone', 'roi', 'base_height'):
+            if v.get(field) is not None:
+                setattr(config, field, v[field])
+        config.calibrated_at = timezone.now()
+        config.save()
+        return Response({'ok': True, **DetectorConfigSerializer(config).data})

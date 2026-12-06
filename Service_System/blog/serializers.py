@@ -1,6 +1,6 @@
 from django.contrib.auth.models import User
 from django.utils import timezone
-from blog.models import Post, StudySession, Segment
+from blog.models import Post, StudySession, Segment, DetectorConfig, HIST_BINS
 from rest_framework import serializers
 
 class PostSerializer(serializers.ModelSerializer):
@@ -11,7 +11,8 @@ class PostSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = Post
-        fields = ('author', 'author_name', 'title', 'text', 'created_date', 'published_date', 'image')
+        fields = ('id', 'author', 'author_name', 'title', 'text', 'created_date', 'published_date', 'image')
+        read_only_fields = ('id',)   # Edge가 근거 캡처로 쓸 게시물 번호를 받는다 (F2)
 
     def validate(self, attrs):
         name = attrs.pop('author_name', '').strip()
@@ -69,11 +70,12 @@ class ImageDetailSerializer(ImageListSerializer):
 class SegmentSerializer(serializers.ModelSerializer):
     """구간. Edge가 구간이 끝날 때 한 번에 게시한다. 게시 뒤에는 dismissed(교정)만 바꿀 수 있다."""
     duration_sec = serializers.IntegerField(read_only=True)
+    evidence_image = serializers.SerializerMethodField()   # 근거 캡처 이미지 주소 (앱 표시용)
 
     class Meta:
         model = Segment
         fields = ('id', 'session', 'kind', 'started_at', 'ended_at', 'duration_sec',
-                  'metric', 'evidence', 'dismissed', 'corrected_at')
+                  'metric', 'evidence', 'evidence_image', 'dismissed', 'corrected_at')
         read_only_fields = ('corrected_at',)
 
     def validate(self, attrs):
@@ -97,6 +99,13 @@ class SegmentSerializer(serializers.ModelSerializer):
         if evidence is not None and evidence.author_id != user.id:
             raise serializers.ValidationError({'evidence': '본인의 캡처만 근거로 쓸 수 있습니다.'})
         return attrs
+
+    def get_evidence_image(self, obj):
+        if obj.evidence is None or not obj.evidence.image:
+            return None
+        request = self.context.get('request')
+        url = obj.evidence.image.url
+        return request.build_absolute_uri(url) if request else url
 
     def update(self, instance, validated_data):
         if 'dismissed' in validated_data:
@@ -144,3 +153,52 @@ class SessionDetailSerializer(SessionSerializer):
 
     class Meta(SessionSerializer.Meta):
         fields = SessionSerializer.Meta.fields + ('segments',)
+
+
+# ---------------------------------------------------------------------------
+# F2 판정 설정과 캘리브레이션
+
+class DetectorConfigSerializer(serializers.ModelSerializer):
+    calibrated = serializers.SerializerMethodField()
+
+    class Meta:
+        model = DetectorConfig
+        fields = ('version', 'calibrated', 'calibrated_at', 'roi', 'base_height', 'use_conf', 'ar_max',
+                  'c_pen', 'c_use', 'n_pen', 'n_phone', 'away_sec', 'drowsy_sec', 'hist_pen', 'hist_phone')
+        read_only_fields = fields
+
+    def get_calibrated(self, obj):
+        return obj.version > 0
+
+
+class BoxSampleSerializer(serializers.Serializer):
+    conf = serializers.FloatField(min_value=0, max_value=1)
+    wide = serializers.BooleanField()
+
+
+class CalibrateSerializer(serializers.Serializer):
+    """Edge의 초기 설정(40초)에서 모은 샘플. 임계값은 서버가 산출한다."""
+    pen = BoxSampleSerializer(many=True)
+    phone = BoxSampleSerializer(many=True)
+    hist_pen = serializers.ListField(child=serializers.FloatField(), required=False, allow_null=True)
+    hist_phone = serializers.ListField(child=serializers.FloatField(), required=False, allow_null=True)
+    roi = serializers.ListField(child=serializers.FloatField(min_value=0, max_value=1),
+                                min_length=4, max_length=4, required=False, allow_null=True)
+    base_height = serializers.FloatField(min_value=0, max_value=1, required=False, allow_null=True)
+
+    def validate_hist_pen(self, value):
+        return self._hist(value)
+
+    def validate_hist_phone(self, value):
+        return self._hist(value)
+
+    @staticmethod
+    def _hist(value):
+        if value is not None and len(value) != HIST_BINS:
+            raise serializers.ValidationError(f'색 분포는 {HIST_BINS}칸이어야 합니다.')
+        return value
+
+    def validate_roi(self, value):
+        if value is not None and not (value[0] < value[2] and value[1] < value[3]):
+            raise serializers.ValidationError('x1 < x2, y1 < y2 이어야 합니다.')
+        return value

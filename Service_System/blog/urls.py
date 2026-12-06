@@ -7,6 +7,7 @@ router.register('Post', views.IntruderImage)
 router.register('images', views.ImageViewSet, basename='image')  # 2-4 이미지 목록, 획득
 router.register('sessions', views.SessionViewSet, basename='session')  # F1 순공 세션
 router.register('segments', views.SegmentViewSet, basename='segment')  # F1 차감 구간
+router.register('config', views.DetectorConfigViewSet, basename='config')  # F2 판정 설정, 캘리브레이션
 
 urlpatterns = [
     path('', views.post_list, name='post_list'),
