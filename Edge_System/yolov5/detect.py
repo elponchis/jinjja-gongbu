@@ -202,7 +202,7 @@ def run(
 
     # Run inference
     cd = ChangeDetection(names)  # added
-    recorder = StudySessionRecorder(cd.HOST, cd.token)  # added (F1) 착석 판정, 세션 게시
+    recorder = StudySessionRecorder(cd.HOST, cd.token, cd.USERNAME)  # added (F1, F2) 착석, 휴대폰 사용 판정과 게시
     quit_requested = False  # added (F1) 검출 창에서 q를 누르면 세션을 닫고 끝낸다
     model.warmup(imgsz=(1 if pt or model.triton else bs, 3, *imgsz))  # warmup
     seen, windows, dt = 0, [], (Profile(device=device), Profile(device=device), Profile(device=device))
@@ -251,6 +251,8 @@ def run(
             detected = [0 for i in range(len(names))]  # added
             confs = [0.0 for i in range(len(names))]  # added
             persons = []  # added (F1) person 박스 (x1, y1, x2, y2)
+            phones = []  # added (F2) cell phone 박스 ((x1, y1, x2, y2), conf)
+            raw = im0s[i] if webcam else im0s  # added (F2) 박스를 그리기 전 프레임 (등록 외형 비교용)
             if len(det):
                 # Rescale boxes from img_size to im0 size
                 det[:, :4] = scale_boxes(im.shape[2:], det[:, :4], im0.shape).round()
@@ -266,6 +268,8 @@ def run(
                     confs[int(cls)] = max(confs[int(cls)], float(conf))  # added
                     if names[int(cls)] == "person" and float(conf) >= StudySessionRecorder.PERSON_CONF:  # added (F1)
                         persons.append([float(v) for v in xyxy])  # added (F1)
+                    if names[int(cls)] == "cell phone":  # added (F2)
+                        phones.append(([float(v) for v in xyxy], float(conf)))  # added (F2)
                     c = int(cls)  # integer class
                     label = names[c]
                     confidence = float(conf)
@@ -294,7 +298,7 @@ def run(
 
             # Stream results
             im0 = annotator.result()
-            im0 = recorder.add(persons, im0)  # added (F1) ROI와 세션 상태를 그린다
+            im0 = recorder.add(persons, im0, phones, raw)  # added (F1, F2) ROI, 세션, 휴대폰 상태를 그린다
             if view_img:
                 if platform.system() == "Linux" and p not in windows:
                     windows.append(p)

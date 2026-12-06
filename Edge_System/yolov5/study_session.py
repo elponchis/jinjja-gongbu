@@ -4,6 +4,7 @@ detect.py가 프레임마다 person 박스를 넘기면
   1) 착석 판정 : person 박스 중심이 좌석 ROI 안에 있으면 착석
   2) 세션 분할 : SessionTracker 상태 기계로 세션 시작, 짧은 이탈, 세션 종료를 만든다
   3) 서버 게시 : 세션 시작(POST), 이탈 구간(POST segments), 세션 종료(PATCH)
+  4) F2 휴대폰 사용 : 세션 중에만 phone_usage.PhoneTracker로 사용 구간을 만들고 근거 캡처와 함께 게시
 
 규칙 (초기값, 환경변수로 바꿀 수 있다)
   - 착석이 START_SEC(5초) 이어지면 세션 시작. 시작 시각은 처음 앉은 시각
@@ -17,6 +18,8 @@ from datetime import datetime, timedelta
 
 import cv2
 import requests
+
+from phone_usage import PhoneTracker, crop_of, hist, is_use_candidate, sim
 
 
 def env_float(name, default):
@@ -108,14 +111,19 @@ class SessionTracker:
 class SessionClient:
     """서버 API 호출. 실패해도 검출은 계속되도록 예외를 삼키고 로그만 남긴다."""
 
-    def __init__(self, host, token):
+    def __init__(self, host, token, username=''):
         self.host = host
         self.headers = {'Authorization': 'Token ' + token, 'Accept': 'application/json'}
+        self.username = username
         self.session_id = None
+        self.config_ver = None
 
-    def _call(self, method, path, data):
+    def _call(self, method, path, data, files=None):
         try:
-            res = requests.request(method, self.host + path, json=data, headers=self.headers, timeout=5)
+            if files:   # 근거 캡처 (multipart)
+                res = requests.post(self.host + path, data=data, files=files, headers=self.headers, timeout=10)
+            else:
+                res = requests.request(method, self.host + path, json=data, headers=self.headers, timeout=5)
             if res.status_code >= 400:
                 print('[StudySession]', method, path, res.status_code, res.text[:200])
                 return None
@@ -123,6 +131,22 @@ class SessionClient:
         except requests.RequestException as e:
             print('[StudySession]', method, path, 'failed:', e)
             return None
+
+    def get_config(self):
+        """F2 판정 설정 (GET /api_root/config/). 서버에 닿지 않으면 None (기본값으로 판정)."""
+        return self._call('GET', '/api_root/config/', None)
+
+    def post_evidence(self, image, text):
+        """근거 캡처를 기존 Image Blog 게시물로 올리고 번호를 돌려준다."""
+        ok, buf = cv2.imencode('.jpg', image)
+        if not ok:
+            return None
+        now = datetime.now().astimezone().isoformat()
+        data = self._call('POST', '/api_root/Post/', {
+            'author_name': self.username, 'title': '5667 phone use', 'text': text,
+            'created_date': now, 'published_date': now,
+        }, files={'image': ('phone_use.jpg', buf.tobytes(), 'image/jpeg')})
+        return data.get('id') if data else None
 
     def close_leftovers(self):
         """지난 실행이 강제 종료되어 열린 채 남은 세션을 닫는다.
@@ -143,7 +167,8 @@ class SessionClient:
     def handle(self, event):
         kind = event[0]
         if kind == 'start':
-            data = self._call('POST', '/api_root/sessions/', {'started_at': event[1].isoformat()})
+            data = self._call('POST', '/api_root/sessions/', {'started_at': event[1].isoformat(),
+                                                               'config_ver': self.config_ver})
             self.session_id = data['id'] if data else None
             print('[StudySession] start', self.session_id, event[1].strftime('%H:%M:%S'))
         elif kind == 'away' and self.session_id:
@@ -151,6 +176,16 @@ class SessionClient:
                 'session': self.session_id, 'kind': 'away',
                 'started_at': event[1].isoformat(), 'ended_at': event[2].isoformat()})
             print('[StudySession] away {:.0f}s'.format((event[2] - event[1]).total_seconds()))
+        elif kind == 'phone' and self.session_id:
+            _, start, end, metric, image = event
+            sec = (end - start).total_seconds()
+            evidence = None
+            if image is not None:
+                evidence = self.post_evidence(image, 'phone use {:.0f}s, conf median {}'.format(sec, metric))
+            self._call('POST', '/api_root/segments/', {
+                'session': self.session_id, 'kind': 'phone', 'metric': metric, 'evidence': evidence,
+                'started_at': start.isoformat(), 'ended_at': end.isoformat()})
+            print('[StudySession] phone {:.0f}s metric={} evidence={}'.format(sec, metric, evidence))
         elif kind == 'end' and self.session_id:
             data = self._call('PATCH', '/api_root/sessions/{}/'.format(self.session_id),
                               {'ended_at': event[1].isoformat()})
@@ -161,38 +196,86 @@ class SessionClient:
 
 
 class StudySessionRecorder:
-    """detect.py에서 쓰는 묶음: 착석 판정 + 상태 기계 + 서버 게시 + 화면 표시."""
+    """detect.py에서 쓰는 묶음: 착석 판정 + 세션 상태 기계 + 휴대폰 사용 판정(F2) + 서버 게시 + 화면 표시."""
 
     PERSON_CONF = 0.5
+    DEFAULT_USE_CONF = 0.735   # 캘리브레이션 전 기본값 (1차 측정 데이터에서 얻은 값)
 
-    def __init__(self, host, token):
-        self.roi = parse_roi(os.environ.get('SEAT_ROI', ''))
+    def __init__(self, host, token, username=''):
+        self.client = SessionClient(host, token, username)
+        config = self.client.get_config() or {}
+        # 좌석 ROI: 환경변수 > 캘리브레이션 값 > 기본값
+        if os.environ.get('SEAT_ROI'):
+            self.roi = parse_roi(os.environ['SEAT_ROI'])
+        elif config.get('roi'):
+            self.roi = parse_roi(','.join(str(v) for v in config['roi']))
+        else:
+            self.roi = parse_roi('')
         self.tracker = SessionTracker(
             start_sec=env_float('SEAT_START_SEC', 5),
             blip_sec=env_float('SEAT_BLIP_SEC', 5),
-            away_sec=env_float('SEAT_AWAY_SEC', 120))
-        self.client = SessionClient(host, token)
+            away_sec=env_float('SEAT_AWAY_SEC', config.get('away_sec', 120)))
+        # F2 판정 설정 (GET /api_root/config/)
+        self.use_conf = float(config.get('use_conf', self.DEFAULT_USE_CONF))
+        self.ar_max = float(config.get('ar_max', 1.0))
+        self.hist_pen = config.get('hist_pen')
+        self.hist_phone = config.get('hist_phone')
+        self.client.config_ver = config.get('version')
+        self.phone = PhoneTracker()
         self.client.close_leftovers()
         self.seated = False
+        self.phone_cand = False
         print('[StudySession] roi={} start={}s blip={}s away={}s'.format(
             self.roi, self.tracker.start_sec.seconds, self.tracker.blip_sec.seconds,
             self.tracker.away_sec.seconds))
+        print('[StudySession] phone: config v{} use_conf={:.3f} ar_max={} appearance={}'.format(
+            config.get('version', '-'), self.use_conf, self.ar_max,
+            'on' if self.hist_pen and self.hist_phone else 'off'))
         atexit.register(self.close)   # Ctrl+C로 끝나도 세션을 닫는다
 
     @staticmethod
     def now():
         return datetime.now().astimezone()   # 시간대가 붙은 시각 (서버가 그대로 저장)
 
-    def add(self, person_boxes, image):
+    def phone_candidate(self, phones, raw):
+        """이 프레임에 사용 후보 cell phone이 있는가. 있으면 가장 높은 conf도 돌려준다."""
+        best = None
+        for box, conf in phones:
+            sp = sn = None
+            if raw is not None and self.hist_phone and self.hist_pen:
+                h = hist(crop_of(raw, *box))
+                sp, sn = sim(h, self.hist_phone), sim(h, self.hist_pen)
+            if is_use_candidate(box, conf, self.use_conf, self.ar_max, sp, sn):
+                best = conf if best is None else max(best, conf)
+        return best is not None, best
+
+    def add(self, person_boxes, image, phones=(), raw=None):
+        """person_boxes: [(x1,y1,x2,y2)], phones: [((x1,y1,x2,y2), conf)] cell phone 박스,
+        raw: 박스를 그리기 전 프레임 (등록 외형 비교용)."""
         h, w = image.shape[:2]
+        now = self.now()
         self.seated = is_seated(person_boxes, self.roi, w, h)
-        for event in self.tracker.update(self.seated, self.now()):
+        for event in self.tracker.update(self.seated, now):
+            if event[0] == 'end':
+                # 세션이 끝나면 진행 중인 휴대폰 구간도 세션 끝 시각에 닫는다
+                for seg in self.phone.close(event[1]):
+                    self.client.handle(('phone', seg[0], min(seg[1], event[1]), seg[2], seg[3]))
             self.client.handle(event)
+
+        self.phone_cand, conf = self.phone_candidate(phones, raw)
         self.draw(image)
+        if self.tracker.open:   # 휴대폰 사용은 세션 중에만 판정한다
+            for seg in self.phone.update(self.phone_cand, now, conf, image):
+                self.client.handle(('phone',) + seg)
         return image
 
     def close(self):
-        for event in self.tracker.close(self.now()):
+        now = self.now()
+        end = self.tracker.close(now)
+        if end:
+            for seg in self.phone.close(end[0][1]):
+                self.client.handle(('phone', seg[0], min(seg[1], end[0][1]), seg[2], seg[3]))
+        for event in end:
             self.client.handle(event)
 
     def draw(self, image):
@@ -209,3 +292,10 @@ class StudySessionRecorder:
         else:
             text = 'NO SESSION'
         cv2.putText(image, '5667 ' + text, (8, h - 10), cv2.FONT_HERSHEY_SIMPLEX, 0.6, color, 2)
+        # F2: 휴대폰 사용 상태 (use_ratio, 사용 중이면 빨간색)
+        p = self.phone
+        if t.open:
+            state = 'PHONE USE' if p.active else ('phone?' if p.on is not None else 'phone -')
+            pcolor = (0, 0, 255) if p.active else ((0, 200, 255) if self.phone_cand else (200, 200, 200))
+            cv2.putText(image, '{} ratio {:.2f} (conf>={:.2f})'.format(state, p.ratio(), self.use_conf),
+                        (8, h - 36), cv2.FONT_HERSHEY_SIMPLEX, 0.6, pcolor, 2)
