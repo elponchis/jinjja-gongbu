@@ -1,0 +1,1342 @@
+[34m[1mdetect: [0mweights=['yolov5s.pt'], source=0, data=data\coco128.yaml, imgsz=[640, 640], conf_thres=0.25, iou_thres=0.45, max_det=1000, device=, view_img=True, save_txt=False, save_format=0, save_csv=False, save_conf=False, save_crop=False, nosave=False, classes=None, agnostic_nms=False, augment=False, update=False, project=runs\detect, name=exp, exist_ok=False, line_thickness=3, hide_labels=False, hide_conf=False, half=False, dnn=False, vid_stride=1
+YOLOv5  2026-12-1 Python-3.13.7 torch-2.15.0+cpu CPU
+
+Fusing layers... 
+YOLOv5s summary: 124 layers, 7,225,885 parameters, 0 gradients, 16.4 GFLOPs
+1/1: 0...  Success (inf frames 640x480 at 30.00 FPS)
+
+[ChangeDetection] token = <masked>
+[ChangeDetection] min_conf=0.5 appear=3f vanish=15f cooldown=10.0s
+[StudySession] roi=(0.2, 0.0, 0.8, 1.0) start=5s blip=5s away=120s
+0: 480x640 1 person, 1 bottle, 1 toilet, 134.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 97.9ms
+[ChangeDetection] 201 5667 person | person 0.85, bottle 0.58
+0: 480x640 1 person, 1 bottle, 1 toilet, 104.0ms
+[ChangeDetection] 201 5667 toilet | toilet 0.58
+0: 480x640 1 person, 1 toilet, 100.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 89.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 99.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 86.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 78.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 102.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 108.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 115.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 99.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 146.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 185.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 120.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 96.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 117.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 114.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 169.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 106.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 109.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 99.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 90.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 106.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 88.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 93.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 98.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 97.0ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 1 refrigerator, 126.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 94.1ms
+[StudySession] start 2 01:24:45
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 98.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 95.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 93.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 98.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 106.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 126.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 107.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 112.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 105.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 89.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 96.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 101.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 95.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 113.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 98.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 91.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 100.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 95.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 93.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 103.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 93.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 109.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 97.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 98.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 111.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 97.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 99.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 99.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 105.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 119.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 107.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 104.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 104.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 103.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 104.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 103.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 103.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 99.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 100.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 94.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 106.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 100.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 94.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 107.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 91.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 104.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 94.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 100.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 88.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 99.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 99.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 110.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 91.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 97.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 154.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 107.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 101.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 102.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 111.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 94.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 98.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 94.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 90.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 100.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 90.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 89.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 103.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 127.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 195.2ms
+[ChangeDetection] frames=100 raw=9 sent=3 suppressed=66.7%
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 109.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 110.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 116.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 106.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 91.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 98.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 119.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 103.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 103.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 94.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 97.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 105.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 102.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 104.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 94.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 94.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 86.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 102.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 98.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 177.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 87.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 107.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 87.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 92.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 94.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 93.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 98.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 90.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 102.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 92.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 101.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 93.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 95.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 95.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 97.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 99.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 95.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 98.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 108.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 92.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 94.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 102.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 101.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 91.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 88.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 92.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 102.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 91.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 104.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 93.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 77.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 96.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 95.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 98.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 94.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 87.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 96.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 94.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 86.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 85.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 92.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 90.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 89.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 98.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 88.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 93.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 99.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 97.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 99.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 95.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 89.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 100.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 96.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 87.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 94.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 93.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 95.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 87.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 95.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 108.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 100.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 89.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 90.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 93.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 91.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 91.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 95.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 93.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 89.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 88.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 88.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 88.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 88.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 90.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 91.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 89.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 118.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 90.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 83.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 93.6ms
+[ChangeDetection] frames=200 raw=24 sent=3 suppressed=87.5%
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 94.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 88.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 86.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 89.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 103.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 85.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 88.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 92.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 93.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 91.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 85.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 93.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 89.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 98.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 89.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 97.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 95.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 87.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 87.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 87.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 88.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 99.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 92.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 96.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 96.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 86.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 91.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 98.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 89.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 113.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 92.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 100.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 96.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 89.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 93.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 92.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 98.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 86.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 127.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 92.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 91.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 90.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 83.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 94.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 92.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 78.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 102.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 105.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 193.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 101.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 102.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 82.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 81.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 81.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 91.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 113.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 110.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 93.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 95.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 106.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 99.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 125.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 100.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 86.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 91.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 90.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 86.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 90.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 90.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 89.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 98.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 84.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 89.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 87.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 97.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 119.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 85.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 105.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 123.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 111.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 93.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 93.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 90.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 83.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 83.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 90.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 110.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 88.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 118.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 119.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 80.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 86.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 90.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 101.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 104.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 81.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 80.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 86.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 76.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 81.9ms
+[ChangeDetection] frames=300 raw=32 sent=3 suppressed=90.6%
+0: 480x640 1 person, 1 bottle, 1 toilet, 86.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 76.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 107.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 102.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 91.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 92.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 91.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 83.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 94.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 100.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 88.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 95.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 91.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 85.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 87.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 93.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 86.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 97.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 86.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 99.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 93.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 85.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 84.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 84.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 86.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 95.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 93.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 78.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 74.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 60.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 53.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 60.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 61.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 61.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 71.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 58.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 56.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 69.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 57.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 55.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 59.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 51.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 51.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 61.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 57.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 62.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 57.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 65.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 61.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 56.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 57.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 76.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 63.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 70.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 61.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 54.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 54.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 51.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 62.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 59.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 57.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 58.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 53.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 64.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 54.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 63.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 68.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 60.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 67.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 58.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 64.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 58.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 63.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 55.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 67.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 58.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 61.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 60.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 58.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 71.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 71.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 70.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 64.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 55.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 70.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 72.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 68.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 66.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 69.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 67.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 70.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 65.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 64.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 69.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 67.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 72.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 70.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 68.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 67.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 67.8ms
+[ChangeDetection] frames=400 raw=47 sent=3 suppressed=93.6%
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 66.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 74.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 65.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 74.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 70.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 66.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 81.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 59.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 69.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 66.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 70.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 75.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 73.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 91.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 65.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 59.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 73.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 59.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 65.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 68.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 61.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 66.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 68.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 71.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 70.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 65.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 65.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 84.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 74.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 71.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 67.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 69.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 67.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 70.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 62.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 71.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 63.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 104.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 72.6ms
+0: 480x640 (no detections), 65.0ms
+0: 480x640 (no detections), 65.7ms
+0: 480x640 1 person, 63.3ms
+0: 480x640 1 person, 63.4ms
+0: 480x640 1 person, 84.2ms
+0: 480x640 1 person, 1 bottle, 58.1ms
+0: 480x640 1 person, 1 bottle, 62.6ms
+0: 480x640 1 person, 1 bottle, 61.1ms
+0: 480x640 1 person, 1 bottle, 72.0ms
+0: 480x640 1 person, 1 bottle, 72.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 66.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 57.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 70.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 66.1ms
+[ChangeDetection] vanish toilet
+0: 480x640 1 person, 1 bottle, 1 toilet, 72.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 63.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 71.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 69.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 69.3ms
+[ChangeDetection] 201 5667 toilet | toilet 0.58
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 78.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 69.4ms
+0: 480x640 1 person, 1 toilet, 67.9ms
+0: 480x640 2 persons, 62.0ms
+0: 480x640 2 persons, 1 bottle, 60.7ms
+0: 480x640 2 persons, 1 bottle, 61.3ms
+0: 480x640 2 persons, 1 bottle, 58.4ms
+0: 480x640 2 persons, 1 bottle, 1 toilet, 1 refrigerator, 64.7ms
+0: 480x640 2 persons, 1 bottle, 1 toilet, 1 refrigerator, 62.3ms
+0: 480x640 2 persons, 1 bottle, 1 toilet, 69.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 78.3ms
+0: 480x640 2 persons, 1 bottle, 1 toilet, 65.6ms
+0: 480x640 2 persons, 1 bottle, 1 toilet, 60.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 66.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 60.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 75.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 64.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 66.2ms
+0: 480x640 2 persons, 1 bottle, 1 toilet, 63.8ms
+0: 480x640 1 person, 1 toilet, 69.3ms
+0: 480x640 1 person, 63.1ms
+0: 480x640 1 person, 75.4ms
+0: 480x640 1 person, 1 bottle, 72.5ms
+0: 480x640 1 person, 68.7ms
+0: 480x640 1 person, 72.4ms
+0: 480x640 1 person, 1 toilet, 61.0ms
+0: 480x640 1 person, 1 bottle, 66.6ms
+0: 480x640 1 person, 1 toilet, 1 book, 64.7ms
+0: 480x640 1 person, 1 toilet, 66.6ms
+0: 480x640 1 person, 1 bottle, 72.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 70.5ms
+[ChangeDetection] vanish toilet
+0: 480x640 1 person, 1 bottle, 1 toilet, 66.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 77.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 85.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 62.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 60.8ms
+[ChangeDetection] skip toilet (cooldown 6.4s left)
+0: 480x640 1 person, 1 bottle, 1 toilet, 67.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 74.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 67.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 61.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 66.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 67.4ms
+[ChangeDetection] frames=500 raw=68 sent=4 suppressed=94.1%
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 74.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 66.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 60.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 70.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 64.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 69.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 68.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 67.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 62.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 72.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 69.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 90.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 76.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 70.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 64.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 63.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 64.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 68.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 64.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 77.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 75.5ms
+[ChangeDetection] vanish toilet
+0: 480x640 1 person, 1 bottle, 1 toilet, 61.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 65.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 61.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 57.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 67.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 62.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 71.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 69.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 69.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 71.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 69.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 73.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 70.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 61.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 65.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 69.3ms
+[ChangeDetection] skip toilet (cooldown 2.1s left)
+0: 480x640 1 person, 1 toilet, 68.0ms
+0: 480x640 1 person, 1 toilet, 67.5ms
+0: 480x640 1 person, 1 toilet, 63.1ms
+0: 480x640 1 person, 1 toilet, 76.1ms
+0: 480x640 1 person, 1 toilet, 92.8ms
+0: 480x640 1 person, 1 toilet, 87.1ms
+0: 480x640 1 person, 1 toilet, 65.4ms
+0: 480x640 1 person, 1 toilet, 71.1ms
+0: 480x640 1 person, 1 toilet, 64.0ms
+0: 480x640 1 person, 1 toilet, 67.9ms
+0: 480x640 1 person, 1 toilet, 71.4ms
+0: 480x640 1 person, 1 toilet, 67.1ms
+0: 480x640 1 toilet, 70.4ms
+0: 480x640 1 cat, 1 toilet, 68.3ms
+[ChangeDetection] vanish bottle
+0: 480x640 1 cat, 1 bottle, 1 toilet, 69.4ms
+0: 480x640 1 cat, 1 bottle, 1 toilet, 64.5ms
+[ChangeDetection] 201 5667 cat | cat 0.63
+0: 480x640 1 cat, 1 bottle, 1 toilet, 69.9ms
+0: 480x640 1 person, 1 cat, 1 bottle, 1 toilet, 63.5ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 69.6ms
+0: 480x640 1 bottle, 1 toilet, 77.2ms
+0: 480x640 1 bottle, 1 toilet, 79.5ms
+0: 480x640 1 bottle, 1 toilet, 81.7ms
+0: 480x640 1 bottle, 1 toilet, 86.1ms
+0: 480x640 1 bottle, 1 toilet, 76.4ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 66.2ms
+[ChangeDetection] vanish person
+[ChangeDetection] 201 5667 bottle | bottle 0.56
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 90.7ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 88.9ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 75.2ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 69.0ms
+0: 480x640 1 bottle, 1 toilet, 62.8ms
+0: 480x640 1 bottle, 1 toilet, 86.1ms
+[ChangeDetection] vanish cat
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 78.2ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 77.4ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 71.7ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 60.1ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 65.2ms
+0: 480x640 2 bottles, 1 toilet, 65.0ms
+0: 480x640 2 bottles, 1 toilet, 68.5ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 64.2ms
+0: 480x640 1 bottle, 1 toilet, 71.8ms
+0: 480x640 1 bottle, 1 toilet, 62.1ms
+0: 480x640 1 bottle, 1 toilet, 80.3ms
+0: 480x640 1 bottle, 1 toilet, 67.5ms
+0: 480x640 1 bottle, 1 toilet, 63.9ms
+0: 480x640 2 bottles, 1 toilet, 61.2ms
+0: 480x640 2 bottles, 1 toilet, 63.5ms
+0: 480x640 2 bottles, 1 toilet, 68.5ms
+0: 480x640 2 bottles, 1 toilet, 64.2ms
+0: 480x640 2 bottles, 1 toilet, 66.3ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 63.1ms
+0: 480x640 2 bottles, 1 toilet, 68.7ms
+0: 480x640 2 bottles, 1 toilet, 70.8ms
+0: 480x640 2 bottles, 1 toilet, 63.4ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 62.5ms
+0: 480x640 2 bottles, 1 toilet, 64.1ms
+0: 480x640 1 bottle, 1 toilet, 70.8ms
+0: 480x640 2 bottles, 1 toilet, 66.6ms
+0: 480x640 2 bottles, 1 toilet, 62.6ms
+0: 480x640 2 bottles, 1 toilet, 63.9ms
+0: 480x640 2 bottles, 1 toilet, 57.5ms
+0: 480x640 2 bottles, 1 toilet, 70.7ms
+0: 480x640 2 bottles, 1 toilet, 63.3ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 61.7ms
+[ChangeDetection] frames=600 raw=84 sent=6 suppressed=92.9%
+0: 480x640 2 bottles, 1 toilet, 65.3ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 62.4ms
+0: 480x640 2 bottles, 1 toilet, 66.4ms
+0: 480x640 2 bottles, 1 toilet, 60.3ms
+0: 480x640 2 bottles, 1 toilet, 71.2ms
+0: 480x640 1 bottle, 1 toilet, 66.8ms
+0: 480x640 2 bottles, 1 toilet, 95.9ms
+0: 480x640 2 bottles, 1 toilet, 78.3ms
+0: 480x640 2 bottles, 1 toilet, 79.4ms
+0: 480x640 2 bottles, 1 toilet, 70.5ms
+0: 480x640 2 bottles, 1 toilet, 68.4ms
+0: 480x640 1 bottle, 1 toilet, 65.4ms
+0: 480x640 2 bottles, 1 toilet, 65.2ms
+0: 480x640 2 bottles, 1 toilet, 64.8ms
+0: 480x640 2 bottles, 1 toilet, 65.1ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 61.6ms
+0: 480x640 2 bottles, 1 toilet, 57.4ms
+0: 480x640 2 bottles, 1 toilet, 67.5ms
+0: 480x640 2 bottles, 1 toilet, 67.5ms
+0: 480x640 2 bottles, 1 toilet, 74.9ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 60.3ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 68.3ms
+0: 480x640 2 bottles, 1 toilet, 79.2ms
+0: 480x640 2 bottles, 1 toilet, 67.0ms
+0: 480x640 2 bottles, 1 toilet, 63.3ms
+0: 480x640 2 bottles, 1 toilet, 66.9ms
+0: 480x640 2 bottles, 1 toilet, 67.9ms
+0: 480x640 2 bottles, 1 toilet, 67.9ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 67.0ms
+0: 480x640 1 bottle, 1 toilet, 77.4ms
+0: 480x640 2 bottles, 1 toilet, 75.8ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 69.2ms
+0: 480x640 1 bottle, 1 toilet, 65.4ms
+0: 480x640 1 bottle, 1 toilet, 59.8ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 70.9ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 67.9ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 65.1ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 77.7ms
+0: 480x640 2 bottles, 1 toilet, 89.0ms
+0: 480x640 1 bottle, 1 toilet, 84.6ms
+0: 480x640 1 bottle, 1 toilet, 73.4ms
+0: 480x640 2 bottles, 1 toilet, 68.9ms
+0: 480x640 1 bottle, 1 toilet, 63.7ms
+0: 480x640 2 bottles, 1 toilet, 84.6ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 61.2ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 59.9ms
+0: 480x640 2 bottles, 1 toilet, 59.0ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 63.2ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 65.5ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 63.1ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 66.8ms
+0: 480x640 2 bottles, 1 toilet, 65.2ms
+0: 480x640 2 bottles, 1 toilet, 67.5ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 73.4ms
+0: 480x640 1 bottle, 1 toilet, 62.9ms
+0: 480x640 2 bottles, 1 toilet, 65.5ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 74.5ms
+0: 480x640 2 bottles, 1 toilet, 62.5ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 64.4ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 65.7ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 61.9ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 63.8ms
+0: 480x640 2 bottles, 1 toilet, 69.2ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 65.5ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 63.3ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 66.3ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 58.7ms
+0: 480x640 2 bottles, 1 toilet, 70.8ms
+0: 480x640 2 bottles, 1 toilet, 71.9ms
+0: 480x640 2 bottles, 1 toilet, 66.2ms
+0: 480x640 2 bottles, 1 toilet, 65.3ms
+0: 480x640 2 bottles, 1 toilet, 62.2ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 67.6ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 75.8ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 66.4ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 73.2ms
+0: 480x640 2 bottles, 1 toilet, 64.3ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 72.2ms
+0: 480x640 2 bottles, 1 toilet, 71.0ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 64.4ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 64.1ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 70.5ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 68.3ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 71.0ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 67.4ms
+0: 480x640 2 bottles, 1 toilet, 65.3ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 72.4ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 65.1ms
+0: 480x640 2 bottles, 1 toilet, 62.9ms
+0: 480x640 2 bottles, 1 toilet, 73.3ms
+0: 480x640 2 bottles, 1 toilet, 67.2ms
+0: 480x640 2 bottles, 1 toilet, 65.0ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 63.4ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 63.9ms
+0: 480x640 2 bottles, 1 toilet, 89.3ms
+0: 480x640 1 bottle, 1 toilet, 72.1ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 72.5ms
+0: 480x640 2 bottles, 1 toilet, 71.1ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 88.4ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 68.2ms
+[ChangeDetection] frames=700 raw=103 sent=6 suppressed=94.2%
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 63.5ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 59.2ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 66.8ms
+0: 480x640 2 bottles, 1 toilet, 68.0ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 72.4ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 79.9ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 68.2ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 61.7ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 75.3ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 69.9ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 67.0ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 63.9ms
+0: 480x640 1 bottle, 1 toilet, 66.9ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 60.2ms
+0: 480x640 2 bottles, 1 toilet, 63.0ms
+0: 480x640 1 bottle, 1 toilet, 63.0ms
+0: 480x640 2 bottles, 1 toilet, 60.2ms
+0: 480x640 1 bottle, 1 toilet, 61.3ms
+0: 480x640 1 bottle, 1 toilet, 64.5ms
+0: 480x640 2 bottles, 1 toilet, 70.2ms
+0: 480x640 2 bottles, 1 toilet, 67.4ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 67.1ms
+0: 480x640 2 bottles, 1 toilet, 72.7ms
+0: 480x640 2 bottles, 1 toilet, 69.8ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 59.6ms
+0: 480x640 2 bottles, 1 toilet, 69.4ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 66.7ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 61.2ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 60.9ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 62.4ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 73.2ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 74.0ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 73.3ms
+0: 480x640 1 bottle, 1 toilet, 75.4ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 66.0ms
+0: 480x640 1 bottle, 1 toilet, 68.4ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 60.1ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 63.6ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 65.5ms
+0: 480x640 2 bottles, 1 toilet, 1 refrigerator, 57.6ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 90.2ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 68.0ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 68.7ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 68.1ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 58.5ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 61.7ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 66.6ms
+0: 480x640 1 bottle, 1 toilet, 69.4ms
+0: 480x640 1 bottle, 1 toilet, 58.8ms
+0: 480x640 1 bottle, 1 toilet, 82.9ms
+0: 480x640 1 bottle, 1 toilet, 62.4ms
+0: 480x640 1 bottle, 1 toilet, 77.2ms
+0: 480x640 1 bottle, 1 toilet, 1 refrigerator, 61.9ms
+0: 480x640 1 bottle, 1 toilet, 65.8ms
+0: 480x640 1 bottle, 1 toilet, 63.7ms
+0: 480x640 1 bottle, 1 toilet, 69.9ms
+0: 480x640 1 bottle, 1 toilet, 63.2ms
+0: 480x640 1 bottle, 1 toilet, 75.7ms
+0: 480x640 2 bottles, 1 toilet, 62.3ms
+0: 480x640 1 bottle, 1 toilet, 69.2ms
+0: 480x640 1 bottle, 69.5ms
+0: 480x640 1 bottle, 72.9ms
+0: 480x640 1 bottle, 62.4ms
+0: 480x640 1 bottle, 1 toilet, 63.7ms
+0: 480x640 1 bottle, 1 toilet, 58.4ms
+0: 480x640 1 bottle, 1 toilet, 65.8ms
+0: 480x640 1 bottle, 1 toilet, 67.0ms
+0: 480x640 1 bottle, 1 toilet, 66.6ms
+0: 480x640 1 bottle, 1 toilet, 65.8ms
+0: 480x640 1 bottle, 1 toilet, 74.8ms
+0: 480x640 1 bottle, 1 toilet, 65.7ms
+0: 480x640 1 bottle, 1 toilet, 67.1ms
+0: 480x640 1 bottle, 1 toilet, 70.5ms
+0: 480x640 1 bottle, 1 toilet, 62.6ms
+0: 480x640 1 bottle, 1 toilet, 75.0ms
+0: 480x640 1 bottle, 1 toilet, 70.1ms
+0: 480x640 1 bottle, 1 toilet, 72.7ms
+0: 480x640 1 bottle, 1 toilet, 66.3ms
+0: 480x640 1 bottle, 1 toilet, 68.2ms
+0: 480x640 1 bottle, 1 toilet, 62.5ms
+0: 480x640 1 bottle, 1 toilet, 68.3ms
+0: 480x640 1 bottle, 1 toilet, 67.7ms
+0: 480x640 1 bottle, 1 toilet, 65.2ms
+0: 480x640 1 bottle, 1 toilet, 77.7ms
+0: 480x640 1 bottle, 1 toilet, 64.1ms
+0: 480x640 1 bottle, 1 toilet, 69.3ms
+0: 480x640 1 bottle, 1 toilet, 59.9ms
+0: 480x640 1 bottle, 1 toilet, 64.6ms
+0: 480x640 1 bottle, 1 toilet, 65.7ms
+0: 480x640 1 bottle, 1 toilet, 64.5ms
+[ChangeDetection] vanish toilet
+0: 480x640 1 bottle, 1 toilet, 70.9ms
+0: 480x640 1 bottle, 1 toilet, 70.0ms
+0: 480x640 1 bottle, 1 toilet, 87.1ms
+0: 480x640 1 bottle, 1 toilet, 70.2ms
+0: 480x640 1 bottle, 1 toilet, 68.0ms
+0: 480x640 1 bottle, 1 toilet, 92.0ms
+0: 480x640 1 bottle, 1 toilet, 67.5ms
+0: 480x640 1 bottle, 1 toilet, 62.4ms
+0: 480x640 1 bottle, 67.2ms
+0: 480x640 1 bottle, 1 toilet, 60.3ms
+[ChangeDetection] frames=800 raw=113 sent=6 suppressed=94.7%
+0: 480x640 1 bottle, 1 toilet, 69.7ms
+0: 480x640 1 bottle, 1 toilet, 72.7ms
+0: 480x640 1 bottle, 1 toilet, 62.0ms
+0: 480x640 1 bottle, 1 toilet, 68.2ms
+0: 480x640 1 bottle, 1 toilet, 65.7ms
+0: 480x640 1 bottle, 1 toilet, 78.5ms
+0: 480x640 1 bottle, 1 toilet, 64.1ms
+0: 480x640 1 bottle, 1 toilet, 71.7ms
+0: 480x640 1 bottle, 1 toilet, 69.6ms
+0: 480x640 1 bottle, 1 toilet, 83.7ms
+0: 480x640 1 bottle, 1 toilet, 69.0ms
+0: 480x640 1 bottle, 1 toilet, 69.1ms
+0: 480x640 1 bottle, 1 toilet, 67.8ms
+0: 480x640 1 bottle, 1 toilet, 62.2ms
+0: 480x640 1 bottle, 1 toilet, 67.2ms
+0: 480x640 1 bottle, 1 toilet, 64.6ms
+0: 480x640 1 bottle, 1 toilet, 75.2ms
+0: 480x640 1 bottle, 1 toilet, 66.1ms
+0: 480x640 1 bottle, 1 toilet, 58.5ms
+0: 480x640 1 bottle, 1 toilet, 64.0ms
+0: 480x640 1 bottle, 1 toilet, 60.0ms
+0: 480x640 1 bottle, 1 toilet, 68.8ms
+0: 480x640 1 bottle, 1 toilet, 63.1ms
+0: 480x640 1 bottle, 1 toilet, 66.1ms
+0: 480x640 1 bottle, 1 toilet, 64.2ms
+0: 480x640 1 bottle, 1 toilet, 60.7ms
+0: 480x640 1 bottle, 1 toilet, 67.6ms
+0: 480x640 1 bottle, 1 toilet, 63.0ms
+0: 480x640 1 bottle, 1 toilet, 80.0ms
+0: 480x640 1 bottle, 1 toilet, 67.8ms
+0: 480x640 1 bottle, 1 toilet, 66.9ms
+0: 480x640 1 bottle, 1 toilet, 65.7ms
+0: 480x640 1 bottle, 1 toilet, 77.9ms
+0: 480x640 1 bottle, 1 toilet, 64.1ms
+0: 480x640 1 bottle, 1 toilet, 63.2ms
+0: 480x640 1 bottle, 1 toilet, 62.7ms
+0: 480x640 1 bottle, 1 toilet, 73.2ms
+0: 480x640 1 bottle, 1 toilet, 66.9ms
+0: 480x640 1 bottle, 1 toilet, 65.4ms
+0: 480x640 1 bottle, 1 toilet, 66.1ms
+0: 480x640 1 bottle, 1 toilet, 65.3ms
+0: 480x640 1 bottle, 1 toilet, 70.4ms
+[ChangeDetection] vanish bottle
+0: 480x640 1 bottle, 1 toilet, 71.6ms
+0: 480x640 1 bottle, 1 toilet, 72.9ms
+0: 480x640 1 bottle, 1 toilet, 66.6ms
+0: 480x640 1 bottle, 1 toilet, 63.4ms
+0: 480x640 1 bottle, 1 toilet, 61.3ms
+0: 480x640 1 bottle, 1 toilet, 67.2ms
+0: 480x640 1 bottle, 1 toilet, 66.9ms
+0: 480x640 1 bottle, 1 toilet, 66.5ms
+0: 480x640 1 bottle, 1 toilet, 62.9ms
+0: 480x640 1 bottle, 1 toilet, 73.1ms
+0: 480x640 1 bottle, 1 toilet, 63.4ms
+0: 480x640 1 bottle, 75.7ms
+0: 480x640 1 bottle, 1 toilet, 70.1ms
+0: 480x640 1 bottle, 1 toilet, 59.6ms
+0: 480x640 1 bottle, 1 toilet, 75.1ms
+[ChangeDetection] 201 5667 bottle | bottle 0.55
+0: 480x640 1 bottle, 1 toilet, 69.8ms
+0: 480x640 1 bottle, 1 toilet, 68.4ms
+0: 480x640 1 bottle, 1 toilet, 62.7ms
+0: 480x640 1 bottle, 1 toilet, 61.6ms
+0: 480x640 1 bottle, 1 toilet, 64.5ms
+0: 480x640 1 bottle, 1 toilet, 66.0ms
+0: 480x640 1 bottle, 1 toilet, 65.8ms
+0: 480x640 1 bottle, 1 toilet, 71.3ms
+0: 480x640 1 bottle, 1 toilet, 62.7ms
+0: 480x640 1 bottle, 1 toilet, 63.1ms
+0: 480x640 1 bottle, 1 toilet, 63.9ms
+0: 480x640 1 bottle, 1 toilet, 71.8ms
+0: 480x640 1 bottle, 1 toilet, 68.7ms
+0: 480x640 1 bottle, 1 toilet, 67.2ms
+0: 480x640 1 bottle, 1 toilet, 69.0ms
+0: 480x640 1 bottle, 1 toilet, 69.0ms
+0: 480x640 1 bottle, 1 toilet, 65.0ms
+0: 480x640 1 bottle, 1 toilet, 71.7ms
+0: 480x640 1 bottle, 1 toilet, 72.7ms
+0: 480x640 1 bottle, 1 toilet, 68.1ms
+0: 480x640 1 bottle, 1 toilet, 64.1ms
+0: 480x640 1 bottle, 1 toilet, 67.2ms
+0: 480x640 1 bottle, 1 toilet, 66.6ms
+0: 480x640 1 bottle, 1 toilet, 65.2ms
+0: 480x640 1 bottle, 1 toilet, 61.9ms
+0: 480x640 1 bottle, 1 toilet, 80.0ms
+0: 480x640 1 bottle, 1 toilet, 67.7ms
+0: 480x640 1 bottle, 1 toilet, 65.5ms
+0: 480x640 1 bottle, 1 toilet, 66.0ms
+0: 480x640 1 bottle, 1 toilet, 86.5ms
+0: 480x640 1 bottle, 1 toilet, 65.4ms
+0: 480x640 1 bottle, 1 toilet, 76.7ms
+0: 480x640 1 bottle, 1 toilet, 80.0ms
+0: 480x640 1 bottle, 1 toilet, 67.8ms
+0: 480x640 1 bottle, 1 toilet, 62.2ms
+0: 480x640 1 bottle, 1 toilet, 68.9ms
+0: 480x640 1 bottle, 1 toilet, 68.7ms
+0: 480x640 1 bottle, 1 toilet, 61.8ms
+0: 480x640 1 bottle, 1 toilet, 61.4ms
+0: 480x640 1 bottle, 1 toilet, 61.6ms
+0: 480x640 1 bottle, 1 toilet, 91.5ms
+[ChangeDetection] 201 5667 toilet | toilet 0.55
+0: 480x640 1 bottle, 1 toilet, 64.7ms
+0: 480x640 1 bottle, 1 toilet, 75.0ms
+[ChangeDetection] frames=900 raw=114 sent=8 suppressed=93.0%
+0: 480x640 1 bottle, 1 toilet, 64.7ms
+0: 480x640 1 bottle, 1 toilet, 66.4ms
+0: 480x640 1 bottle, 1 toilet, 64.3ms
+0: 480x640 1 bottle, 1 toilet, 79.4ms
+0: 480x640 1 bottle, 1 toilet, 88.7ms
+0: 480x640 1 bottle, 1 toilet, 92.1ms
+0: 480x640 1 bottle, 1 toilet, 67.1ms
+0: 480x640 1 bottle, 1 toilet, 81.2ms
+0: 480x640 1 bottle, 1 toilet, 78.7ms
+0: 480x640 1 bottle, 1 toilet, 86.0ms
+0: 480x640 1 bottle, 1 toilet, 65.7ms
+0: 480x640 1 bottle, 1 toilet, 67.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 65.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 71.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 70.1ms
+0: 480x640 1 person, 1 cat, 1 bottle, 1 toilet, 71.1ms
+0: 480x640 1 person, 2 bottles, 1 toilet, 61.9ms
+[StudySession] away 37s
+0: 480x640 1 person, 1 cat, 1 bottle, 1 toilet, 66.5ms
+[ChangeDetection] 201 5667 person | person 0.76
+0: 480x640 1 person, 1 toilet, 68.7ms
+0: 480x640 1 person, 1 toilet, 76.1ms
+0: 480x640 1 person, 1 toilet, 71.8ms
+0: 480x640 1 person, 1 toilet, 58.0ms
+0: 480x640 1 person, 1 toilet, 60.9ms
+0: 480x640 1 person, 1 toilet, 78.2ms
+0: 480x640 1 person, 82.5ms
+0: 480x640 1 person, 89.0ms
+0: 480x640 1 person, 1 bottle, 77.5ms
+0: 480x640 1 person, 1 bottle, 1 refrigerator, 80.9ms
+0: 480x640 1 person, 1 bottle, 86.0ms
+0: 480x640 1 person, 1 bottle, 1 refrigerator, 80.0ms
+0: 480x640 1 person, 1 bottle, 74.1ms
+0: 480x640 1 person, 1 bottle, 63.9ms
+0: 480x640 1 person, 1 bottle, 66.1ms
+0: 480x640 1 person, 1 bottle, 68.8ms
+0: 480x640 1 person, 1 bottle, 65.2ms
+0: 480x640 1 person, 1 bottle, 71.2ms
+0: 480x640 1 person, 1 bottle, 70.1ms
+[ChangeDetection] vanish toilet
+0: 480x640 1 person, 1 bottle, 62.9ms
+0: 480x640 1 person, 1 bottle, 82.2ms
+0: 480x640 1 person, 1 bottle, 101.6ms
+0: 480x640 1 person, 1 bottle, 61.5ms
+0: 480x640 1 person, 1 bottle, 65.9ms
+0: 480x640 1 person, 1 bottle, 67.2ms
+0: 480x640 1 person, 1 bottle, 61.9ms
+0: 480x640 1 person, 1 bottle, 66.0ms
+0: 480x640 1 person, 1 bottle, 94.8ms
+0: 480x640 1 person, 1 bottle, 155.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 131.2ms
+0: 480x640 1 person, 1 bottle, 132.8ms
+0: 480x640 1 person, 1 bottle, 103.2ms
+0: 480x640 1 person, 1 bottle, 115.2ms
+0: 480x640 1 person, 1 bottle, 120.3ms
+0: 480x640 1 person, 1 bottle, 129.3ms
+0: 480x640 1 person, 1 bottle, 119.2ms
+0: 480x640 1 person, 1 bottle, 102.7ms
+0: 480x640 1 person, 1 bottle, 108.0ms
+0: 480x640 1 person, 1 bottle, 91.5ms
+0: 480x640 1 person, 1 bottle, 87.6ms
+0: 480x640 1 person, 1 bottle, 88.2ms
+0: 480x640 1 person, 1 bottle, 92.4ms
+0: 480x640 1 person, 1 bottle, 76.4ms
+0: 480x640 1 person, 1 bottle, 60.6ms
+0: 480x640 1 person, 1 bottle, 68.5ms
+0: 480x640 1 person, 1 bottle, 68.6ms
+0: 480x640 1 person, 1 bottle, 64.7ms
+0: 480x640 1 person, 1 bottle, 67.2ms
+0: 480x640 1 person, 1 bottle, 58.6ms
+0: 480x640 1 person, 1 bottle, 58.6ms
+0: 480x640 1 person, 1 bottle, 58.5ms
+0: 480x640 1 person, 1 bottle, 95.5ms
+0: 480x640 1 person, 1 bottle, 148.2ms
+0: 480x640 1 person, 1 bottle, 116.0ms
+0: 480x640 1 person, 1 bottle, 128.9ms
+0: 480x640 1 person, 1 bottle, 118.2ms
+0: 480x640 1 person, 1 bottle, 98.4ms
+0: 480x640 1 person, 1 bottle, 97.8ms
+0: 480x640 1 person, 1 bottle, 102.1ms
+0: 480x640 1 person, 1 bottle, 98.0ms
+0: 480x640 1 person, 1 bottle, 112.0ms
+0: 480x640 1 person, 1 bottle, 110.3ms
+0: 480x640 1 person, 1 bottle, 99.3ms
+0: 480x640 1 person, 1 bottle, 94.9ms
+0: 480x640 1 person, 1 bottle, 95.0ms
+0: 480x640 1 person, 1 bottle, 96.6ms
+0: 480x640 1 person, 1 bottle, 100.6ms
+0: 480x640 1 person, 1 bottle, 101.5ms
+0: 480x640 1 person, 1 bottle, 99.6ms
+0: 480x640 1 person, 1 bottle, 1 refrigerator, 95.2ms
+0: 480x640 1 person, 1 bottle, 95.2ms
+0: 480x640 1 person, 1 bottle, 90.2ms
+0: 480x640 1 person, 1 bottle, 101.0ms
+0: 480x640 1 person, 1 bottle, 97.0ms
+0: 480x640 1 person, 1 bottle, 96.3ms
+0: 480x640 1 person, 1 bottle, 95.7ms
+0: 480x640 1 person, 1 bottle, 97.9ms
+0: 480x640 1 person, 1 bottle, 87.3ms
+0: 480x640 1 person, 94.4ms
+0: 480x640 1 person, 1 book, 87.7ms
+0: 480x640 1 person, 91.5ms
+0: 480x640 1 person, 1 toilet, 85.2ms
+[ChangeDetection] frames=1000 raw=125 sent=9 suppressed=92.8%
+0: 480x640 1 person, 82.1ms
+0: 480x640 1 person, 81.8ms
+0: 480x640 1 person, 1 toilet, 88.3ms
+0: 480x640 1 person, 1 toilet, 89.8ms
+0: 480x640 1 person, 1 toilet, 86.3ms
+0: 480x640 1 person, 1 toilet, 88.1ms
+0: 480x640 1 person, 1 toilet, 84.0ms
+0: 480x640 1 person, 1 toilet, 81.2ms
+0: 480x640 1 person, 1 toilet, 82.6ms
+[ChangeDetection] vanish bottle
+0: 480x640 1 person, 1 bottle, 1 toilet, 86.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 101.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 143.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 83.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 66.9ms
+[ChangeDetection] 201 5667 toilet | toilet 0.56
+0: 480x640 1 person, 1 bottle, 1 toilet, 63.9ms
+0: 480x640 1 person, 1 toilet, 71.5ms
+0: 480x640 1 person, 1 toilet, 78.4ms
+0: 480x640 1 person, 1 toilet, 58.0ms
+0: 480x640 1 person, 1 toilet, 58.7ms
+0: 480x640 1 person, 1 toilet, 59.6ms
+0: 480x640 1 person, 1 toilet, 57.3ms
+0: 480x640 1 person, 1 toilet, 67.1ms
+0: 480x640 1 person, 1 toilet, 66.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 55.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 78.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 103.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 82.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 82.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 81.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 88.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 93.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 96.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 89.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 88.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 94.7ms
+[ChangeDetection] 201 5667 bottle | bottle 0.56
+0: 480x640 1 person, 1 bottle, 1 toilet, 99.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 121.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 100.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 92.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 102.1ms
+[ChangeDetection] vanish toilet
+0: 480x640 1 person, 1 bottle, 1 toilet, 93.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 84.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 110.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 100.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 86.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 75.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 82.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 57.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 54.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 58.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 65.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 63.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 62.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 59.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 61.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 54.1ms
+0: 480x640 1 person, 1 toilet, 53.1ms
+0: 480x640 1 person, 1 toilet, 69.1ms
+0: 480x640 1 person, 1 toilet, 64.9ms
+0: 480x640 1 person, 1 toilet, 65.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 61.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 69.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 69.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 71.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 82.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 67.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 67.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 76.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 72.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 69.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 61.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 62.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 69.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 62.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 68.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 85.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 65.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 61.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 72.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 59.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 65.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 63.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 68.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 68.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 64.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 64.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 62.4ms
+[ChangeDetection] skip toilet (cooldown 2.3s left)
+0: 480x640 1 person, 1 bottle, 1 toilet, 76.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 67.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 63.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 70.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 69.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 69.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 80.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 66.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 89.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 68.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 67.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 68.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 83.1ms
+[ChangeDetection] frames=1100 raw=134 sent=11 suppressed=91.8%
+0: 480x640 1 person, 1 bottle, 1 toilet, 74.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 91.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 61.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 102.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 74.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 78.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 116.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 81.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 70.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 76.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 82.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 87.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 66.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 74.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 71.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 79.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 73.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 70.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 71.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 70.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 73.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 67.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 84.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 78.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 82.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 67.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 81.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 61.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 72.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 56.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 66.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 66.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 62.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 67.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 68.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 63.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 64.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 74.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 69.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 62.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 70.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 66.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 64.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 61.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 62.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 68.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 63.0ms
+0: 480x640 1 person, 1 bottle, 66.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 71.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 70.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 62.7ms
+[ChangeDetection] vanish toilet
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 67.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 71.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 73.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 66.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 81.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 62.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 60.9ms
+[ChangeDetection] 201 5667 toilet | toilet 0.56
+0: 480x640 1 person, 1 bottle, 1 toilet, 60.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 69.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 65.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 65.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 74.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 67.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 62.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 60.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 60.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 68.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 67.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 82.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 61.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 71.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 64.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 65.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 68.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 67.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 63.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 69.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 67.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 68.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 68.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 68.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 74.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 69.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 69.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 64.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 65.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 73.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 68.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 61.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 65.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 68.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 66.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 68.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 75.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 69.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 65.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 69.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 68.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 61.8ms
+[ChangeDetection] frames=1200 raw=143 sent=12 suppressed=91.6%
+0: 480x640 1 person, 1 bottle, 1 toilet, 72.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 71.2ms
+[ChangeDetection] vanish toilet
+0: 480x640 1 person, 1 bottle, 1 toilet, 65.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 68.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 67.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 74.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 59.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 69.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 59.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 66.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 64.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 77.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 73.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 72.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 70.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 66.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 68.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 65.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 64.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 73.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 65.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 73.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 81.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 66.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 63.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 68.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 65.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 73.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 76.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 71.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 65.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 64.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 81.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 59.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 61.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 67.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 93.6ms
+[ChangeDetection] skip toilet (cooldown 2.0s left)
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 61.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 63.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 64.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 63.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 66.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 68.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 83.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 58.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 74.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 66.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 65.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 67.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 67.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 67.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 60.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 71.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 68.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 72.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 69.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 63.5ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 65.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 71.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 62.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 63.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 63.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 62.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 72.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 66.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 73.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 68.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 88.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 82.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 98.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 68.6ms
+0: 480x640 1 person, 1 bottle, 1 refrigerator, 78.3ms
+0: 480x640 1 person, 1 bottle, 1 refrigerator, 67.6ms
+0: 480x640 1 person, 1 bottle, 1 refrigerator, 79.2ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 79.6ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 65.9ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 72.9ms
+[ChangeDetection] vanish toilet
+0: 480x640 1 person, 1 bottle, 1 toilet, 64.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 62.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 1 refrigerator, 67.7ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 65.0ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 68.8ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 73.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 65.1ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 72.3ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 69.4ms
+0: 480x640 1 person, 1 bottle, 1 toilet, 66.2ms
+[StudySession] end 2 seated=141s net=104s
+Speed: 0.8ms pre-process, 77.8ms inference, 1.2ms NMS per image at shape (1, 3, 640, 640)
+Results saved to [1mruns\detect\exp11[0m
