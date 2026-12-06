@@ -1,11 +1,15 @@
 package com.example.photoviewer;
 
 import android.app.AlertDialog;
+import android.content.Intent;
+import android.graphics.Bitmap;
 import android.os.AsyncTask;
 import android.os.Bundle;
 import android.util.TypedValue;
 import android.view.View;
+import android.widget.ImageView;
 import android.widget.LinearLayout;
+import android.widget.ScrollView;
 import android.widget.TextView;
 
 import androidx.appcompat.app.AppCompatActivity;
@@ -26,6 +30,7 @@ import java.util.Locale;
  * GET /api_root/sessions/summary/?date=  하루 합계 (순공, 착석, 종류별 차감)
  * GET /api_root/sessions/?date=          그날의 세션 목록
  * GET /api_root/sessions/<id>/           세션 하나의 구간 (누르면)
+ * F2: 구간을 누르면 근거 캡처(evidence_image)를 보여 준다. 판정 설정 버튼은 캘리브레이션 화면으로 간다.
  */
 public class SessionActivity extends AppCompatActivity {
 
@@ -64,6 +69,8 @@ public class SessionActivity extends AppCompatActivity {
         findViewById(R.id.btnPrevDay).setOnClickListener(v -> moveDay(-1));
         findViewById(R.id.btnNextDay).setOnClickListener(v -> moveDay(1));
         findViewById(R.id.btnRefresh).setOnClickListener(v -> load());
+        findViewById(R.id.btnCalibration).setOnClickListener(
+                v -> startActivity(new Intent(this, CalibrationActivity.class)));
 
         siteUrl = getSharedPreferences(PREFS, MODE_PRIVATE).getString("site_url", "");
         token = getSharedPreferences(PREFS, MODE_PRIVATE).getString("token", "");
@@ -216,28 +223,105 @@ public class SessionActivity extends AppCompatActivity {
             sb.append("시작 ").append(clock(s.optString("started_at"))).append("\n");
             sb.append("끝     ").append(s.optBoolean("is_open") ? "진행 중" : clock(s.optString("ended_at"))).append("\n");
             sb.append("착석 ").append(hms(s.optLong("seated_sec")))
-                    .append("   순공 ").append(hms(s.optLong("net_sec"))).append("\n\n");
+                    .append("   순공 ").append(hms(s.optLong("net_sec")));
+            if (!s.isNull("config_ver")) {
+                sb.append("\n판정 설정 v").append(s.optInt("config_ver"));
+            }
+
+            LinearLayout box = new LinearLayout(SessionActivity.this);
+            box.setOrientation(LinearLayout.VERTICAL);
+            int pad = dp(20);
+            box.setPadding(pad, dp(8), pad, 0);
+            box.addView(text(sb.toString(), 15));
 
             JSONArray segs = s.optJSONArray("segments");
-            if (segs == null || segs.length() == 0) {
-                sb.append("차감 구간 없음");
-            } else {
-                sb.append("차감 구간 ").append(segs.length()).append("개\n");
-                for (int i = 0; i < segs.length(); i++) {
-                    JSONObject g = segs.optJSONObject(i);
-                    sb.append("• ").append(clock(g.optString("started_at"))).append(" ~ ")
-                            .append(clock(g.optString("ended_at"))).append("  ")
-                            .append(kindName(g.optString("kind"))).append(" ")
-                            .append(g.optLong("duration_sec")).append("초");
-                    if (g.optBoolean("dismissed")) {
-                        sb.append(" (교정됨, 차감 안 함)");
-                    }
-                    sb.append("\n");
-                }
+            int n = segs == null ? 0 : segs.length();
+            box.addView(text(n == 0 ? "\n차감 구간 없음" : "\n차감 구간 " + n + "개 (근거 캡처가 있으면 눌러서 봅니다)", 13));
+            for (int i = 0; i < n; i++) {
+                box.addView(segmentRow(segs.optJSONObject(i)));
             }
+            ScrollView scroll = new ScrollView(SessionActivity.this);
+            scroll.addView(box);
             new AlertDialog.Builder(SessionActivity.this)
                     .setTitle("세션 #" + s.optInt("id"))
-                    .setMessage(sb.toString())
+                    .setView(scroll)
+                    .setPositiveButton("닫기", null)
+                    .show();
+        }
+    }
+
+    private int dp(int v) {
+        return (int) (v * getResources().getDisplayMetrics().density);
+    }
+
+    private TextView text(String value, int sp) {
+        TextView t = new TextView(this);
+        t.setText(value);
+        t.setTextSize(TypedValue.COMPLEX_UNIT_SP, sp);
+        return t;
+    }
+
+    // 구간 한 줄: "• 10:01:05 ~ 10:02:07  휴대폰 사용 62초  conf 0.82  [근거]"
+    private View segmentRow(JSONObject g) {
+        StringBuilder sb = new StringBuilder();
+        sb.append("• ").append(clock(g.optString("started_at"))).append(" ~ ")
+                .append(clock(g.optString("ended_at"))).append("  ")
+                .append(kindName(g.optString("kind"))).append(" ")
+                .append(g.optLong("duration_sec")).append("초");
+        if (!g.isNull("metric")) {
+            sb.append(String.format(Locale.ROOT, "  conf %.2f", g.optDouble("metric")));
+        }
+        if (g.optBoolean("dismissed")) {
+            sb.append(" (교정됨, 차감 안 함)");
+        }
+        String image = g.isNull("evidence_image") ? "" : g.optString("evidence_image");
+        if (!image.isEmpty()) {
+            sb.append("  [근거 보기]");
+        }
+        TextView row = text(sb.toString(), 14);
+        row.setPadding(0, dp(8), 0, dp(8));
+        if (!image.isEmpty()) {
+            TypedValue bg = new TypedValue();
+            getTheme().resolveAttribute(android.R.attr.selectableItemBackground, bg, true);
+            row.setBackgroundResource(bg.resourceId);
+            row.setOnClickListener(v -> new LoadEvidence(sb.toString()).execute(image));
+        }
+        return row;
+    }
+
+    /** 근거 캡처 (Edge가 구간 끝에 올린 Image Blog 게시물의 이미지) */
+    private class LoadEvidence extends AsyncTask<String, Void, Bitmap> {
+        private final String caption;
+        private String error;
+
+        LoadEvidence(String caption) {
+            this.caption = caption;
+        }
+
+        @Override
+        protected Bitmap doInBackground(String... urls) {
+            try {
+                return Api.getBitmap(urls[0]);
+            } catch (IOException e) {
+                error = e.getMessage();
+                return null;
+            }
+        }
+
+        @Override
+        protected void onPostExecute(Bitmap bitmap) {
+            if (bitmap == null) {
+                textStatus.setText("근거 캡처를 불러오지 못했습니다: " + error);
+                return;
+            }
+            ImageView image = new ImageView(SessionActivity.this);
+            image.setAdjustViewBounds(true);
+            image.setImageBitmap(bitmap);
+            image.setPadding(dp(8), dp(8), dp(8), 0);
+            new AlertDialog.Builder(SessionActivity.this)
+                    .setTitle("근거 캡처")
+                    .setMessage(caption.replace("  [근거 보기]", "").substring(2))
+                    .setView(image)
                     .setPositiveButton("닫기", null)
                     .show();
         }

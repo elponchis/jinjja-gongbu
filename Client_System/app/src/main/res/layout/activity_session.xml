@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- F1 오늘 순공: 하루 합계(summary API)와 세션 목록(list API), 세션을 누르면 구간(획득 API) -->
+<!-- F1 오늘 순공: 하루 합계(summary API)와 세션 목록(list API), 세션을 누르면 구간(획득 API)
+     F2 판정 설정 버튼: 캘리브레이션 화면 -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/sessionRoot"
     android:layout_width="match_parent"
@@ -81,6 +82,16 @@
         android:paddingHorizontal="16dp"
         android:paddingVertical="8dp"
         android:textSize="14sp" />
+
+    <Button
+        android:id="@+id/btnCalibration"
+        style="?attr/borderlessButtonStyle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:minHeight="0dp"
+        android:text="판정 설정 (펜과 휴대폰 등록)"
+        android:textSize="13sp" />
 
     <TextView
         android:id="@+id/textSessionStatus"

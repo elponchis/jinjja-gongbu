@@ -34,6 +34,10 @@
         <activity
             android:name=".SessionActivity"
             android:exported="false" />
+        <!-- F2 판정 설정 (캘리브레이션 결과) -->
+        <activity
+            android:name=".CalibrationActivity"
+            android:exported="false" />
     </application>
 
 </manifest>
