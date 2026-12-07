@@ -5,6 +5,7 @@ detect.py가 프레임마다 person 박스를 넘기면
   2) 세션 분할 : SessionTracker 상태 기계로 세션 시작, 짧은 이탈, 세션 종료를 만든다
   3) 서버 게시 : 세션 시작(POST), 이탈 구간(POST segments), 세션 종료(PATCH)
   4) F2 휴대폰 사용 : 세션 중에만 phone_usage.PhoneTracker로 사용 구간을 만들고 근거 캡처와 함께 게시
+  5) F3 졸음 : 세션 중에만 drowsy.DrowsyTracker로 착석 person 박스의 엎드림과 정지를 보고 졸음 구간을 게시
 
 규칙 (초기값, 환경변수로 바꿀 수 있다)
   - 착석이 START_SEC(5초) 이어지면 세션 시작. 시작 시각은 처음 앉은 시각
@@ -19,6 +20,7 @@ from datetime import datetime, timedelta
 import cv2
 import requests
 
+from drowsy import DrowsyTracker, box_metrics
 from phone_usage import PhoneTracker, crop_of, hist, is_use_candidate, sim
 
 
@@ -40,15 +42,18 @@ def parse_roi(text):
     return 0.2, 0.0, 0.8, 1.0
 
 
-def is_seated(person_boxes, roi, img_w, img_h):
-    """person 박스 중 하나라도 중심이 ROI 안이면 착석."""
+def seated_box(person_boxes, roi, img_w, img_h):
+    """중심이 ROI 안인 person 박스 중 가장 큰 것 (착석한 사람). 없으면 None."""
     x1, y1, x2, y2 = roi
-    for bx1, by1, bx2, by2 in person_boxes:
+    best = None
+    for box in person_boxes:
+        bx1, by1, bx2, by2 = box
         cx = (bx1 + bx2) / 2 / img_w
         cy = (by1 + by2) / 2 / img_h
         if x1 <= cx <= x2 and y1 <= cy <= y2:
-            return True
-    return False
+            if best is None or (bx2 - bx1) * (by2 - by1) > (best[2] - best[0]) * (best[3] - best[1]):
+                best = box
+    return best
 
 
 class SessionTracker:
@@ -108,6 +113,10 @@ class SessionTracker:
         return [('end', self.last_seen if self.absent else now)]
 
 
+EVIDENCE_TITLE = {'phone': '5667 phone use', 'drowsy': '5667 drowsy'}
+METRIC_TEXT = {'phone': 'conf median', 'drowsy': 'height/h0 median'}
+
+
 class SessionClient:
     """서버 API 호출. 실패해도 검출은 계속되도록 예외를 삼키고 로그만 남긴다."""
 
@@ -136,16 +145,16 @@ class SessionClient:
         """F2 판정 설정 (GET /api_root/config/). 서버에 닿지 않으면 None (기본값으로 판정)."""
         return self._call('GET', '/api_root/config/', None)
 
-    def post_evidence(self, image, text):
+    def post_evidence(self, image, kind, text):
         """근거 캡처를 기존 Image Blog 게시물로 올리고 번호를 돌려준다."""
         ok, buf = cv2.imencode('.jpg', image)
         if not ok:
             return None
         now = datetime.now().astimezone().isoformat()
         data = self._call('POST', '/api_root/Post/', {
-            'author_name': self.username, 'title': '5667 phone use', 'text': text,
+            'author_name': self.username, 'title': EVIDENCE_TITLE[kind], 'text': text,
             'created_date': now, 'published_date': now,
-        }, files={'image': ('phone_use.jpg', buf.tobytes(), 'image/jpeg')})
+        }, files={'image': (kind + '.jpg', buf.tobytes(), 'image/jpeg')})
         return data.get('id') if data else None
 
     def close_leftovers(self):
@@ -176,16 +185,17 @@ class SessionClient:
                 'session': self.session_id, 'kind': 'away',
                 'started_at': event[1].isoformat(), 'ended_at': event[2].isoformat()})
             print('[StudySession] away {:.0f}s'.format((event[2] - event[1]).total_seconds()))
-        elif kind == 'phone' and self.session_id:
+        elif kind in EVIDENCE_TITLE and self.session_id:   # phone (F2), drowsy (F3): 근거 캡처와 함께
             _, start, end, metric, image = event
             sec = (end - start).total_seconds()
             evidence = None
             if image is not None:
-                evidence = self.post_evidence(image, 'phone use {:.0f}s, conf median {}'.format(sec, metric))
+                evidence = self.post_evidence(image, kind, '{} {:.0f}s, {} {}'.format(
+                    kind, sec, METRIC_TEXT[kind], metric))
             self._call('POST', '/api_root/segments/', {
-                'session': self.session_id, 'kind': 'phone', 'metric': metric, 'evidence': evidence,
+                'session': self.session_id, 'kind': kind, 'metric': metric, 'evidence': evidence,
                 'started_at': start.isoformat(), 'ended_at': end.isoformat()})
-            print('[StudySession] phone {:.0f}s metric={} evidence={}'.format(sec, metric, evidence))
+            print('[StudySession] {} {:.0f}s metric={} evidence={}'.format(kind, sec, metric, evidence))
         elif kind == 'end' and self.session_id:
             data = self._call('PATCH', '/api_root/sessions/{}/'.format(self.session_id),
                               {'ended_at': event[1].isoformat()})
@@ -196,7 +206,7 @@ class SessionClient:
 
 
 class StudySessionRecorder:
-    """detect.py에서 쓰는 묶음: 착석 판정 + 세션 상태 기계 + 휴대폰 사용 판정(F2) + 서버 게시 + 화면 표시."""
+    """detect.py에서 쓰는 묶음: 착석 판정 + 세션 상태 기계 + 휴대폰 사용(F2) + 졸음(F3) + 서버 게시 + 화면 표시."""
 
     PERSON_CONF = 0.5
     DEFAULT_USE_CONF = 0.735   # 캘리브레이션 전 기본값 (1차 측정 데이터에서 얻은 값)
@@ -222,6 +232,10 @@ class StudySessionRecorder:
         self.hist_phone = config.get('hist_phone')
         self.client.config_ver = config.get('version')
         self.phone = PhoneTracker()
+        # F3 졸음: 기준 높이 h0 (캘리브레이션 1단계, 없으면 세션 첫 30초로 자동), 지속 시간
+        self.base_height = config.get('base_height')
+        self.drowsy_sec = env_float('DROWSY_SEC', config.get('drowsy_sec', 180))
+        self.drowsy = self.new_drowsy()
         self.client.close_leftovers()
         self.seated = False
         self.phone_cand = False
@@ -231,7 +245,12 @@ class StudySessionRecorder:
         print('[StudySession] phone: config v{} use_conf={:.3f} ar_max={} appearance={}'.format(
             config.get('version', '-'), self.use_conf, self.ar_max,
             'on' if self.hist_pen and self.hist_phone else 'off'))
+        print('[StudySession] drowsy: h0={} drowsy_sec={:.0f}s'.format(
+            self.base_height or 'auto (first 30s)', self.drowsy_sec))
         atexit.register(self.close)   # Ctrl+C로 끝나도 세션을 닫는다
+
+    def new_drowsy(self):
+        return DrowsyTracker(h0=self.base_height, drowsy_sec=self.drowsy_sec)
 
     @staticmethod
     def now():
@@ -254,12 +273,11 @@ class StudySessionRecorder:
         raw: 박스를 그리기 전 프레임 (등록 외형 비교용)."""
         h, w = image.shape[:2]
         now = self.now()
-        self.seated = is_seated(person_boxes, self.roi, w, h)
+        box = seated_box(person_boxes, self.roi, w, h)
+        self.seated = box is not None
         for event in self.tracker.update(self.seated, now):
             if event[0] == 'end':
-                # 세션이 끝나면 진행 중인 휴대폰 구간도 세션 끝 시각에 닫는다
-                for seg in self.phone.close(event[1]):
-                    self.client.handle(('phone', seg[0], min(seg[1], event[1]), seg[2], seg[3]))
+                self.close_segments(event[1])
             self.client.handle(event)
 
         self.phone_cand, conf = self.phone_candidate(phones, raw)
@@ -267,14 +285,21 @@ class StudySessionRecorder:
         if self.tracker.open:   # 휴대폰 사용은 세션 중에만 판정한다
             for seg in self.phone.update(self.phone_cand, now, conf, image):
                 self.client.handle(('phone',) + seg)
+            for seg in self.drowsy.update(box_metrics(box, w, h) if box else None, now, image):
+                self.client.handle(('drowsy',) + seg)
         return image
 
+    def close_segments(self, end):
+        """세션이 끝날 때 진행 중인 휴대폰, 졸음 구간을 세션 끝 시각에 닫는다."""
+        for kind, tracker in (('phone', self.phone), ('drowsy', self.drowsy)):
+            for seg in tracker.close(end):
+                self.client.handle((kind, seg[0], min(seg[1], end), seg[2], seg[3]))
+        self.drowsy = self.new_drowsy()   # 다음 세션은 정지 판정 기록, 자동 h0를 새로 시작
+
     def close(self):
-        now = self.now()
-        end = self.tracker.close(now)
+        end = self.tracker.close(self.now())
         if end:
-            for seg in self.phone.close(end[0][1]):
-                self.client.handle(('phone', seg[0], min(seg[1], end[0][1]), seg[2], seg[3]))
+            self.close_segments(end[0][1])
         for event in end:
             self.client.handle(event)
 
@@ -299,3 +324,17 @@ class StudySessionRecorder:
             pcolor = (0, 0, 255) if p.active else ((0, 200, 255) if self.phone_cand else (200, 200, 200))
             cv2.putText(image, '{} ratio {:.2f} (conf>={:.2f})'.format(state, p.ratio(), self.use_conf),
                         (8, h - 36), cv2.FONT_HERSHEY_SIMPLEX, 0.6, pcolor, 2)
+            # F3: 졸음 상태 (높이/h0, 움직임, 조건 지속 시간)
+            d = self.drowsy
+            if d.h0 is None:
+                text, dcolor = 'drowsy - learning h0', (200, 200, 200)
+            else:
+                hr = d.last_ratio or 0.0
+                if d.active:
+                    text, dcolor = 'DROWSY', (0, 0, 255)
+                elif d.cond_start is not None:
+                    text, dcolor = 'drowsy? {:.0f}s'.format((self.now() - d.cond_start).total_seconds()), (0, 200, 255)
+                else:
+                    text, dcolor = 'drowsy -', (200, 200, 200)
+                text += ' h/h0 {:.2f} move {:.3f}'.format(hr, d.motion())
+            cv2.putText(image, text, (8, h - 62), cv2.FONT_HERSHEY_SIMPLEX, 0.6, dcolor, 2)

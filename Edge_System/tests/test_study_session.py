@@ -1,6 +1,6 @@
 """F1 세션 상태 기계 시험 (카메라, 서버 없이 시각을 넣어 돌린다)
 
-    Edge_System\venv\Scripts\python.exe -m unittest discover -s Edge_System\tests -v
+    Edge_System/venv/Scripts/python.exe -m unittest discover -s Edge_System/tests -v
 """
 import sys
 import unittest
@@ -8,7 +8,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'yolov5'))
-from study_session import SessionTracker, is_seated, parse_roi  # noqa: E402
+from study_session import SessionTracker, seated_box, parse_roi  # noqa: E402
 
 T0 = datetime(2026, 12, 6, 10, 0, 0).astimezone()
 FPS = 10
@@ -81,9 +81,9 @@ class TrackerTest(unittest.TestCase):
 class SeatTest(unittest.TestCase):
     def test_center_inside_roi(self):
         roi = (0.2, 0.0, 0.8, 1.0)
-        self.assertTrue(is_seated([(200, 100, 440, 480)], roi, 640, 480))     # 중심 x=0.5
-        self.assertFalse(is_seated([(0, 100, 200, 480)], roi, 640, 480))      # 중심 x=0.16
-        self.assertFalse(is_seated([], roi, 640, 480))
+        self.assertEqual(seated_box([(200, 100, 440, 480)], roi, 640, 480), (200, 100, 440, 480))  # 중심 x=0.5
+        self.assertFalse(seated_box([(0, 100, 200, 480)], roi, 640, 480))      # 중심 x=0.16
+        self.assertFalse(seated_box([], roi, 640, 480))
 
     def test_parse_roi(self):
         self.assertEqual(parse_roi('0.1,0.2,0.9,1'), (0.1, 0.2, 0.9, 1.0))
