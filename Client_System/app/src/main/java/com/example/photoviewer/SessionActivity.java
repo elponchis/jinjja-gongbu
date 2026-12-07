@@ -269,7 +269,10 @@ public class SessionActivity extends AppCompatActivity {
                 .append(kindName(g.optString("kind"))).append(" ")
                 .append(g.optLong("duration_sec")).append("초");
         if (!g.isNull("metric")) {
-            sb.append(String.format(Locale.ROOT, "  conf %.2f", g.optDouble("metric")));
+            // phone: cell phone 신뢰도 중앙값, drowsy: 박스 높이 / 기준 높이 h0 중앙값
+            sb.append("drowsy".equals(g.optString("kind"))
+                    ? String.format(Locale.ROOT, "  자세 높이 %.0f%%", g.optDouble("metric") * 100)
+                    : String.format(Locale.ROOT, "  conf %.2f", g.optDouble("metric")));
         }
         if (g.optBoolean("dismissed")) {
             sb.append(" (교정됨, 차감 안 함)");

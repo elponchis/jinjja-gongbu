@@ -113,7 +113,10 @@ public class CalibrationActivity extends AppCompatActivity {
         sb.append(roi != null && roi.length() == 4
                 ? String.format(Locale.ROOT, "가로 %.2f ~ %.2f", roi.optDouble(0), roi.optDouble(2))
                 : "기본값 (가로 0.20 ~ 0.80)");
-        sb.append("\n기준 자세 높이  ").append(num(c, "base_height", "%.2f"));
+        sb.append("\n기준 자세 높이 h0  ").append(c.isNull("base_height")
+                ? "등록 전 (세션 첫 30초로 자동)" : num(c, "base_height", "%.2f"));
+        sb.append("\n졸음  높이 < 0.6 x h0, 10초간 움직임 < 대각선의 5%가 ")
+                .append(c.optInt("drowsy_sec")).append("초 이어지면 (0.8 x h0로 돌아오면 끝)");
         sb.append("\n자리 이탈 ").append(c.optInt("away_sec")).append("초 이상이면 세션 종료");
         textDetail.setText(sb.toString());
 
