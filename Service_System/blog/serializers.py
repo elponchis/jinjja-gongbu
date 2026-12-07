@@ -117,11 +117,12 @@ class SessionSerializer(serializers.ModelSerializer):
     """목록용. 진행 중인 세션은 지금까지로 계산한 값을 보낸다."""
     is_open = serializers.SerializerMethodField()
     deducted = serializers.SerializerMethodField()
+    timeline = serializers.SerializerMethodField()   # 앱 목록의 시간 막대용 (구간 종류와 시각만)
 
     class Meta:
         model = StudySession
         fields = ('id', 'started_at', 'ended_at', 'is_open', 'seated_sec', 'net_sec',
-                  'deducted', 'config_ver')
+                  'deducted', 'config_ver', 'timeline')
         read_only_fields = ('seated_sec', 'net_sec')
 
     def to_representation(self, obj):
@@ -134,6 +135,11 @@ class SessionSerializer(serializers.ModelSerializer):
 
     def get_deducted(self, obj):
         return obj.deducted_by_kind()
+
+    def get_timeline(self, obj):
+        at = serializers.DateTimeField().to_representation   # started_at과 같은 한국 시간 형식으로
+        return [{'kind': seg.kind, 'started_at': at(seg.started_at), 'ended_at': at(seg.ended_at),
+                 'dismissed': seg.dismissed} for seg in obj.segments.all()]
 
     def validate(self, attrs):
         start = attrs.get('started_at', getattr(self.instance, 'started_at', None))

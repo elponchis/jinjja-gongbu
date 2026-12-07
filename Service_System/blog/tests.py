@@ -577,6 +577,17 @@ class SessionApiTest(SessionApiBase):
         self.assertEqual(data['segments'][0]['duration_sec'], 40)
         self.assertEqual(data['net_sec'], 560)
 
+    def test_list_includes_timeline(self):
+        # 앱 목록의 시간 막대: 구간 종류, 시각, 교정 여부만 보낸다
+        sid = self.start(kst(10, 0))
+        self.seg(sid, 'phone', kst(10, 1), kst(10, 2))
+        self.end(sid, kst(10, 5))
+        row = self.client.get('/api_root/sessions/?date=2026-12-05').json()[0]
+        self.assertEqual(len(row['timeline']), 1)
+        self.assertEqual(set(row['timeline'][0]), {'kind', 'started_at', 'ended_at', 'dismissed'})
+        self.assertEqual(row['timeline'][0]['kind'], 'phone')
+        self.assertEqual(row['timeline'][0]['started_at'][:19], '2026-12-05T10:01:00')   # 한국 시간
+
     def test_open_session_counts_until_now(self):
         sid = self.start(timezone.now() - timedelta(minutes=3))
         data = self.client.get(f'/api_root/sessions/{sid}/').json()
