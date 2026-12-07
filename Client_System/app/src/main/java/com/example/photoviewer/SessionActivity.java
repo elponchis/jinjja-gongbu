@@ -3,8 +3,16 @@ package com.example.photoviewer;
 import android.app.AlertDialog;
 import android.content.Intent;
 import android.graphics.Bitmap;
+import android.graphics.Typeface;
+import android.graphics.drawable.GradientDrawable;
 import android.os.AsyncTask;
 import android.os.Bundle;
+import android.os.Handler;
+import android.os.Looper;
+import android.text.SpannableStringBuilder;
+import android.text.Spanned;
+import android.text.style.ForegroundColorSpan;
+import android.view.Gravity;
 import android.util.TypedValue;
 import android.view.View;
 import android.widget.ImageView;
@@ -31,6 +39,8 @@ import java.util.Locale;
  * GET /api_root/sessions/?date=          그날의 세션 목록
  * GET /api_root/sessions/<id>/           세션 하나의 구간 (누르면)
  * F2: 구간을 누르면 근거 캡처(evidence_image)를 보여 준다. 판정 설정 버튼은 캘리브레이션 화면으로 간다.
+ * 세션은 카드로 보여 주고, 시간 막대(TimelineBar)에 차감 구간을 종류별 색으로 그린다.
+ * 오늘을 보는 중이고 진행 중인 세션이 있으면 30초마다 새로 받는다.
  */
 public class SessionActivity extends AppCompatActivity {
 
@@ -47,6 +57,11 @@ public class SessionActivity extends AppCompatActivity {
     private LinearLayout listSessions;
 
     private LoadDay taskDay;
+    private View btnNextDay;
+    private boolean resumed;
+    private final Handler handler = new Handler(Looper.getMainLooper());
+    private final Runnable autoRefresh = this::load;
+    private static final long REFRESH_MS = 30_000;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -67,7 +82,12 @@ public class SessionActivity extends AppCompatActivity {
 
         findViewById(R.id.btnBack).setOnClickListener(v -> finish());
         findViewById(R.id.btnPrevDay).setOnClickListener(v -> moveDay(-1));
-        findViewById(R.id.btnNextDay).setOnClickListener(v -> moveDay(1));
+        btnNextDay = findViewById(R.id.btnNextDay);
+        btnNextDay.setOnClickListener(v -> moveDay(1));
+        textDay.setOnClickListener(v -> {   // 날짜를 누르면 오늘로
+            day.setTimeInMillis(System.currentTimeMillis());
+            load();
+        });
         findViewById(R.id.btnRefresh).setOnClickListener(v -> load());
         findViewById(R.id.btnCalibration).setOnClickListener(
                 v -> startActivity(new Intent(this, CalibrationActivity.class)));
@@ -79,10 +99,27 @@ public class SessionActivity extends AppCompatActivity {
     @Override
     protected void onResume() {
         super.onResume();
+        resumed = true;
         load();   // 화면으로 돌아올 때마다 진행 중 세션 시간을 새로 받는다
     }
 
+    @Override
+    protected void onPause() {
+        super.onPause();
+        resumed = false;
+        handler.removeCallbacks(autoRefresh);
+    }
+
+    private boolean isToday() {
+        Calendar now = Calendar.getInstance();
+        return day.get(Calendar.YEAR) == now.get(Calendar.YEAR)
+                && day.get(Calendar.DAY_OF_YEAR) == now.get(Calendar.DAY_OF_YEAR);
+    }
+
     private void moveDay(int delta) {
+        if (delta > 0 && isToday()) {
+            return;   // 미래 날짜에는 기록이 없다
+        }
         day.add(Calendar.DAY_OF_MONTH, delta);
         load();
     }
@@ -93,7 +130,10 @@ public class SessionActivity extends AppCompatActivity {
     }
 
     private void load() {
-        textDay.setText(dayText());
+        handler.removeCallbacks(autoRefresh);
+        boolean today = isToday();
+        textDay.setText(today ? dayText() + " (오늘)" : dayText());
+        btnNextDay.setEnabled(!today);
         if (token.isEmpty()) {
             textStatus.setText("설정에서 API 토큰을 입력하세요");
             return;
@@ -128,16 +168,25 @@ public class SessionActivity extends AppCompatActivity {
         }
     }
 
-    // 종류별 차감: {"phone": 60, "drowsy": 0, "away": 30} -> "휴대폰 사용 0:01:00 · 자리 이탈 0:00:30"
-    static String deducted(JSONObject d) {
-        StringBuilder sb = new StringBuilder();
+    // 종류별 차감: {"phone": 60, "drowsy": 0, "away": 30} -> "● 휴대폰 사용 0:01:00 · ● 자리 이탈 0:00:30"
+    // ●는 시간 막대와 같은 색
+    static CharSequence deducted(JSONObject d) {
+        SpannableStringBuilder sb = new SpannableStringBuilder();
         for (String kind : new String[]{"phone", "drowsy", "away"}) {
-            long sec = d.optLong(kind, 0);
+            long sec = d == null ? 0 : d.optLong(kind, 0);
             if (sec > 0) {
-                sb.append(sb.length() > 0 ? " · " : "").append(kindName(kind)).append(" ").append(hms(sec));
+                if (sb.length() > 0) {
+                    sb.append("  ");
+                }
+                int at = sb.length();
+                sb.append("●");
+                sb.setSpan(new ForegroundColorSpan(TimelineBar.color(kind)), at, at + 1,
+                        Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+                // 줄이 바뀌어도 ●와 이름, 시간이 떨어지지 않도록 줄바꿈 없는 공백( )
+                sb.append(" ").append(kindName(kind).replace(' ', ' ')).append(" ").append(hms(sec));
             }
         }
-        return sb.length() > 0 ? sb.toString() : "차감 없음";
+        return sb.length() > 0 ? sb : "차감 없음";
     }
 
     private class LoadDay extends AsyncTask<String, Void, JSONObject[]> {
@@ -169,35 +218,80 @@ public class SessionActivity extends AppCompatActivity {
             }
             JSONObject summary = result[0];
             textNet.setText(hms(summary.optLong("net_sec")));
-            textBreakdown.setText("착석 " + hms(summary.optLong("seated_sec")) + "\n"
-                    + deducted(summary.optJSONObject("deducted") != null
-                    ? summary.optJSONObject("deducted") : new JSONObject()));
+            textBreakdown.setText(new SpannableStringBuilder("착석 " + hms(summary.optLong("seated_sec")) + "\n")
+                    .append(deducted(summary.optJSONObject("deducted"))));
 
             JSONArray list = result[1].optJSONArray("list");
             listSessions.removeAllViews();
             int n = list == null ? 0 : list.length();
-            textStatus.setText(n == 0 ? "이 날의 세션이 없습니다" : "세션 " + n + "개 (누르면 구간을 봅니다)");
+            boolean open = false;
             for (int i = 0; i < n; i++) {
                 listSessions.addView(sessionRow(list.optJSONObject(i)));
+                open |= list.optJSONObject(i).optBoolean("is_open");
+            }
+            if (n == 0) {
+                textStatus.setText(isToday()
+                        ? "아직 오늘의 세션이 없습니다. 노트북에서 detect.py를 켜고 자리에 앉으면 시작됩니다."
+                        : "이 날의 세션이 없습니다");
+            } else {
+                textStatus.setText("세션 " + n + "개 · 누르면 차감 구간과 근거 캡처를 봅니다"
+                        + (open ? " · 진행 중 (30초마다 갱신)" : ""));
+            }
+            if (open && isToday() && resumed) {
+                handler.postDelayed(autoRefresh, REFRESH_MS);
             }
         }
     }
 
+    // 세션 카드: 시간과 순공 / 시간 막대 / 종류별 차감
     private View sessionRow(JSONObject s) {
-        TextView row = new TextView(this);
-        String end = s.optBoolean("is_open") ? "진행 중" : clock(s.optString("ended_at")).substring(0, 5);
-        row.setText(clock(s.optString("started_at")).substring(0, 5) + " ~ " + end
-                + "\n순공 " + hms(s.optLong("net_sec")) + "  (착석 " + hms(s.optLong("seated_sec")) + ")"
-                + "\n" + deducted(s.optJSONObject("deducted") != null ? s.optJSONObject("deducted") : new JSONObject()));
-        row.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
-        int pad = (int) (12 * getResources().getDisplayMetrics().density);
-        row.setPadding(pad, pad, pad, pad);
+        boolean open = s.optBoolean("is_open");
+        LinearLayout card = new LinearLayout(this);
+        card.setOrientation(LinearLayout.VERTICAL);
+        card.setPadding(dp(16), dp(12), dp(16), dp(12));
+        GradientDrawable bg = new GradientDrawable();
+        bg.setCornerRadius(dp(12));
+        bg.setStroke(dp(1), open ? TimelineBar.COLOR_NET : 0x33888888);
+        card.setBackground(bg);
+        card.setForeground(selectable());
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);
+        lp.topMargin = dp(10);
+        card.setLayoutParams(lp);
+
+        LinearLayout head = new LinearLayout(this);
+        head.setGravity(Gravity.CENTER_VERTICAL);
+        String end = open ? "진행 중" : clock(s.optString("ended_at")).substring(0, 5);
+        TextView time = text(clock(s.optString("started_at")).substring(0, 5) + " ~ " + end, 15);
+        time.setTypeface(Typeface.DEFAULT_BOLD);
+        head.addView(time, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1));
+        TextView net = text("순공 " + hms(s.optLong("net_sec")) + "  ›", 15);
+        net.setTypeface(Typeface.DEFAULT_BOLD);
+        head.addView(net);
+        card.addView(head);
+
+        TimelineBar bar = new TimelineBar(this);
+        bar.setData(s.optString("started_at"), open ? null : s.optString("ended_at"), s.optJSONArray("timeline"));
+        LinearLayout.LayoutParams blp = new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);
+        blp.topMargin = dp(8);
+        blp.bottomMargin = dp(6);
+        card.addView(bar, blp);
+
+        TextView info = text("", 13);
+        info.setText(new SpannableStringBuilder("착석 " + hms(s.optLong("seated_sec")) + "   ")
+                .append(deducted(s.optJSONObject("deducted"))));
+        card.addView(info);
+
+        int id = s.optInt("id");
+        card.setOnClickListener(v -> new LoadSession().execute(id));
+        return card;
+    }
+
+    private android.graphics.drawable.Drawable selectable() {
         TypedValue bg = new TypedValue();
         getTheme().resolveAttribute(android.R.attr.selectableItemBackground, bg, true);
-        row.setBackgroundResource(bg.resourceId);
-        int id = s.optInt("id");
-        row.setOnClickListener(v -> new LoadSession().execute(id));
-        return row;
+        return getDrawable(bg.resourceId);
     }
 
     private class LoadSession extends AsyncTask<Integer, Void, JSONObject> {
@@ -235,6 +329,13 @@ public class SessionActivity extends AppCompatActivity {
             box.addView(text(sb.toString(), 15));
 
             JSONArray segs = s.optJSONArray("segments");
+            TimelineBar bar = new TimelineBar(SessionActivity.this);
+            bar.setData(s.optString("started_at"), s.optBoolean("is_open") ? null : s.optString("ended_at"), segs);
+            LinearLayout.LayoutParams blp = new LinearLayout.LayoutParams(
+                    LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);
+            blp.topMargin = dp(12);
+            box.addView(bar, blp);
+            box.addView(text(TimelineBar.legend(), 12));
             int n = segs == null ? 0 : segs.length();
             box.addView(text(n == 0 ? "\n차감 구간 없음" : "\n차감 구간 " + n + "개 (근거 캡처가 있으면 눌러서 봅니다)", 13));
             for (int i = 0; i < n; i++) {
@@ -254,7 +355,7 @@ public class SessionActivity extends AppCompatActivity {
         return (int) (v * getResources().getDisplayMetrics().density);
     }
 
-    private TextView text(String value, int sp) {
+    private TextView text(CharSequence value, int sp) {
         TextView t = new TextView(this);
         t.setText(value);
         t.setTextSize(TypedValue.COMPLEX_UNIT_SP, sp);
@@ -264,7 +365,7 @@ public class SessionActivity extends AppCompatActivity {
     // 구간 한 줄: "• 10:01:05 ~ 10:02:07  휴대폰 사용 62초  conf 0.82  [근거]"
     private View segmentRow(JSONObject g) {
         StringBuilder sb = new StringBuilder();
-        sb.append("• ").append(clock(g.optString("started_at"))).append(" ~ ")
+        sb.append(clock(g.optString("started_at"))).append(" ~ ")
                 .append(clock(g.optString("ended_at"))).append("  ")
                 .append(kindName(g.optString("kind"))).append(" ")
                 .append(g.optLong("duration_sec")).append("초");
@@ -281,12 +382,14 @@ public class SessionActivity extends AppCompatActivity {
         if (!image.isEmpty()) {
             sb.append("  [근거 보기]");
         }
-        TextView row = text(sb.toString(), 14);
+        TextView row = text("", 14);
+        SpannableStringBuilder line = new SpannableStringBuilder("● ");   // 시간 막대와 같은 색
+        line.setSpan(new ForegroundColorSpan(g.optBoolean("dismissed") ? 0x55888888
+                : TimelineBar.color(g.optString("kind"))), 0, 1, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+        row.setText(line.append(sb));
         row.setPadding(0, dp(8), 0, dp(8));
         if (!image.isEmpty()) {
-            TypedValue bg = new TypedValue();
-            getTheme().resolveAttribute(android.R.attr.selectableItemBackground, bg, true);
-            row.setBackgroundResource(bg.resourceId);
+            row.setBackground(selectable());
             row.setOnClickListener(v -> new LoadEvidence(sb.toString()).execute(image));
         }
         return row;

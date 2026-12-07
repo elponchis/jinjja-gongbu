@@ -184,6 +184,7 @@ public class MainActivity extends AppCompatActivity {
                 });
 
         loadSettings();
+        onClickDownload(null);   // 앱을 켜면 바로 목록을 받는다 (토큰이 없으면 안내 문구)
     }
 
     private void loadSettings() {
