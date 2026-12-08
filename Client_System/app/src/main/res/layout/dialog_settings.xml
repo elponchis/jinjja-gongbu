@@ -44,6 +44,7 @@
         </LinearLayout>
 
         <EditText
+            android:minHeight="48dp"
             android:id="@+id/editUrl"
             android:importantForAutofill="no"
             android:layout_width="match_parent"
@@ -61,6 +62,7 @@
             android:textStyle="bold" />
 
         <EditText
+            android:minHeight="48dp"
             android:id="@+id/editUsername"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -70,6 +72,7 @@
             android:maxLines="1" />
 
         <EditText
+            android:minHeight="48dp"
             android:id="@+id/editPassword"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -87,6 +90,7 @@
             android:textSize="13sp" />
 
         <EditText
+            android:minHeight="48dp"
             android:id="@+id/editToken"
             android:importantForAutofill="no"
             android:layout_width="match_parent"

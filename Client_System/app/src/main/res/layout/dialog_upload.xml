@@ -16,6 +16,7 @@
             android:textStyle="bold" />
 
         <EditText
+            android:minHeight="48dp"
             android:id="@+id/editAuthor"
             android:importantForAutofill="no"
             android:layout_width="match_parent"
@@ -31,6 +32,7 @@
             android:textStyle="bold" />
 
         <EditText
+            android:minHeight="48dp"
             android:id="@+id/editTitle"
             android:importantForAutofill="no"
             android:layout_width="match_parent"
@@ -46,6 +48,7 @@
             android:textStyle="bold" />
 
         <EditText
+            android:minHeight="48dp"
             android:id="@+id/editText"
             android:importantForAutofill="no"
             android:layout_width="match_parent"
@@ -83,7 +86,7 @@
             android:layout_height="wrap_content"
             android:paddingTop="6dp"
             android:textSize="12sp"
-            android:textColor="#888888"
+            android:textColor="#616161"
             android:text="@string/upload_text_file_name_text" />
 
     </LinearLayout>

@@ -156,7 +156,8 @@ public class CalibrationActivity extends AppCompatActivity {
         if (hist == null) {
             TextView none = new TextView(this);
             none.setText("등록 전");
-            none.setTextColor(Color.GRAY);
+            none.setTextColor(0xFF616161);
+            none.setContentDescription(row == swatchPhone ? "내 휴대폰 색 등록 전" : "내 펜 색 등록 전");
             row.addView(none);
             return;
         }

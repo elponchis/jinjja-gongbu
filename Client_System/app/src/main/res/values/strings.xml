@@ -41,4 +41,6 @@
     <string name="upload_text_4">이미지</string>
     <string name="upload_btn_pick_image_text">이미지 선택</string>
     <string name="upload_text_file_name_text">선택된 파일 없음</string>
+    <string name="session_list_description">오늘의 공부 세션 목록</string>
+    <string name="main_list_description">게시물 목록</string>
 </resources>

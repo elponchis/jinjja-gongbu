@@ -89,7 +89,7 @@ public final class SettingsDialog {
                     return;
                 }
                 ok.setEnabled(false);
-                state.setTextColor(Color.GRAY);
+                state.setTextColor(0xFF616161);
                 state.setText("연결 확인 중...");
                 final String base = url;
                 Handler main = new Handler(Looper.getMainLooper());

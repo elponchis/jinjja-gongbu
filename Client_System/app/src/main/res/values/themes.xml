@@ -3,6 +3,8 @@
     <style name="Base.Theme.PhotoViewer" parent="Theme.Material3.DayNight.NoActionBar">
         <!-- Customize your light theme here. -->
         <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <!-- 입력란 안내 글씨: 기본 회색은 명암비가 4.5:1보다 낮아 진하게 -->
+        <item name="android:textColorHint">#6B6B6B</item>
     </style>
 
     <style name="Theme.PhotoViewer" parent="Base.Theme.PhotoViewer" />

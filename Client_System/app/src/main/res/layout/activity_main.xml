@@ -21,7 +21,8 @@
             style="?attr/borderlessButtonStyle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:minWidth="0dp"
+            android:minWidth="48dp"
+            android:minHeight="48dp"
             android:onClick="onClickStudy"
             android:text="@string/main_btn_study_text" />
 
@@ -40,7 +41,8 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:contentDescription="@string/main_btn_load_content_description"
-            android:minWidth="0dp"
+            android:minWidth="48dp"
+            android:minHeight="48dp"
             android:onClick="onClickDownload"
             android:text="@string/calib_btn_calib_refresh_text" />
 
@@ -49,7 +51,8 @@
             style="?attr/borderlessButtonStyle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:minWidth="0dp"
+            android:minWidth="48dp"
+            android:minHeight="48dp"
             android:onClick="onClickSettings"
             android:text="@string/main_btn_settings_text" />
     </LinearLayout>
@@ -71,6 +74,7 @@
         android:paddingHorizontal="16dp">
 
         <EditText
+            android:minHeight="48dp"
             android:id="@+id/editSearch"
             android:importantForAutofill="no"
             android:layout_width="0dp"
@@ -107,7 +111,7 @@
         android:paddingHorizontal="16dp"
         android:paddingBottom="4dp"
         android:textSize="12sp"
-        android:textColor="#888888"
+        android:textColor="#616161"
         android:text="" />
 
     <LinearLayout
@@ -149,6 +153,7 @@
 
         <androidx.recyclerview.widget.RecyclerView
             android:id="@+id/recyclerView"
+            android:contentDescription="@string/main_list_description"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:layout_margin="16dp"

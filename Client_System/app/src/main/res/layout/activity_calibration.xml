@@ -18,7 +18,8 @@
             style="?attr/borderlessButtonStyle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:minWidth="0dp"
+            android:minWidth="48dp"
+            android:minHeight="48dp"
             android:text="@string/calib_btn_calib_back_text" />
 
         <TextView
@@ -35,7 +36,8 @@
             style="?attr/borderlessButtonStyle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:minWidth="0dp"
+            android:minWidth="48dp"
+            android:minHeight="48dp"
             android:text="@string/calib_btn_calib_refresh_text" />
     </LinearLayout>
 
@@ -82,7 +84,8 @@
             <LinearLayout
                 android:id="@+id/swatchPhone"
                 android:layout_width="match_parent"
-                android:layout_height="32dp"
+                android:layout_height="wrap_content"
+                android:minHeight="32dp"
                 android:orientation="horizontal" />
 
             <TextView
@@ -94,7 +97,8 @@
             <LinearLayout
                 android:id="@+id/swatchPen"
                 android:layout_width="match_parent"
-                android:layout_height="32dp"
+                android:layout_height="wrap_content"
+                android:minHeight="32dp"
                 android:orientation="horizontal" />
 
             <Button
@@ -103,7 +107,8 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="12dp"
-                android:minWidth="0dp"
+                android:minWidth="48dp"
+            android:minHeight="48dp"
                 android:paddingHorizontal="0dp"
                 android:text="@string/calib_btn_calib_more_text" />
 
@@ -121,7 +126,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:paddingTop="20dp"
-                android:textColor="#888888"
+                android:textColor="#616161"
                 android:textSize="12sp" />
         </LinearLayout>
     </ScrollView>

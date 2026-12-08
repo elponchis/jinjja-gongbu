@@ -55,7 +55,7 @@
                     android:layout_height="wrap_content"
                     android:paddingVertical="4dp"
                     android:textSize="14sp"
-                    android:textColor="#888888" />
+                    android:textColor="#616161" />
             </LinearLayout>
 
             <!-- 3.2 상세 획득 API로 받은 정보 (이미지 크기, 파일 크기, 작성 시각) -->
@@ -65,7 +65,7 @@
                 android:layout_height="wrap_content"
                 android:paddingBottom="8dp"
                 android:textSize="12sp"
-                android:textColor="#888888" />
+                android:textColor="#616161" />
 
             <ImageView
                 android:id="@+id/imageDetail"
