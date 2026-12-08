@@ -1,0 +1,369 @@
+[34m[1mdetect: [0mweights=['yolov5s.pt'], source=0, data=data\coco128.yaml, imgsz=[640, 640], conf_thres=0.25, iou_thres=0.45, max_det=1000, device=, view_img=True, save_txt=False, save_format=0, save_csv=False, save_conf=False, save_crop=False, nosave=False, classes=None, agnostic_nms=False, augment=False, update=False, project=runs\detect, name=exp, exist_ok=False, line_thickness=3, hide_labels=False, hide_conf=False, half=False, dnn=False, vid_stride=1
+YOLOv5  2026-12-1 Python-3.13.7 torch-2.15.0+cpu CPU
+
+Fusing layers... 
+YOLOv5s summary: 124 layers, 7,225,885 parameters, 0 gradients, 16.4 GFLOPs
+1/1: 0...  Success (inf frames 640x480 at 30.00 FPS)
+
+[ChangeDetection] min_conf=0.5 appear=3f vanish=15f cooldown=10.0s
+[ChangeDetection] login ok, token = <masked>
+[StudySession] roi=(0.151, 0.0, 0.809, 1.0) start=5s blip=5s away=120s
+[StudySession] phone: config v3 use_conf=0.500 ar_max=1.0 appearance=on
+[StudySession] drowsy: h0=0.73 lie=0.927 drowsy_sec=180s
+0: 480x640 1 person, 1 book, 86.8ms
+0: 480x640 1 person, 1 book, 89.8ms
+0: 480x640 1 person, 1 book, 76.0ms
+0: 480x640 1 person, 1 book, 73.3ms
+0: 480x640 1 person, 1 book, 79.0ms
+0: 480x640 1 person, 1 book, 74.7ms
+0: 480x640 1 person, 1 book, 66.0ms
+0: 480x640 1 person, 1 book, 80.0ms
+0: 480x640 1 person, 1 book, 82.2ms
+0: 480x640 1 person, 1 book, 96.1ms
+0: 480x640 1 person, 1 book, 79.0ms
+0: 480x640 1 person, 1 book, 76.7ms
+0: 480x640 1 person, 1 book, 73.8ms
+0: 480x640 1 person, 1 book, 89.9ms
+0: 480x640 1 person, 1 book, 79.2ms
+0: 480x640 1 person, 1 book, 74.3ms
+0: 480x640 1 person, 1 book, 71.1ms
+0: 480x640 1 person, 1 book, 79.7ms
+0: 480x640 1 person, 1 book, 87.7ms
+0: 480x640 1 person, 1 book, 101.1ms
+0: 480x640 1 person, 1 book, 95.3ms
+0: 480x640 1 person, 1 book, 94.4ms
+0: 480x640 1 person, 1 book, 91.6ms
+0: 480x640 1 person, 1 book, 78.3ms
+0: 480x640 1 person, 1 book, 97.3ms
+0: 480x640 1 person, 1 book, 87.9ms
+0: 480x640 1 person, 1 book, 89.6ms
+0: 480x640 1 person, 1 book, 92.7ms
+0: 480x640 1 person, 1 book, 101.9ms
+0: 480x640 1 person, 1 book, 100.2ms
+0: 480x640 1 person, 1 book, 87.8ms
+0: 480x640 1 person, 1 book, 89.9ms
+0: 480x640 1 person, 1 book, 91.9ms
+0: 480x640 1 person, 1 book, 99.6ms
+0: 480x640 1 person, 1 book, 93.6ms
+0: 480x640 1 person, 1 book, 106.8ms
+0: 480x640 1 person, 1 book, 87.7ms
+0: 480x640 1 person, 1 book, 89.9ms
+0: 480x640 1 person, 1 book, 87.0ms
+0: 480x640 1 person, 1 book, 85.6ms
+0: 480x640 1 person, 1 book, 85.0ms
+0: 480x640 1 person, 1 book, 75.2ms
+0: 480x640 1 person, 1 book, 86.6ms
+[StudySession] start 13 20:29:36 post=105
+[StudySession] diag 20:29:41 conf=0.88 h/h0=1.04 move=0.000 drowsy=-
+0: 480x640 1 person, 1 book, 83.7ms
+0: 480x640 1 person, 1 book, 74.1ms
+0: 480x640 1 person, 1 book, 75.5ms
+0: 480x640 1 person, 1 book, 80.0ms
+0: 480x640 1 person, 1 book, 78.7ms
+0: 480x640 1 person, 1 book, 81.9ms
+0: 480x640 1 person, 1 book, 95.8ms
+0: 480x640 1 person, 1 book, 89.9ms
+0: 480x640 1 person, 1 book, 85.1ms
+0: 480x640 1 person, 1 book, 75.1ms
+0: 480x640 1 person, 1 book, 71.2ms
+0: 480x640 1 person, 1 book, 70.5ms
+0: 480x640 1 person, 1 book, 74.9ms
+0: 480x640 1 person, 1 book, 84.6ms
+0: 480x640 1 person, 1 book, 81.9ms
+0: 480x640 1 person, 1 book, 99.0ms
+0: 480x640 1 person, 1 book, 93.0ms
+0: 480x640 1 person, 1 book, 83.5ms
+0: 480x640 1 person, 1 book, 79.2ms
+0: 480x640 1 person, 1 book, 91.7ms
+0: 480x640 1 person, 1 book, 82.0ms
+0: 480x640 1 person, 1 book, 77.1ms
+0: 480x640 1 person, 1 book, 70.4ms
+[StudySession] diag 20:29:46 conf=0.87 h/h0=1.04 move=0.004 drowsy=-
+0: 480x640 1 person, 1 book, 75.0ms
+0: 480x640 1 person, 1 book, 70.1ms
+0: 480x640 1 person, 1 book, 72.6ms
+0: 480x640 1 person, 1 book, 67.9ms
+0: 480x640 1 person, 1 book, 72.0ms
+0: 480x640 1 person, 1 book, 73.1ms
+0: 480x640 1 person, 1 book, 71.0ms
+0: 480x640 1 person, 1 book, 68.0ms
+0: 480x640 1 person, 1 book, 72.2ms
+0: 480x640 1 person, 1 book, 84.3ms
+0: 480x640 1 person, 1 book, 72.9ms
+0: 480x640 1 person, 1 book, 122.3ms
+0: 480x640 1 person, 1 book, 87.1ms
+0: 480x640 1 person, 1 book, 85.0ms
+0: 480x640 1 person, 1 book, 101.1ms
+0: 480x640 1 person, 1 book, 89.1ms
+0: 480x640 1 person, 1 book, 139.5ms
+0: 480x640 1 person, 1 book, 106.9ms
+0: 480x640 1 person, 1 book, 93.3ms
+0: 480x640 1 person, 1 book, 110.6ms
+0: 480x640 1 person, 1 book, 81.5ms
+0: 480x640 1 person, 1 book, 69.2ms
+0: 480x640 1 person, 1 book, 116.9ms
+0: 480x640 1 person, 1 book, 76.7ms
+0: 480x640 1 person, 1 book, 82.9ms
+0: 480x640 1 person, 1 book, 116.7ms
+0: 480x640 1 person, 1 book, 74.0ms
+0: 480x640 1 person, 1 book, 83.7ms
+0: 480x640 1 person, 1 book, 67.7ms
+0: 480x640 1 person, 1 book, 75.5ms
+0: 480x640 1 person, 1 book, 66.2ms
+0: 480x640 1 person, 1 book, 86.5ms
+0: 480x640 1 person, 1 book, 77.2ms
+0: 480x640 1 person, 1 book, 92.6ms
+0: 480x640 1 person, 1 book, 83.3ms
+0: 480x640 1 person, 1 book, 81.5ms
+0: 480x640 1 person, 1 book, 80.5ms
+0: 480x640 1 person, 1 book, 81.2ms
+0: 480x640 1 person, 1 book, 79.9ms
+0: 480x640 1 person, 1 book, 80.8ms
+0: 480x640 1 person, 1 book, 85.3ms
+0: 480x640 1 person, 1 book, 78.3ms
+0: 480x640 1 person, 1 book, 67.4ms
+0: 480x640 1 person, 1 book, 67.9ms
+0: 480x640 1 person, 1 book, 76.9ms
+0: 480x640 1 person, 1 book, 86.3ms
+[StudySession] diag 20:29:51 conf=0.89 h/h0=1.04 move=0.004 drowsy=-
+0: 480x640 1 person, 1 book, 82.8ms
+0: 480x640 1 person, 1 book, 73.6ms
+0: 480x640 1 person, 1 book, 68.8ms
+0: 480x640 1 person, 1 book, 100.8ms
+0: 480x640 1 person, 1 book, 95.1ms
+0: 480x640 1 person, 1 book, 83.6ms
+0: 480x640 1 person, 1 book, 73.5ms
+0: 480x640 1 person, 1 book, 85.3ms
+0: 480x640 1 person, 1 book, 90.4ms
+0: 480x640 1 person, 1 book, 104.4ms
+0: 480x640 1 person, 1 book, 78.8ms
+0: 480x640 1 person, 1 book, 76.5ms
+0: 480x640 1 person, 1 book, 79.4ms
+0: 480x640 1 person, 1 book, 87.5ms
+0: 480x640 1 person, 1 book, 74.6ms
+0: 480x640 1 person, 1 book, 89.0ms
+0: 480x640 1 person, 1 book, 100.5ms
+0: 480x640 1 person, 1 book, 74.4ms
+0: 480x640 1 person, 1 book, 69.9ms
+0: 480x640 1 person, 1 book, 97.3ms
+0: 480x640 1 person, 1 book, 97.8ms
+0: 480x640 1 person, 1 book, 89.2ms
+0: 480x640 1 person, 1 book, 82.2ms
+0: 480x640 1 person, 1 book, 71.4ms
+0: 480x640 1 person, 1 book, 69.1ms
+0: 480x640 1 person, 1 book, 72.5ms
+0: 480x640 1 person, 1 book, 92.9ms
+0: 480x640 1 person, 1 book, 98.0ms
+0: 480x640 1 person, 1 book, 72.6ms
+0: 480x640 1 person, 1 book, 78.5ms
+0: 480x640 1 person, 1 book, 75.7ms
+0: 480x640 1 person, 1 book, 78.1ms
+0: 480x640 1 person, 1 book, 93.0ms
+0: 480x640 1 person, 1 book, 81.7ms
+0: 480x640 1 person, 1 book, 85.4ms
+0: 480x640 1 person, 1 book, 87.1ms
+0: 480x640 1 person, 1 book, 88.2ms
+0: 480x640 1 person, 1 book, 84.7ms
+0: 480x640 1 person, 1 book, 88.6ms
+0: 480x640 1 person, 1 book, 84.7ms
+0: 480x640 1 person, 1 book, 91.3ms
+0: 480x640 1 person, 1 book, 89.1ms
+0: 480x640 1 person, 1 book, 83.1ms
+0: 480x640 1 person, 1 book, 96.1ms
+[StudySession] diag 20:29:56 conf=0.89 h/h0=1.04 move=0.006 drowsy=-
+0: 480x640 1 person, 1 book, 107.2ms
+0: 480x640 1 person, 1 book, 103.6ms
+0: 480x640 1 person, 1 book, 87.1ms
+0: 480x640 1 person, 1 book, 128.9ms
+0: 480x640 1 person, 1 book, 93.3ms
+0: 480x640 1 person, 1 book, 95.4ms
+0: 480x640 1 person, 1 book, 84.4ms
+0: 480x640 1 person, 1 book, 91.2ms
+0: 480x640 1 person, 1 book, 99.2ms
+0: 480x640 1 person, 1 book, 90.4ms
+0: 480x640 1 person, 1 book, 87.8ms
+0: 480x640 1 person, 1 book, 94.3ms
+0: 480x640 1 person, 1 book, 100.4ms
+0: 480x640 1 person, 1 book, 94.0ms
+0: 480x640 1 person, 1 book, 98.1ms
+0: 480x640 1 person, 1 book, 97.0ms
+0: 480x640 1 person, 1 book, 95.5ms
+0: 480x640 1 person, 1 book, 102.7ms
+0: 480x640 1 person, 1 book, 116.2ms
+0: 480x640 1 person, 1 book, 111.7ms
+0: 480x640 1 person, 1 book, 137.8ms
+0: 480x640 1 person, 1 book, 114.0ms
+0: 480x640 1 person, 1 book, 89.0ms
+0: 480x640 1 person, 1 book, 87.0ms
+0: 480x640 1 person, 87.1ms
+0: 480x640 1 person, 1 book, 103.5ms
+0: 480x640 1 person, 1 book, 104.8ms
+0: 480x640 1 person, 1 book, 88.6ms
+0: 480x640 1 person, 1 book, 96.0ms
+0: 480x640 1 person, 1 book, 96.2ms
+0: 480x640 1 person, 1 book, 95.7ms
+0: 480x640 1 person, 1 book, 93.1ms
+0: 480x640 1 person, 1 book, 97.3ms
+0: 480x640 1 person, 1 book, 115.5ms
+0: 480x640 1 person, 1 book, 106.9ms
+0: 480x640 1 person, 1 book, 163.8ms
+0: 480x640 1 person, 1 book, 83.7ms
+0: 480x640 1 person, 1 book, 93.1ms
+0: 480x640 1 person, 1 book, 90.1ms
+[StudySession] diag 20:30:01 conf=0.90 h/h0=1.04 move=0.008 drowsy=-
+0: 480x640 1 person, 1 book, 85.1ms
+0: 480x640 1 person, 1 book, 86.9ms
+0: 480x640 1 person, 1 book, 84.0ms
+0: 480x640 1 person, 1 book, 95.4ms
+0: 480x640 1 person, 1 book, 90.3ms
+0: 480x640 1 person, 1 book, 90.8ms
+0: 480x640 1 person, 1 book, 90.3ms
+0: 480x640 1 person, 1 book, 109.6ms
+0: 480x640 1 person, 1 book, 90.7ms
+0: 480x640 1 person, 1 book, 99.0ms
+0: 480x640 1 person, 1 book, 126.0ms
+0: 480x640 1 person, 1 book, 143.7ms
+0: 480x640 1 person, 1 book, 89.8ms
+0: 480x640 1 person, 1 book, 91.1ms
+0: 480x640 1 person, 1 book, 100.0ms
+0: 480x640 1 person, 1 book, 102.2ms
+0: 480x640 1 person, 1 book, 95.0ms
+0: 480x640 1 person, 1 book, 103.3ms
+0: 480x640 1 person, 1 book, 86.5ms
+0: 480x640 1 person, 1 book, 95.4ms
+0: 480x640 1 person, 1 book, 73.5ms
+0: 480x640 1 person, 1 book, 85.7ms
+0: 480x640 1 person, 1 book, 76.6ms
+0: 480x640 1 person, 1 book, 107.4ms
+0: 480x640 1 person, 1 book, 87.5ms
+0: 480x640 1 person, 1 book, 92.1ms
+0: 480x640 1 person, 1 book, 93.1ms
+0: 480x640 1 person, 1 book, 102.8ms
+0: 480x640 1 person, 1 book, 123.7ms
+0: 480x640 1 person, 1 book, 84.0ms
+0: 480x640 1 person, 1 book, 84.4ms
+0: 480x640 1 person, 1 book, 105.9ms
+0: 480x640 1 person, 1 book, 92.2ms
+0: 480x640 1 person, 1 book, 91.5ms
+0: 480x640 1 person, 1 book, 88.5ms
+0: 480x640 1 person, 1 book, 101.6ms
+0: 480x640 1 person, 1 book, 87.1ms
+0: 480x640 1 person, 1 book, 97.1ms
+0: 480x640 1 person, 1 book, 95.2ms
+0: 480x640 1 person, 1 book, 107.2ms
+[StudySession] diag 20:30:07 conf=0.87 h/h0=1.05 move=0.007 drowsy=-
+0: 480x640 1 person, 1 book, 111.4ms
+0: 480x640 1 person, 1 book, 84.1ms
+0: 480x640 1 person, 1 book, 125.7ms
+0: 480x640 1 person, 1 book, 95.1ms
+0: 480x640 1 person, 1 book, 86.1ms
+0: 480x640 1 person, 1 book, 113.8ms
+0: 480x640 1 person, 1 book, 105.5ms
+0: 480x640 1 person, 1 book, 106.9ms
+0: 480x640 1 person, 1 book, 92.1ms
+0: 480x640 1 person, 1 book, 81.3ms
+0: 480x640 1 person, 1 book, 95.2ms
+0: 480x640 1 person, 1 book, 83.7ms
+0: 480x640 1 person, 1 book, 93.3ms
+0: 480x640 1 person, 1 book, 90.0ms
+0: 480x640 1 person, 1 book, 89.1ms
+0: 480x640 1 person, 1 book, 97.4ms
+0: 480x640 1 person, 1 book, 101.8ms
+0: 480x640 1 person, 1 book, 92.4ms
+0: 480x640 1 person, 1 book, 78.2ms
+0: 480x640 1 person, 1 book, 88.9ms
+0: 480x640 1 person, 1 book, 77.8ms
+0: 480x640 1 person, 1 book, 82.8ms
+0: 480x640 1 person, 1 book, 113.0ms
+0: 480x640 1 person, 1 book, 95.2ms
+0: 480x640 1 person, 1 book, 101.3ms
+0: 480x640 1 person, 1 book, 91.0ms
+0: 480x640 1 person, 1 book, 92.7ms
+0: 480x640 1 person, 1 book, 81.8ms
+0: 480x640 1 person, 1 book, 97.4ms
+0: 480x640 1 person, 1 book, 90.9ms
+0: 480x640 1 person, 1 dining table, 1 book, 79.7ms
+0: 480x640 1 person, 1 book, 107.8ms
+0: 480x640 1 person, 1 dining table, 80.3ms
+0: 480x640 1 person, 1 dining table, 1 book, 99.7ms
+0: 480x640 1 person, 1 book, 114.3ms
+0: 480x640 1 person, 1 book, 86.4ms
+0: 480x640 1 person, 1 book, 97.7ms
+0: 480x640 1 person, 1 cell phone, 1 book, 89.0ms
+0: 480x640 1 person, 1 cell phone, 1 book, 86.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 128.7ms
+0: 480x640 1 person, 1 cell phone, 1 book, 84.2ms
+[StudySession] diag 20:30:12 conf=0.56 h/h0=1.37 move=0.174 drowsy=-
+0: 480x640 1 person, 1 cell phone, 1 book, 102.8ms
+0: 480x640 1 person, 1 cell phone, 1 book, 91.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 92.6ms
+0: 480x640 1 person, 1 cell phone, 1 book, 94.6ms
+0: 480x640 1 person, 1 book, 78.4ms
+0: 480x640 1 person, 1 book, 96.9ms
+0: 480x640 1 person, 100.4ms
+0: 480x640 1 person, 89.6ms
+0: 480x640 1 person, 112.5ms
+0: 480x640 1 person, 119.9ms
+0: 480x640 1 person, 1 book, 96.7ms
+0: 480x640 1 person, 112.0ms
+0: 480x640 1 person, 115.7ms
+0: 480x640 1 person, 1 book, 127.3ms
+0: 480x640 1 person, 1 book, 141.7ms
+0: 480x640 1 person, 1 book, 104.5ms
+0: 480x640 1 person, 1 book, 88.0ms
+0: 480x640 1 person, 1 book, 88.5ms
+0: 480x640 1 person, 1 book, 97.8ms
+0: 480x640 1 person, 1 book, 94.3ms
+0: 480x640 1 person, 1 book, 97.4ms
+0: 480x640 1 person, 1 book, 105.4ms
+0: 480x640 1 person, 1 book, 89.6ms
+0: 480x640 1 person, 1 book, 139.3ms
+0: 480x640 1 person, 1 book, 95.6ms
+0: 480x640 1 person, 1 book, 118.7ms
+0: 480x640 1 person, 1 book, 94.4ms
+0: 480x640 1 person, 1 book, 97.3ms
+0: 480x640 1 person, 1 book, 90.1ms
+0: 480x640 1 person, 1 book, 100.5ms
+0: 480x640 1 person, 1 book, 90.5ms
+0: 480x640 1 person, 1 book, 110.4ms
+0: 480x640 1 person, 114.7ms
+0: 480x640 1 person, 1 book, 95.1ms
+0: 480x640 1 person, 1 book, 87.4ms
+0: 480x640 1 person, 1 book, 89.6ms
+0: 480x640 1 person, 1 book, 92.4ms
+0: 480x640 1 person, 1 book, 94.2ms
+0: 480x640 1 person, 1 book, 129.2ms
+0: 480x640 1 person, 1 book, 69.0ms
+[StudySession] diag 20:30:17 conf=0.61 h/h0=1.05 move=0.164 drowsy=-
+0: 480x640 1 person, 1 book, 82.1ms
+0: 480x640 1 person, 1 book, 88.6ms
+0: 480x640 1 person, 1 book, 88.1ms
+0: 480x640 1 person, 1 book, 87.9ms
+0: 480x640 1 person, 1 book, 89.4ms
+0: 480x640 1 person, 1 book, 96.8ms
+0: 480x640 1 person, 1 book, 95.2ms
+0: 480x640 1 person, 1 book, 95.2ms
+0: 480x640 1 person, 1 book, 85.3ms
+0: 480x640 1 person, 1 book, 86.7ms
+0: 480x640 1 person, 1 book, 122.3ms
+0: 480x640 1 person, 1 book, 100.2ms
+0: 480x640 1 person, 1 book, 104.8ms
+0: 480x640 1 person, 1 book, 87.1ms
+0: 480x640 1 person, 92.5ms
+0: 480x640 1 person, 1 book, 97.6ms
+0: 480x640 1 person, 1 book, 88.4ms
+0: 480x640 1 person, 1 book, 116.8ms
+0: 480x640 1 person, 1 book, 102.5ms
+0: 480x640 1 person, 96.3ms
+0: 480x640 1 person, 102.1ms
+0: 480x640 1 person, 1 book, 84.5ms
+0: 480x640 1 person, 1 book, 102.5ms
+0: 480x640 1 person, 1 book, 94.4ms
+0: 480x640 1 person, 1 book, 94.1ms
+0: 480x640 1 person, 1 book, 91.0ms
+0: 480x640 1 person, 93.9ms
+0: 480x640 1 person, 1 book, 115.9ms
+0: 480x640 1 person, 112.4ms
+[StudySession] end 13 seated=44s net=44s post=106
+Speed: 1.0ms pre-process, 91.7ms inference, 1.1ms NMS per image at shape (1, 3, 640, 640)
+Results saved to [1mruns\detect\exp27[0m
