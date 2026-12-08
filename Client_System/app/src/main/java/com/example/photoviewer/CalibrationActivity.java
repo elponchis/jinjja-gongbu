@@ -73,8 +73,8 @@ public class CalibrationActivity extends AppCompatActivity {
         token = SettingsDialog.token(this);
         textGuide.setText("등록(다시 등록)하는 법\n"
                 + "노트북의 Edge_System/yolov5 폴더에서 ..\\venv\\Scripts\\python.exe ..\\tools\\calibrate.py 를 실행하면\n"
-                + "앉기, 펜으로 필기, 휴대폰 사용, 자리 비우기를 10초씩 화면으로 안내합니다 (약 1분 10초).\n"
-                + "카메라 위치나 휴대폰, 펜이 바뀌면 다시 등록하세요.");
+                + "앉기, 펜으로 필기, 휴대폰 사용, 엎드리기, 자리 비우기를 10초씩 화면으로 안내합니다 (약 1분 30초).\n"
+                + "카메라 위치, 앉는 거리, 휴대폰, 펜이 바뀌면 다시 등록하세요.");
         load();
     }
 
