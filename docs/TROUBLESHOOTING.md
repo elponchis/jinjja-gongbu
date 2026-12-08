@@ -54,3 +54,10 @@
 - 원인 : 글자만 있는 작은 버튼(↻, ←, 연결)과 입력란이 48dp보다 작았고, 회색 `#888888`은 밝은 배경에서 명암비가 약 3.4:1로 기준 4.5:1에 못 미쳤다. 목록 컨테이너에 스크린 리더 설명이 없었다.
 - 해결 : 최소 48dp, 회색 `#616161`과 안내 글씨 `#6B6B6B`, 목록 설명 추가 등. 자세한 내용은 docs/a11y/README.md. (커밋 ac263fd)
 - 확인 : 다시 검사하자 다섯 화면 모두 "제안사항 없음". (docs/a11y/scanner_home_after.png)
+
+### (2026-12-08) 등록 도구가 서버 전송 직전에 JSON 변환 오류로 멈춤
+
+- 증상 : 실제 카메라로 `tools/calibrate.py` 4단계를 모두 마친 뒤 `TypeError: Object of type bool is not JSON serializable`로 종료되어 서버에 샘플이 가지 않았다. (docs/logs/calib_fail_20261208_141336/run.log)
+- 원인 : YOLO 검출 좌표는 numpy 값이라 `phone_usage.is_wide()`의 비교 결과가 파이썬 bool이 아닌 `numpy.bool_`이었다. 좌석 영역 중앙값도 `numpy.float32`였다. `json.dumps`는 둘 다 변환하지 못한다. 시험은 파이썬 숫자로 만든 가짜 데이터를 써서 드러나지 않았다.
+- 해결 : `is_wide()`가 `bool(...)`을 돌려주고, `calibrate.py`의 중앙값을 `float(...)`로 바꿨다. numpy 좌표로 재현하는 시험 `JsonTypeTest`를 추가했다. (커밋 5802956)
+- 확인 : 다시 실행해 서버가 version 1을 저장했다 (docs/logs/calib_20261208_142635/response.json). Edge 시험 32개 통과.

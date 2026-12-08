@@ -1,0 +1,2166 @@
+[34m[1mdetect: [0mweights=['yolov5s.pt'], source=0, data=data\coco128.yaml, imgsz=[640, 640], conf_thres=0.25, iou_thres=0.45, max_det=1000, device=, view_img=True, save_txt=False, save_format=0, save_csv=False, save_conf=False, save_crop=False, nosave=False, classes=None, agnostic_nms=False, augment=False, update=False, project=runs\detect, name=exp, exist_ok=False, line_thickness=3, hide_labels=False, hide_conf=False, half=False, dnn=False, vid_stride=1
+YOLOv5  2026-12-1 Python-3.13.7 torch-2.15.0+cpu CPU
+
+Fusing layers... 
+YOLOv5s summary: 124 layers, 7,225,885 parameters, 0 gradients, 16.4 GFLOPs
+1/1: 0...  Success (inf frames 640x480 at 30.00 FPS)
+
+[ChangeDetection] token = <masked>
+[ChangeDetection] min_conf=0.5 appear=3f vanish=15f cooldown=10.0s
+[StudySession] roi=(0.124, 0.0, 0.832, 1.0) start=5s blip=5s away=120s
+[StudySession] phone: config v1 use_conf=0.500 ar_max=1.0 appearance=on
+[StudySession] drowsy: h0=0.731 drowsy_sec=180s
+0: 480x640 1 person, 3 bottles, 1 knife, 1 chair, 1 laptop, 1 scissors, 81.6ms
+0: 480x640 1 person, 3 bottles, 1 knife, 1 chair, 1 laptop, 80.0ms
+[ChangeDetection] 201 5667 person | person 0.92, knife 0.65
+0: 480x640 1 person, 3 bottles, 1 knife, 1 chair, 1 laptop, 71.9ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 laptop, 77.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 62.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 51.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 58.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 58.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 laptop, 55.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 65.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 55.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 67.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 59.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 54.7ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 68.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 57.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 51.4ms
+[ChangeDetection] vanish knife
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 67.7ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 56.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 57.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 65.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 60.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 56.6ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 72.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 65.4ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 59.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 57.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 56.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 52.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 63.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 60.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 59.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 54.6ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 66.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 54.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 77.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 57.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 57.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 54.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 54.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 57.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 61.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 71.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 69.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 59.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 52.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 59.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 57.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 68.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 65.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 66.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 63.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 64.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 83.4ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 94.4ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 86.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 66.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 57.8ms
+[ChangeDetection] 201 5667 book | book 0.53
+0: 480x640 1 person, 1 bottle, 1 chair, 2 books, 60.4ms
+[ChangeDetection] 201 5667 chair | chair 0.66
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 64.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 59.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 62.7ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 53.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 71.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 100.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 90.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 75.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 68.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 87.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 96.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 2 books, 66.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 71.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 73.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 54.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 61.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 61.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 52.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 54.7ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 71.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 53.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 61.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 55.6ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 2 books, 63.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 68.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 54.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 62.4ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 51.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 52.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 67.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 55.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 2 books, 66.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 60.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 82.8ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 books, 65.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 65.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 59.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 60.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 60.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 61.9ms
+[ChangeDetection] frames=100 raw=10 sent=4 suppressed=60.0%
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 52.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 58.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 57.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 72.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 59.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 68.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 53.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 71.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 65.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 72.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 81.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 79.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 91.6ms
+[StudySession] start 2 14:29:28
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 89.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 65.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 75.4ms
+0: 480x640 1 person, 1 bottle, 1 chair, 2 books, 54.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 62.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 63.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 61.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 68.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 59.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 61.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 60.3ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 books, 64.7ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 books, 59.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 65.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 55.7ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 65.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 65.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 65.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 56.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 63.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 66.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 63.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 64.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 60.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 66.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 59.5ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 laptop, 2 books, 83.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 66.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 56.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 58.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 59.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 70.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 55.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 59.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 52.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 62.8ms
+0: 480x640 1 person, 1 bottle, 1 chair, 1 cell phone, 2 books, 1 scissors, 62.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 69.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 58.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 57.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 60.3ms
+0: 480x640 1 person, 2 bottles, 1 cell phone, 2 books, 76.4ms
+0: 480x640 1 person, 3 bottles, 1 laptop, 2 books, 79.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 55.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 68.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 57.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 1 cell phone, 2 books, 70.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 60.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 56.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 63.3ms
+[ChangeDetection] 201 5667 cell phone | cell phone 0.55
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 68.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 79.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 81.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 85.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 66.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 3 cell phones, 2 books, 1 scissors, 55.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 2 scissorss, 71.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 75.3ms
+[ChangeDetection] 201 5667 scissors | scissors 0.52
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 64.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 63.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 67.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 54.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 3 cell phones, 2 books, 57.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 68.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 book, 1 scissors, 54.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 book, 1 scissors, 59.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 book, 1 scissors, 59.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 2 scissorss, 72.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 2 cell phones, 2 books, 1 scissors, 73.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 53.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 56.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 57.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 66.4ms
+[ChangeDetection] vanish scissors
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 52.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 58.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 64.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 62.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 58.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 55.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 60.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 66.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 59.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 55.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 54.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 60.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 63.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 63.1ms
+[ChangeDetection] frames=200 raw=27 sent=6 suppressed=77.8%
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 1 cell phone, 2 books, 56.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 64.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 62.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 64.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 58.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 61.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 58.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 55.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 60.6ms
+0: 480x640 1 person, 2 bottles, 1 cake, 1 chair, 1 cell phone, 2 books, 79.3ms
+0: 480x640 1 person, 2 bottles, 1 knife, 1 chair, 2 books, 1 scissors, 56.2ms
+0: 480x640 1 person, 2 bottles, 1 fork, 1 chair, 2 books, 63.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 1 book, 1 scissors, 59.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 book, 1 scissors, 63.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 book, 58.2ms
+0: 480x640 1 person, 3 bottles, 1 cake, 1 chair, 1 dining table, 1 book, 2 scissorss, 57.1ms
+0: 480x640 1 person, 2 bottles, 1 cake, 1 chair, 1 dining table, 1 book, 1 scissors, 66.9ms
+0: 480x640 1 person, 2 bottles, 1 cake, 1 chair, 1 dining table, 1 book, 1 scissors, 63.7ms
+0: 480x640 1 person, 2 bottles, 1 cake, 1 chair, 1 book, 79.3ms
+[ChangeDetection] vanish cell phone
+0: 480x640 1 person, 3 bottles, 1 chair, 1 book, 61.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 book, 1 scissors, 67.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 58.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 63.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 55.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 68.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 57.4ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 58.5ms
+[ChangeDetection] skip cell phone (cooldown 1.9s left)
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 79.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 78.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 1 scissors, 55.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 books, 1 scissors, 60.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 55.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 laptop, 2 books, 1 scissors, 56.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 59.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 59.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 58.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 books, 1 scissors, 52.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 56.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 1 cell phone, 2 books, 1 scissors, 67.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 69.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 2 books, 1 scissors, 80.4ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 66.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 54.8ms
+[ChangeDetection] vanish cell phone
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 63.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 2 books, 1 scissors, 56.6ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 62.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 1 cell phone, 2 books, 1 scissors, 61.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 56.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 59.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 53.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 72.4ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 1 scissors, 67.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 1 scissors, 66.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 58.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 69.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 1 scissors, 60.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 77.8ms
+0: 480x640 1 person, 1 bottle, 1 chair, 1 cell phone, 2 books, 67.7ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 57.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 67.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 57.6ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 66.5ms
+[ChangeDetection] 201 5667 cell phone | cell phone 0.56
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 54.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 72.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 1 scissors, 60.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 63.4ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 2 books, 1 scissors, 54.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 68.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 1 cell phone, 2 books, 1 scissors, 62.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 62.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 2 books, 1 scissors, 53.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 56.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 63.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 1 cell phone, 2 books, 69.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 1 cell phone, 2 books, 1 scissors, 65.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 72.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 81.9ms
+[ChangeDetection] vanish cell phone
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 74.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 56.4ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 1 cell phone, 2 books, 1 scissors, 57.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 1 cell phone, 2 books, 1 scissors, 66.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 1 cell phone, 2 books, 1 scissors, 62.6ms
+[ChangeDetection] skip cell phone (cooldown 7.0s left)
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 1 cell phone, 2 books, 58.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 58.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 1 cell phone, 2 books, 1 scissors, 65.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 1 cell phone, 2 books, 65.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 1 cell phone, 2 books, 1 scissors, 74.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 1 cell phone, 2 books, 62.7ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 1 cell phone, 2 books, 1 scissors, 61.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 1 cell phone, 2 books, 57.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 71.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 85.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 1 cell phone, 2 books, 1 scissors, 86.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 1 cell phone, 2 books, 1 scissors, 69.3ms
+0: 480x640 1 person, 1 bottle, 1 chair, 1 laptop, 1 cell phone, 2 books, 1 scissors, 80.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 80.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 1 cell phone, 2 books, 1 scissors, 95.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 92.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 111.9ms
+0: 480x640 1 person, 1 bottle, 1 chair, 1 laptop, 1 cell phone, 2 books, 100.6ms
+[ChangeDetection] frames=300 raw=78 sent=7 suppressed=91.0%
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 114.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 94.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 110.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 106.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 76.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 60.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 63.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 75.7ms
+0: 480x640 1 person, 2 bottles, 1 knife, 1 chair, 1 cell phone, 2 books, 75.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 87.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 67.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 70.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 70.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 74.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 59.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 63.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 75.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 72.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 77.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 73.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 73.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 64.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 70.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 69.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 73.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 68.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 61.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 71.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 73.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 71.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 76.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 75.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 73.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 71.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 81.0ms
+[ChangeDetection] 201 5667 bottle | bottle 0.51
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 73.3ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 72.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 64.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 70.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 75.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 63.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 59.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 63.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 50.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 58.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 90.4ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 84.6ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 94.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 77.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 64.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 61.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 59.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 61.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 69.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 73.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 78.4ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 66.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 69.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 70.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 76.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 68.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 62.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 76.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 72.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 75.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 78.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 76.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 65.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 72.7ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 82.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 71.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 66.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 66.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 1 scissors, 83.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 68.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 83.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 2 cell phones, 2 books, 64.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 79.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 72.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 70.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 72.7ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 68.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 74.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 72.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 80.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 81.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 71.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 77.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 68.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 71.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 70.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 58.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 71.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 63.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 61.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 64.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 77.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 77.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 1 scissors, 63.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 65.6ms
+[ChangeDetection] frames=400 raw=100 sent=8 suppressed=92.0%
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 73.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 59.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 63.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 62.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 65.4ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 67.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 1 scissors, 60.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 1 scissors, 69.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 70.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 1 scissors, 67.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 1 scissors, 59.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 103.2ms
+[ChangeDetection] vanish cell phone
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 101.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 1 scissors, 82.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 90.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 1 scissors, 84.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 1 scissors, 96.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 1 scissors, 109.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 79.4ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 86.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 77.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 87.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 1 scissors, 78.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 77.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 64.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 64.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 1 scissors, 78.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 58.6ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 68.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 73.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 1 scissors, 68.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 61.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 70.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 61.4ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 1 scissors, 61.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 2 books, 1 scissors, 65.0ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 books, 1 scissors, 65.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 books, 1 scissors, 84.4ms
+[ChangeDetection] 201 5667 scissors | scissors 0.51
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 64.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 69.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 51.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 57.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 86.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 94.8ms
+[ChangeDetection] 201 5667 cell phone | cell phone 0.56
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 60.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 books, 1 scissors, 71.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 books, 1 scissors, 63.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 63.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 57.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 60.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 books, 1 scissors, 59.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 62.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 59.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 64.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 66.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 69.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 2 books, 1 scissors, 81.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 2 books, 73.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 63.5ms
+[ChangeDetection] vanish bottle
+[ChangeDetection] vanish cell phone
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 57.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 1 scissors, 57.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 62.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 books, 1 scissors, 53.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 books, 1 scissors, 63.6ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 2 books, 1 scissors, 71.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 52.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 54.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 61.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 64.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 64.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 100.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 1 scissors, 81.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 57.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 60.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 68.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 59.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 70.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 69.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 86.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 73.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 64.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 78.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 64.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 69.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 68.4ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 62.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 69.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 69.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 75.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 71.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 61.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 books, 1 scissors, 69.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 books, 1 scissors, 64.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 67.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 books, 1 scissors, 65.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 77.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 63.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 69.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 67.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 books, 77.6ms
+[ChangeDetection] frames=500 raw=131 sent=10 suppressed=92.4%
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 60.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 64.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 books, 1 scissors, 73.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 61.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 74.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 books, 1 scissors, 71.3ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 72.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 79.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 61.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 78.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 60.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 69.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 69.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 books, 1 scissors, 62.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 77.7ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 82.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 1 scissors, 74.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 68.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 books, 1 scissors, 66.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 66.0ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 76.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 63.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 59.4ms
+[ChangeDetection] vanish scissors
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 75.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 67.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 72.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 69.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 69.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 66.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 59.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 68.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 72.8ms
+0: 480x640 1 person, 1 bottle, 1 chair, 1 dining table, 2 books, 1 scissors, 79.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 books, 1 scissors, 65.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 69.6ms
+[ChangeDetection] 201 5667 bottle | bottle 0.51
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 1 scissors, 58.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 laptop, 60.4ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 laptop, 58.6ms
+[ChangeDetection] 201 5667 laptop | laptop 0.69
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 laptop, 60.0ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 79.1ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 55.8ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 63.9ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 96.7ms
+[ChangeDetection] 201 5667 cell phone | cell phone 0.64
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 1 scissors, 66.8ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 laptop, 1 cell phone, 64.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 1 cell phone, 59.2ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 73.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 82.8ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 laptop, 1 cell phone, 64.9ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 61.0ms
+[ChangeDetection] vanish book
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 64.7ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 cell phone, 65.9ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 cell phone, 54.1ms
+[ChangeDetection] vanish chair
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 cell phone, 59.3ms
+0: 480x640 1 person, 3 bottles, 1 laptop, 1 cell phone, 56.4ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 cell phone, 61.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 1 cell phone, 58.7ms
+0: 480x640 1 person, 4 bottles, 1 dining table, 1 laptop, 1 cell phone, 60.1ms
+0: 480x640 1 person, 3 bottles, 1 laptop, 1 cell phone, 56.7ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 1 cell phone, 57.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 laptop, 1 cell phone, 66.6ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 1 cell phone, 54.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 1 cell phone, 62.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 laptop, 1 cell phone, 59.9ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 laptop, 1 cell phone, 59.1ms
+0: 480x640 1 person, 3 bottles, 1 laptop, 1 cell phone, 57.0ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 laptop, 1 cell phone, 63.3ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 laptop, 1 cell phone, 70.2ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 laptop, 1 cell phone, 70.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 laptop, 1 cell phone, 61.0ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 65.4ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 56.1ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 laptop, 1 cell phone, 73.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 1 cell phone, 60.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 62.9ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 1 scissors, 58.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 1 scissors, 61.6ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 57.7ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 laptop, 66.3ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 59.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 73.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 1 scissors, 98.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 72.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 64.5ms
+[ChangeDetection] 201 5667 chair | chair 0.75
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 61.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 1 scissors, 81.1ms
+[ChangeDetection] 201 5667 book | book 0.62, scissors 0.50
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 80.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 63.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 59.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 65.6ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 54.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 60.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 59.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 60.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 60.7ms
+[ChangeDetection] vanish bottle
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 64.6ms
+[ChangeDetection] vanish laptop
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 55.7ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 64.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 63.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 61.8ms
+[ChangeDetection] frames=600 raw=170 sent=16 suppressed=90.6%
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 80.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 61.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 65.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 2 cell phones, 2 books, 1 scissors, 81.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 93.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 75.2ms
+[ChangeDetection] vanish cell phone
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 58.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 67.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 70.4ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 69.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 69.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 68.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 67.7ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 76.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 69.7ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 66.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 68.6ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 72.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 71.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 77.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 75.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 84.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 98.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 104.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 89.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 100.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 1 scissors, 101.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 91.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 92.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 98.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 88.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 80.2ms
+[ChangeDetection] vanish scissors
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 86.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 75.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 80.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 93.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 68.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 70.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 70.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 68.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 1 scissors, 61.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 61.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 66.4ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 60.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 73.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 65.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 68.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 63.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 66.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 70.6ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 1 scissors, 87.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 59.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 60.6ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 66.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 61.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 70.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 72.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 1 scissors, 67.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 65.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 66.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 66.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 65.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 73.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 78.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 74.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 68.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 64.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 65.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 63.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 67.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 58.7ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 78.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 62.6ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 67.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 67.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 61.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 70.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 66.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 61.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 63.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 64.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 65.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 73.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 60.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 67.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 67.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 71.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 66.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 71.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 63.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 61.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 64.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 67.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 2 cell phones, 2 books, 77.2ms
+0: 480x640 1 person, 3 bottles, 1 cake, 1 chair, 1 book, 1 scissors, 70.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 1 scissors, 53.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 59.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 73.0ms
+0: 480x640 1 person, 2 bottles, 2 books, 56.1ms
+0: 480x640 1 person, 2 bottles, 2 books, 65.1ms
+[ChangeDetection] frames=700 raw=196 sent=16 suppressed=91.8%
+0: 480x640 1 person, 2 bottles, 2 books, 64.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 62.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 62.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 59.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 67.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 78.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 59.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 55.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 2 books, 78.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 65.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 book, 62.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 62.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 63.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 63.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 69.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 62.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 86.8ms
+0: 480x640 1 person, 2 bottles, 1 knife, 1 chair, 1 book, 68.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 1 book, 61.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 68.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 62.0ms
+0: 480x640 1 person, 3 bottles, 1 knife, 1 chair, 2 cell phones, 1 book, 63.0ms
+0: 480x640 1 person, 2 bottles, 1 knife, 1 chair, 1 cell phone, 1 book, 65.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 62.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 1 book, 57.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 book, 64.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 1 book, 63.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 1 book, 82.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 mouse, 1 book, 59.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 1 book, 67.8ms
+0: 480x640 1 person, 2 bottles, 2 chairs, 1 book, 75.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 book, 63.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 microwave, 1 book, 59.9ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 book, 64.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 1 book, 61.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 1 book, 63.6ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 66.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 66.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 82.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 65.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 65.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 63.1ms
+0: 480x640 1 person, 2 bottles, 1 cup, 1 chair, 2 cell phones, 1 book, 81.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 85.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 1 book, 81.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 1 book, 59.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 63.8ms
+[ChangeDetection] vanish book
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 1 book, 61.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 68.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 58.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 1 book, 63.3ms
+[ChangeDetection] 201 5667 cell phone | cell phone 0.56
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 68.6ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 1 book, 60.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 48.1ms
+[ChangeDetection] 201 5667 book | book 0.59
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 50.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 1 book, 60.1ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 remote, 1 cell phone, 1 book, 62.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 remote, 1 cell phone, 1 book, 54.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 remote, 1 cell phone, 1 book, 57.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 cell phone, 1 book, 67.9ms
+0: 480x640 1 person, 4 bottles, 1 cup, 1 chair, 1 dining table, 1 book, 58.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 1 book, 86.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 76.8ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 cell phone, 61.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 cell phone, 1 book, 61.4ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 cell phone, 1 book, 55.1ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 remote, 61.5ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 remote, 1 cell phone, 1 book, 57.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 cell phone, 1 book, 60.4ms
+[ChangeDetection] vanish book
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 1 book, 62.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 1 book, 67.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 cell phone, 1 book, 71.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 remote, 1 cell phone, 1 book, 59.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 remote, 1 cell phone, 1 book, 53.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 1 book, 51.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 remote, 1 cell phone, 1 book, 54.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 cell phone, 1 book, 64.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 1 book, 61.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 remote, 1 cell phone, 54.9ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 remote, 1 cell phone, 1 book, 59.6ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 remote, 1 cell phone, 1 book, 77.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 remote, 1 cell phone, 1 book, 63.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 remote, 1 cell phone, 1 book, 76.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 52.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 remote, 1 cell phone, 1 book, 60.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 remote, 1 cell phone, 1 book, 56.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 remote, 1 cell phone, 1 book, 63.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 cell phone, 1 book, 88.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 remote, 1 cell phone, 1 book, 93.4ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 1 remote, 1 cell phone, 1 book, 63.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 cell phone, 1 book, 71.1ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 remote, 1 cell phone, 1 book, 70.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 remote, 1 cell phone, 72.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 remote, 1 cell phone, 1 book, 71.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 1 book, 67.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 cell phones, 1 book, 63.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 1 book, 68.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 cell phones, 1 book, 69.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 72.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 1 book, 77.6ms
+[ChangeDetection] frames=800 raw=235 sent=18 suppressed=92.3%
+0: 480x640 1 person, 2 bottles, 1 cake, 1 chair, 1 dining table, 2 cell phones, 65.8ms
+0: 480x640 1 person, 2 bottles, 1 cake, 1 chair, 1 dining table, 2 cell phones, 1 book, 72.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 cell phones, 1 book, 64.8ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 2 cell phones, 1 book, 85.5ms
+0: 480x640 1 person, 5 bottles, 1 chair, 2 cell phones, 1 book, 67.4ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 2 cell phones, 1 book, 61.8ms
+0: 480x640 1 person, 6 bottles, 1 chair, 1 dining table, 2 cell phones, 1 book, 72.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 2 cell phones, 1 book, 86.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 2 cell phones, 1 book, 83.8ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 2 cell phones, 1 book, 80.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 97.7ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 1 book, 82.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 2 cell phones, 1 book, 90.7ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 1 book, 98.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 89.0ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 1 book, 89.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 93.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 86.7ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 2 cell phones, 1 book, 99.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 69.6ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 70.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 2 cell phones, 1 book, 69.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 90.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 83.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 67.0ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 1 book, 63.9ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 2 cell phones, 1 book, 68.0ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 2 cell phones, 1 book, 68.6ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 2 cell phones, 1 book, 72.8ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 1 book, 94.4ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 1 book, 81.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 71.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 73.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 70.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 66.7ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 66.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 1 book, 62.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 1 book, 61.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 cell phones, 1 book, 71.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 74.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 62.8ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 1 book, 68.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 67.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 cell phones, 1 book, 58.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 61.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 74.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 63.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 66.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 66.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 61.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 69.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 62.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 64.1ms
+[ChangeDetection] 201 5667 book | book 0.52
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 80.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 68.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 59.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 54.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 55.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 55.6ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 68.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 60.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 57.6ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 71.8ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 1 book, 94.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 2 cell phones, 1 book, 93.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 1 book, 64.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 70.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 55.9ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 1 book, 59.8ms
+[ChangeDetection] vanish book
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 60.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 80.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 60.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 68.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 54.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 cell phones, 1 book, 64.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 73.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 55.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 56.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 64.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 67.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 73.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 72.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 69.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 61.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 cell phones, 1 book, 65.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 76.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 81.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 cell phones, 1 book, 69.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 cell phones, 1 book, 70.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 cell phones, 1 book, 69.8ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 1 book, 64.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 70.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 72.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 73.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 92.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 67.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 84.7ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 1 book, 72.4ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 2 cell phones, 1 book, 68.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 72.1ms
+[ChangeDetection] frames=900 raw=248 sent=19 suppressed=92.3%
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 70.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 73.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 96.4ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 63.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 80.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 81.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 83.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 101.4ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 97.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 100.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 97.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 110.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 105.7ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 1 book, 111.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 104.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 95.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 119.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 117.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 1 book, 93.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 1 book, 82.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 1 book, 60.1ms
+0: 480x640 1 person, 2 bottles, 1 knife, 1 chair, 1 cell phone, 1 book, 79.1ms
+0: 480x640 1 person, 2 bottles, 1 knife, 1 chair, 1 cell phone, 1 book, 72.9ms
+0: 480x640 1 person, 2 bottles, 1 knife, 1 chair, 1 book, 86.6ms
+0: 480x640 1 person, 2 bottles, 1 knife, 1 chair, 1 cell phone, 1 book, 74.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 86.9ms
+0: 480x640 1 person, 2 bottles, 1 knife, 1 chair, 1 cell phone, 2 books, 85.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 80.0ms
+0: 480x640 1 person, 2 bottles, 1 knife, 1 chair, 1 cell phone, 1 book, 73.7ms
+0: 480x640 1 person, 2 bottles, 1 knife, 1 chair, 1 cell phone, 1 book, 69.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 1 book, 78.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 1 book, 68.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 1 book, 75.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 76.2ms
+[ChangeDetection] vanish cell phone
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 62.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 66.5ms
+0: 480x640 1 person, 2 bottles, 1 knife, 1 chair, 1 cell phone, 2 books, 88.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 92.5ms
+[ChangeDetection] 201 5667 book | book 0.67
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 64.5ms
+0: 480x640 1 person, 5 bottles, 1 chair, 2 cell phones, 2 books, 68.8ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 58.1ms
+[ChangeDetection] 201 5667 cell phone | cell phone 0.72
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 54.9ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 59.7ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 cell phone, 2 books, 63.4ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 58.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 72.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 67.4ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 1 scissors, 55.8ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 2 cell phones, 1 book, 1 scissors, 58.9ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 2 cell phones, 1 book, 57.5ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 1 book, 1 scissors, 56.9ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 1 book, 74.0ms
+0: 480x640 1 person, 5 bottles, 1 chair, 2 cell phones, 1 book, 1 scissors, 57.2ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 1 scissors, 70.2ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 2 cell phones, 1 book, 88.5ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 1 scissors, 74.0ms
+0: 480x640 1 person, 5 bottles, 1 chair, 2 cell phones, 2 books, 83.6ms
+0: 480x640 1 person, 5 bottles, 1 chair, 2 cell phones, 2 books, 80.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 73.5ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 76.9ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 1 book, 73.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 80.7ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 71.5ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 cell phone, 2 books, 84.6ms
+0: 480x640 1 person, 5 bottles, 1 chair, 2 cell phones, 2 books, 82.5ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 75.5ms
+0: 480x640 1 person, 5 bottles, 1 chair, 2 cell phones, 2 books, 81.9ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 65.8ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 78.1ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 87.1ms
+0: 480x640 1 person, 6 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 104.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 90.2ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 77.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 75.4ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 80.8ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 87.0ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 89.8ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 91.3ms
+0: 480x640 1 person, 5 bottles, 1 chair, 2 cell phones, 2 books, 104.3ms
+0: 480x640 1 person, 5 bottles, 1 chair, 2 cell phones, 2 books, 101.9ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 98.6ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 90.3ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 88.3ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 cell phone, 2 books, 89.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 81.7ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 books, 80.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 86.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 82.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 83.5ms
+0: 480x640 1 person, 5 bottles, 1 chair, 2 cell phones, 1 book, 85.8ms
+0: 480x640 1 person, 5 bottles, 1 chair, 2 cell phones, 2 books, 83.7ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 87.4ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 laptop, 1 cell phone, 2 books, 82.0ms
+0: 480x640 1 person, 5 bottles, 1 chair, 2 cell phones, 2 books, 87.9ms
+[StudySession] phone 22s metric=0.864 evidence=23
+0: 480x640 1 person, 5 bottles, 1 chair, 2 cell phones, 1 book, 79.0ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 71.1ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 55.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 74.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 56.1ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 52.6ms
+[ChangeDetection] frames=1000 raw=264 sent=21 suppressed=92.0%
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 55.3ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 64.7ms
+0: 480x640 1 person, 5 bottles, 1 chair, 2 cell phones, 2 books, 65.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 52.1ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 57.7ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 60.1ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 65.4ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 65.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 100.1ms
+[ChangeDetection] vanish cell phone
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 97.1ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 56.8ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 73.4ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 73.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 79.3ms
+0: 480x640 1 person, 5 bottles, 1 chair, 2 cell phones, 2 books, 64.1ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 67.0ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 64.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 76.0ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 cell phone, 2 books, 68.8ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 60.6ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 cell phone, 2 books, 61.5ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 cell phone, 2 books, 61.1ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 66.3ms
+0: 480x640 1 person, 5 bottles, 1 chair, 2 cell phones, 2 books, 59.3ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 cell phone, 2 books, 63.1ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 58.4ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 69.4ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 books, 62.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 69.5ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 61.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 60.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 61.5ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 cell phone, 2 books, 56.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 63.4ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 60.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 61.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 71.3ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 60.3ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 59.4ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 77.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 78.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 64.1ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 72.8ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 cell phone, 2 books, 75.7ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 68.0ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 62.8ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 68.0ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 74.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 74.7ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 books, 74.5ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 79.2ms
+[ChangeDetection] 201 5667 bottle | bottle 0.54
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 81.1ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 65.5ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 64.7ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 1 scissors, 70.0ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 cell phone, 2 books, 63.6ms
+0: 480x640 1 person, 5 bottles, 1 chair, 2 cell phones, 2 books, 57.0ms
+0: 480x640 1 person, 5 bottles, 1 chair, 2 cell phones, 2 books, 62.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 65.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 66.0ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 82.7ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 97.7ms
+[ChangeDetection] 201 5667 cell phone | cell phone 0.51
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 68.7ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 cell phone, 2 books, 83.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 books, 85.4ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 cell phone, 2 books, 71.5ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 1 laptop, 83.0ms
+0: 480x640 1 person, 6 bottles, 1 chair, 1 dining table, 1 laptop, 84.0ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 1 laptop, 64.1ms
+0: 480x640 1 person, 6 bottles, 1 chair, 1 dining table, 1 laptop, 57.5ms
+0: 480x640 1 person, 6 bottles, 1 chair, 1 dining table, 1 laptop, 66.0ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 laptop, 61.7ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 laptop, 62.8ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 laptop, 54.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 laptop, 62.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 laptop, 64.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 laptop, 73.2ms
+[ChangeDetection] vanish cell phone
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 1 laptop, 74.7ms
+[ChangeDetection] vanish book
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 laptop, 56.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 laptop, 55.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 laptop, 67.7ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 laptop, 63.4ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 laptop, 82.4ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 1 laptop, 98.8ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 laptop, 62.7ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 1 laptop, 61.4ms
+0: 480x640 1 person, 6 bottles, 1 chair, 1 dining table, 1 laptop, 55.7ms
+0: 480x640 1 person, 6 bottles, 1 chair, 1 dining table, 1 laptop, 59.5ms
+[ChangeDetection] vanish chair
+0: 480x640 1 person, 6 bottles, 1 chair, 1 dining table, 1 laptop, 68.4ms
+0: 480x640 1 person, 6 bottles, 1 chair, 1 dining table, 1 laptop, 69.1ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 60.3ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 1 laptop, 75.7ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 1 laptop, 67.8ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 62.6ms
+0: 480x640 1 person, 6 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 65.6ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 laptop, 68.9ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 laptop, 1 book, 71.5ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 laptop, 63.1ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 laptop, 69.7ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 1 laptop, 65.5ms
+[ChangeDetection] frames=1100 raw=274 sent=23 suppressed=91.6%
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 65.0ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 1 laptop, 72.2ms
+0: 480x640 1 person, 6 bottles, 1 chair, 1 dining table, 1 laptop, 98.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 laptop, 72.5ms
+0: 480x640 1 person, 6 bottles, 1 dining table, 1 laptop, 77.3ms
+0: 480x640 1 person, 3 bottles, 1 dining table, 1 laptop, 1 cell phone, 71.0ms
+0: 480x640 1 person, 3 bottles, 1 dining table, 1 laptop, 1 cell phone, 82.0ms
+0: 480x640 1 person, 3 bottles, 1 dining table, 1 laptop, 74.7ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 laptop, 68.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 59.8ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 64.3ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 70.2ms
+0: 480x640 1 person, 6 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 68.6ms
+[ChangeDetection] skip cell phone (cooldown 3.8s left)
+[ChangeDetection] 201 5667 laptop | laptop 0.53
+0: 480x640 1 person, 5 bottles, 1 chair, 1 laptop, 1 cell phone, 84.7ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 65.8ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 1 book, 66.4ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 laptop, 1 cell phone, 88.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 89.9ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 91.5ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 1 book, 101.1ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 1 book, 76.4ms
+0: 480x640 1 person, 6 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 65.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 laptop, 1 cell phone, 83.4ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 cell phone, 1 book, 73.7ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 70.3ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 78.9ms
+[ChangeDetection] 201 5667 book | book 0.51
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 81.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 60.4ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 60.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 69.0ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 76.2ms
+[ChangeDetection] 201 5667 chair | chair 0.59
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 69.7ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 62.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 59.1ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 60.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 71.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 57.5ms
+[ChangeDetection] vanish laptop
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 60.6ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 66.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 64.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 60.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 books, 58.7ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 57.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 62.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 64.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 58.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 64.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 64.3ms
+[ChangeDetection] vanish bottle
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 65.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 59.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 64.1ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 64.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 65.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 62.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 56.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 57.9ms
+0: 480x640 1 person, 5 bottles, 1 chair, 2 cell phones, 2 books, 63.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 67.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 59.5ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 65.1ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 60.0ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 61.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 66.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 64.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 56.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 58.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 66.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 60.1ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 cell phone, 2 books, 76.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 98.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 113.8ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 74.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 70.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 64.7ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 70.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 64.8ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 cell phone, 2 books, 69.9ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 74.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 74.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 64.5ms
+0: 480x640 1 person, 5 bottles, 1 chair, 2 cell phones, 2 books, 69.8ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 70.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 89.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 65.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 58.0ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 65.1ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 cell phone, 2 books, 67.6ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 73.0ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 73.1ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 cell phone, 2 books, 67.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 63.7ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 61.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 66.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 83.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 62.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 70.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 63.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 68.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 66.6ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 cell phone, 2 books, 59.8ms
+[ChangeDetection] frames=1200 raw=287 sent=26 suppressed=90.9%
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 72.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 71.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 69.7ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 83.2ms
+0: 480x640 1 person, 5 bottles, 1 chair, 2 cell phones, 2 books, 70.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 72.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 106.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 85.7ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 84.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 67.3ms
+0: 480x640 1 person, 5 bottles, 1 chair, 2 cell phones, 2 books, 65.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 66.8ms
+0: 480x640 1 person, 5 bottles, 1 chair, 2 cell phones, 2 books, 64.5ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 84.3ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 83.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 72.0ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 75.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 66.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 62.9ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 67.1ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 68.7ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 70.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 58.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 72.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 72.6ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 cell phone, 2 books, 68.7ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 69.2ms
+0: 480x640 1 person, 5 bottles, 1 chair, 2 cell phones, 2 books, 69.1ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 69.0ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 74.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 59.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 63.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 63.4ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 70.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 73.5ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 63.3ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 63.2ms
+0: 480x640 1 person, 5 bottles, 1 chair, 2 cell phones, 2 books, 85.5ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 82.5ms
+[ChangeDetection] vanish chair
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 69.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 62.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 63.4ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 64.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 65.1ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 61.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 86.2ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 cell phone, 2 books, 68.1ms
+[ChangeDetection] 201 5667 chair | chair 0.55
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 65.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 61.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 60.3ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 60.9ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 51.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 63.3ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 88.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 101.8ms
+0: 480x640 1 person, 5 bottles, 1 chair, 2 cell phones, 2 books, 68.5ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 63.7ms
+0: 480x640 1 person, 5 bottles, 1 chair, 2 cell phones, 2 books, 63.7ms
+0: 480x640 1 person, 5 bottles, 1 chair, 2 cell phones, 2 books, 56.8ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 61.3ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 56.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 70.4ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 66.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 88.8ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 84.4ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 53.9ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 62.6ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 cell phone, 2 books, 54.4ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 59.7ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 52.4ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 65.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 59.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 57.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 60.0ms
+[ChangeDetection] vanish cell phone
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 64.4ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 72.4ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 63.2ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 60.5ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 2 books, 54.7ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 64.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 66.3ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 60.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 59.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 61.7ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 64.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 85.0ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 78.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 68.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 70.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 106.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 104.4ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 110.3ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 2 books, 104.7ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 cell phone, 2 books, 89.1ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 77.4ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 88.0ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 72.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 70.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 65.6ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 61.8ms
+[ChangeDetection] frames=1300 raw=299 sent=27 suppressed=91.0%
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 66.6ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 69.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 78.0ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 71.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 71.6ms
+[ChangeDetection] 201 5667 cell phone | cell phone 0.64
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 84.7ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 67.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 60.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 57.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 51.4ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 64.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 63.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 102.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 72.8ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 66.8ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 60.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 60.1ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 70.5ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 2 books, 57.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 60.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 64.2ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 74.9ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 cell phone, 2 books, 59.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 57.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 1 cell phone, 2 books, 59.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 62.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 2 cell phones, 2 books, 64.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 56.5ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 cell phones, 2 books, 74.1ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 2 books, 68.4ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 61.5ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 63.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 72.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 68.4ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 61.2ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 dining table, 2 cell phones, 2 books, 73.8ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 64.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 books, 61.0ms
+[ChangeDetection] vanish cell phone
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 68.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 70.5ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 72.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 70.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 2 cell phones, 2 books, 70.6ms
+0: 480x640 1 person, 2 bottles, 1 cell phone, 2 books, 73.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 cell phone, 2 books, 65.1ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 cell phone, 2 books, 66.7ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 cell phone, 2 books, 87.0ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 laptop, 1 book, 71.9ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 book, 65.8ms
+0: 480x640 1 person, 2 bottles, 1 book, 64.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 book, 71.3ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 mouse, 2 books, 72.7ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 mouse, 2 books, 70.8ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 dining table, 1 mouse, 66.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 1 book, 60.9ms
+0: 480x640 1 person, 3 bottles, 1 chair, 67.1ms
+0: 480x640 1 person, 4 bottles, 1 chair, 70.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 65.3ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 laptop, 1 book, 66.8ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 laptop, 60.7ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 laptop, 64.7ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 66.2ms
+0: 480x640 1 person, 3 bottles, 1 laptop, 68.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 58.1ms
+0: 480x640 1 person, 4 bottles, 1 cell phone, 76.7ms
+0: 480x640 1 person, 3 bottles, 1 cell phone, 74.4ms
+0: 480x640 1 person, 3 bottles, 1 cell phone, 71.7ms
+[ChangeDetection] vanish book
+0: 480x640 1 person, 4 bottles, 1 cell phone, 78.0ms
+0: 480x640 1 person, 3 bottles, 1 cell phone, 63.5ms
+0: 480x640 1 person, 1 cat, 4 bottles, 1 cell phone, 61.5ms
+0: 480x640 1 person, 1 cat, 4 bottles, 1 cell phone, 65.0ms
+0: 480x640 1 person, 1 cat, 4 bottles, 1 cell phone, 61.6ms
+0: 480x640 1 person, 1 cat, 4 bottles, 1 cell phone, 58.7ms
+0: 480x640 1 person, 4 bottles, 1 cell phone, 70.6ms
+0: 480x640 1 person, 6 bottles, 1 cell phone, 66.8ms
+[ChangeDetection] vanish chair
+0: 480x640 1 person, 5 bottles, 1 cell phone, 66.7ms
+0: 480x640 1 person, 5 bottles, 1 cell phone, 61.4ms
+0: 480x640 2 persons, 4 bottles, 1 cell phone, 57.6ms
+0: 480x640 1 person, 5 bottles, 1 cell phone, 62.4ms
+0: 480x640 1 person, 1 cat, 5 bottles, 1 cell phone, 71.8ms
+0: 480x640 1 person, 1 dog, 6 bottles, 1 cell phone, 67.2ms
+0: 480x640 1 person, 4 bottles, 1 cell phone, 68.6ms
+0: 480x640 1 person, 1 dog, 5 bottles, 1 cell phone, 62.8ms
+0: 480x640 1 person, 1 dog, 6 bottles, 1 cell phone, 63.3ms
+0: 480x640 1 person, 5 bottles, 1 cell phone, 67.1ms
+0: 480x640 1 person, 1 dog, 5 bottles, 1 cell phone, 67.1ms
+0: 480x640 1 person, 4 bottles, 1 cell phone, 63.6ms
+0: 480x640 1 person, 6 bottles, 1 cell phone, 71.4ms
+0: 480x640 1 person, 1 dog, 5 bottles, 1 cell phone, 64.3ms
+0: 480x640 1 person, 1 dog, 5 bottles, 63.7ms
+0: 480x640 1 person, 5 bottles, 82.1ms
+0: 480x640 1 person, 4 bottles, 1 cell phone, 63.2ms
+0: 480x640 1 person, 4 bottles, 1 cell phone, 68.7ms
+0: 480x640 1 person, 5 bottles, 68.3ms
+0: 480x640 1 person, 5 bottles, 1 cell phone, 63.3ms
+0: 480x640 1 person, 4 bottles, 1 cell phone, 75.4ms
+0: 480x640 1 person, 1 dog, 4 bottles, 1 cell phone, 64.0ms
+0: 480x640 1 person, 4 bottles, 1 cell phone, 60.8ms
+0: 480x640 1 person, 4 bottles, 1 cell phone, 63.8ms
+0: 480x640 1 person, 5 bottles, 61.8ms
+[ChangeDetection] frames=1400 raw=331 sent=28 suppressed=91.5%
+0: 480x640 1 person, 5 bottles, 95.5ms
+0: 480x640 1 person, 5 bottles, 84.1ms
+0: 480x640 1 person, 5 bottles, 65.1ms
+0: 480x640 1 person, 4 bottles, 64.8ms
+0: 480x640 1 person, 5 bottles, 57.0ms
+0: 480x640 1 person, 6 bottles, 1 laptop, 69.0ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 mouse, 66.0ms
+0: 480x640 1 person, 5 bottles, 64.4ms
+[ChangeDetection] vanish person
+0: 480x640 1 person, 6 bottles, 1 cell phone, 61.9ms
+0: 480x640 1 person, 6 bottles, 1 laptop, 59.5ms
+0: 480x640 1 person, 3 bottles, 1 laptop, 63.9ms
+0: 480x640 1 person, 5 bottles, 1 mouse, 73.0ms
+0: 480x640 1 person, 3 bottles, 1 mouse, 78.2ms
+0: 480x640 1 person, 4 bottles, 71.3ms
+0: 480x640 1 person, 4 bottles, 67.5ms
+0: 480x640 1 person, 3 bottles, 1 laptop, 1 mouse, 69.2ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 mouse, 58.1ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 mouse, 60.0ms
+0: 480x640 1 person, 4 bottles, 71.2ms
+0: 480x640 1 person, 6 bottles, 1 laptop, 68.4ms
+0: 480x640 1 person, 6 bottles, 1 laptop, 65.7ms
+[ChangeDetection] 201 5667 person | person 0.55
+0: 480x640 1 person, 4 bottles, 1 laptop, 62.3ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 mouse, 63.4ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 mouse, 56.8ms
+0: 480x640 1 person, 4 bottles, 1 mouse, 64.8ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 58.9ms
+0: 480x640 1 person, 3 bottles, 1 laptop, 56.9ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 81.1ms
+0: 480x640 1 person, 3 bottles, 1 laptop, 109.5ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 61.6ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 61.6ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 84.9ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 66.0ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 66.8ms
+0: 480x640 1 person, 1 cat, 4 bottles, 1 laptop, 64.6ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 mouse, 72.7ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 mouse, 59.3ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 mouse, 73.1ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 62.2ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 56.1ms
+0: 480x640 1 person, 1 cat, 4 bottles, 1 laptop, 55.3ms
+0: 480x640 1 person, 1 cat, 4 bottles, 1 laptop, 64.3ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 mouse, 60.0ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 63.9ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 65.7ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 mouse, 56.4ms
+0: 480x640 1 person, 6 bottles, 1 laptop, 65.7ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 mouse, 60.1ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 mouse, 53.9ms
+0: 480x640 1 person, 3 bottles, 1 laptop, 70.8ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 69.5ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 mouse, 62.1ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 71.8ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 69.7ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 61.6ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 62.4ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 76.6ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 69.0ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 77.7ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 63.6ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 65.4ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 71.1ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 66.8ms
+0: 480x640 1 person, 6 bottles, 1 laptop, 73.4ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 71.1ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 71.9ms
+0: 480x640 1 person, 3 bottles, 1 laptop, 77.9ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 91.1ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 62.8ms
+0: 480x640 1 person, 6 bottles, 1 laptop, 59.5ms
+0: 480x640 1 person, 6 bottles, 1 laptop, 67.2ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 67.3ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 67.3ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 61.8ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 65.5ms
+0: 480x640 1 person, 6 bottles, 1 laptop, 73.3ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 67.0ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 71.4ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 64.5ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 62.5ms
+0: 480x640 1 person, 1 dog, 3 bottles, 1 laptop, 65.2ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 57.5ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 66.0ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 65.8ms
+0: 480x640 1 person, 3 bottles, 1 laptop, 65.3ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 68.5ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 57.7ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 66.9ms
+0: 480x640 1 person, 6 bottles, 1 laptop, 67.9ms
+0: 480x640 1 person, 6 bottles, 1 laptop, 68.0ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 79.5ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 67.0ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 66.8ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 63.6ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 61.2ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 68.5ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 70.5ms
+0: 480x640 1 person, 3 bottles, 1 laptop, 65.6ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 58.6ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 69.0ms
+[ChangeDetection] frames=1500 raw=349 sent=29 suppressed=91.7%
+0: 480x640 1 person, 3 bottles, 1 laptop, 63.7ms
+0: 480x640 1 person, 1 cat, 4 bottles, 1 laptop, 67.4ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 65.9ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 60.1ms
+0: 480x640 1 person, 3 bottles, 1 laptop, 62.3ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 64.2ms
+0: 480x640 1 person, 3 bottles, 1 laptop, 65.7ms
+0: 480x640 1 person, 1 cat, 4 bottles, 1 laptop, 57.1ms
+0: 480x640 1 person, 1 cat, 5 bottles, 1 laptop, 65.8ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 64.7ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 69.0ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 65.5ms
+0: 480x640 1 person, 1 cat, 6 bottles, 1 laptop, 66.7ms
+0: 480x640 1 person, 1 cat, 5 bottles, 1 laptop, 59.7ms
+0: 480x640 1 person, 1 cat, 4 bottles, 1 laptop, 68.6ms
+0: 480x640 1 person, 1 cat, 4 bottles, 1 cell phone, 61.0ms
+0: 480x640 1 person, 1 cat, 3 bottles, 1 laptop, 62.1ms
+0: 480x640 1 person, 4 bottles, 1 cell phone, 66.9ms
+0: 480x640 1 person, 1 cat, 4 bottles, 1 laptop, 1 cell phone, 80.0ms
+0: 480x640 1 person, 1 cat, 1 dog, 3 bottles, 1 laptop, 1 cell phone, 73.5ms
+0: 480x640 1 person, 1 cat, 4 bottles, 1 laptop, 1 mouse, 1 cell phone, 75.4ms
+0: 480x640 1 person, 2 bottles, 88.0ms
+0: 480x640 1 person, 1 bottle, 91.2ms
+0: 480x640 1 person, 68.7ms
+0: 480x640 1 person, 1 dog, 1 mouse, 70.4ms
+0: 480x640 1 person, 1 laptop, 62.2ms
+0: 480x640 1 person, 2 bottles, 63.8ms
+0: 480x640 1 person, 2 bottles, 73.5ms
+0: 480x640 1 person, 1 bottle, 59.8ms
+0: 480x640 1 person, 1 bottle, 72.1ms
+0: 480x640 1 person, 1 cat, 2 bottles, 1 laptop, 58.4ms
+0: 480x640 1 person, 1 cat, 4 bottles, 1 laptop, 77.6ms
+0: 480x640 1 person, 1 cat, 2 bottles, 1 laptop, 1 cell phone, 59.2ms
+0: 480x640 1 person, 2 bottles, 1 laptop, 81.7ms
+0: 480x640 1 person, 1 cat, 1 bottle, 1 laptop, 64.4ms
+0: 480x640 1 person, 1 cat, 2 bottles, 1 laptop, 1 cell phone, 60.4ms
+0: 480x640 1 person, 1 cat, 3 bottles, 1 laptop, 61.5ms
+0: 480x640 1 person, 1 cat, 3 bottles, 1 laptop, 63.6ms
+0: 480x640 1 person, 1 cat, 4 bottles, 1 laptop, 76.0ms
+0: 480x640 1 person, 1 cat, 3 bottles, 1 laptop, 61.2ms
+0: 480x640 1 person, 1 cat, 4 bottles, 61.3ms
+0: 480x640 1 person, 1 cat, 5 bottles, 1 laptop, 60.0ms
+0: 480x640 1 person, 1 cat, 5 bottles, 1 laptop, 61.5ms
+0: 480x640 1 person, 1 cat, 1 dog, 5 bottles, 1 laptop, 73.9ms
+[ChangeDetection] vanish person
+0: 480x640 1 cat, 1 dog, 5 bottles, 1 laptop, 69.4ms
+0: 480x640 1 person, 1 dog, 5 bottles, 1 laptop, 69.3ms
+0: 480x640 1 person, 1 dog, 4 bottles, 1 laptop, 61.1ms
+0: 480x640 1 person, 1 dog, 5 bottles, 1 laptop, 75.1ms
+0: 480x640 1 cat, 1 dog, 5 bottles, 1 laptop, 1 cell phone, 62.2ms
+0: 480x640 1 person, 1 cat, 5 bottles, 1 laptop, 1 cell phone, 69.0ms
+0: 480x640 1 person, 1 cat, 5 bottles, 1 laptop, 1 cell phone, 66.4ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 62.7ms
+0: 480x640 1 person, 3 bottles, 1 laptop, 65.9ms
+0: 480x640 1 person, 3 bottles, 63.0ms
+0: 480x640 1 person, 2 bottles, 1 laptop, 63.8ms
+0: 480x640 1 person, 1 cat, 3 bottles, 1 chair, 1 laptop, 71.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 66.2ms
+0: 480x640 1 person, 1 cat, 2 bottles, 1 laptop, 59.6ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 72.4ms
+0: 480x640 1 person, 1 cat, 2 bottles, 1 laptop, 1 cell phone, 65.4ms
+0: 480x640 1 person, 1 cat, 3 bottles, 1 laptop, 63.0ms
+0: 480x640 1 person, 3 bottles, 1 laptop, 1 cell phone, 63.5ms
+0: 480x640 1 person, 1 cat, 3 bottles, 1 laptop, 61.5ms
+0: 480x640 1 person, 5 bottles, 58.7ms
+0: 480x640 1 person, 4 bottles, 1 cell phone, 66.3ms
+[ChangeDetection] 201 5667 person | person 0.62
+0: 480x640 1 person, 5 bottles, 70.8ms
+0: 480x640 1 person, 5 bottles, 1 cell phone, 61.9ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 cell phone, 64.1ms
+0: 480x640 1 person, 5 bottles, 1 cell phone, 53.3ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 56.8ms
+0: 480x640 1 person, 5 bottles, 54.4ms
+0: 480x640 1 person, 4 bottles, 63.4ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 61.3ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 59.3ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 60.4ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 70.0ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 108.2ms
+0: 480x640 1 person, 4 bottles, 103.5ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 66.9ms
+0: 480x640 1 person, 1 dog, 5 bottles, 1 laptop, 1 cell phone, 69.4ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 80.7ms
+0: 480x640 1 person, 1 dog, 4 bottles, 1 laptop, 1 cell phone, 72.1ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 52.6ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 cell phone, 65.1ms
+0: 480x640 1 person, 5 bottles, 1 cell phone, 60.6ms
+0: 480x640 1 person, 1 dog, 5 bottles, 1 laptop, 1 cell phone, 62.6ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 65.8ms
+0: 480x640 1 person, 1 cat, 5 bottles, 1 laptop, 1 cell phone, 73.1ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 61.3ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 59.8ms
+0: 480x640 1 person, 4 bottles, 1 cell phone, 64.2ms
+0: 480x640 1 person, 3 bottles, 1 laptop, 58.9ms
+0: 480x640 1 person, 4 bottles, 1 cell phone, 71.8ms
+0: 480x640 1 person, 1 dog, 4 bottles, 1 laptop, 59.3ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 cell phone, 61.3ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 64.0ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 61.4ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 69.5ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 cell phone, 78.9ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 cell phone, 66.6ms
+[ChangeDetection] frames=1600 raw=402 sent=30 suppressed=92.5%
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 cell phone, 77.4ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 cell phone, 62.7ms
+0: 480x640 1 person, 1 dog, 5 bottles, 1 laptop, 1 cell phone, 79.9ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 63.9ms
+0: 480x640 1 person, 1 cat, 5 bottles, 1 laptop, 1 cell phone, 66.1ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 67.3ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 69.0ms
+0: 480x640 1 person, 5 bottles, 1 cell phone, 73.0ms
+0: 480x640 1 person, 6 bottles, 1 cell phone, 65.5ms
+0: 480x640 1 person, 6 bottles, 1 cell phone, 80.7ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 cell phone, 66.3ms
+0: 480x640 1 person, 1 dog, 4 bottles, 1 cell phone, 58.7ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 77.5ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 69.4ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 laptop, 64.8ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 74.7ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 cell phone, 83.7ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 cell phone, 70.8ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 62.3ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 84.6ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 77.4ms
+0: 480x640 1 person, 4 bottles, 1 cell phone, 63.7ms
+0: 480x640 1 person, 5 bottles, 1 cell phone, 59.0ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 76.0ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 69.9ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 64.0ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 60.5ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 67.0ms
+0: 480x640 1 person, 4 bottles, 1 cell phone, 64.7ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 cell phone, 66.2ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 99.3ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 cell phone, 58.8ms
+0: 480x640 1 person, 1 dog, 5 bottles, 1 laptop, 68.1ms
+0: 480x640 1 person, 6 bottles, 1 laptop, 1 cell phone, 69.6ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 62.2ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 70.3ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 62.3ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 63.9ms
+0: 480x640 1 person, 3 bottles, 1 laptop, 63.8ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 67.2ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 66.0ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 73.3ms
+0: 480x640 1 person, 6 bottles, 1 laptop, 1 cell phone, 63.6ms
+0: 480x640 1 person, 6 bottles, 1 cell phone, 64.7ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 65.4ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 68.6ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 60.1ms
+0: 480x640 1 person, 4 bottles, 1 cell phone, 60.2ms
+0: 480x640 1 person, 6 bottles, 1 laptop, 1 cell phone, 63.8ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 64.0ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 cell phone, 69.2ms
+0: 480x640 1 person, 6 bottles, 1 laptop, 1 cell phone, 63.3ms
+0: 480x640 1 person, 6 bottles, 1 laptop, 61.0ms
+0: 480x640 1 person, 5 bottles, 1 chair, 1 laptop, 1 cell phone, 67.3ms
+0: 480x640 1 person, 6 bottles, 1 laptop, 65.5ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 68.3ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 68.7ms
+0: 480x640 1 person, 4 bottles, 1 cell phone, 63.3ms
+0: 480x640 1 person, 3 bottles, 1 laptop, 1 cell phone, 61.2ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 65.9ms
+0: 480x640 1 person, 3 bottles, 1 laptop, 1 cell phone, 67.6ms
+0: 480x640 1 person, 5 bottles, 1 cell phone, 70.7ms
+0: 480x640 1 person, 4 bottles, 1 cell phone, 66.4ms
+0: 480x640 1 person, 4 bottles, 1 cell phone, 62.7ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 69.6ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 71.1ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 68.7ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 cell phone, 66.1ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 83.4ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 66.4ms
+0: 480x640 1 person, 6 bottles, 1 laptop, 1 cell phone, 62.2ms
+0: 480x640 1 person, 6 bottles, 1 cell phone, 65.4ms
+0: 480x640 1 person, 1 dog, 5 bottles, 1 laptop, 1 cell phone, 66.3ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 88.7ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 76.3ms
+0: 480x640 1 person, 5 bottles, 1 cell phone, 60.0ms
+0: 480x640 1 person, 4 bottles, 1 cell phone, 65.8ms
+0: 480x640 1 person, 4 bottles, 1 cell phone, 73.2ms
+0: 480x640 1 person, 5 bottles, 1 cell phone, 60.7ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 cell phone, 61.0ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 60.5ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 64.8ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 70.4ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 cell phone, 59.3ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 67.8ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 80.4ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 70.2ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 66.8ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 64.8ms
+0: 480x640 1 person, 6 bottles, 1 cell phone, 73.4ms
+0: 480x640 1 person, 6 bottles, 1 laptop, 1 cell phone, 65.1ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 cell phone, 62.7ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 69.2ms
+0: 480x640 1 person, 6 bottles, 1 laptop, 1 cell phone, 63.8ms
+0: 480x640 1 person, 5 bottles, 1 cell phone, 65.4ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 57.5ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 79.1ms
+0: 480x640 1 person, 6 bottles, 1 cell phone, 62.3ms
+0: 480x640 1 person, 6 bottles, 1 cell phone, 57.9ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 61.4ms
+[ChangeDetection] frames=1700 raw=438 sent=30 suppressed=93.2%
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 cell phone, 62.0ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 59.0ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 60.1ms
+0: 480x640 1 person, 1 cat, 4 bottles, 1 laptop, 1 cell phone, 70.4ms
+0: 480x640 1 person, 1 cat, 4 bottles, 1 laptop, 1 cell phone, 63.6ms
+0: 480x640 1 person, 4 bottles, 1 cell phone, 79.6ms
+0: 480x640 1 person, 1 cat, 4 bottles, 1 laptop, 1 cell phone, 64.1ms
+0: 480x640 1 person, 1 cat, 5 bottles, 1 cell phone, 65.9ms
+0: 480x640 1 person, 3 bottles, 1 laptop, 66.3ms
+0: 480x640 1 person, 1 cat, 4 bottles, 1 laptop, 68.8ms
+0: 480x640 1 person, 1 cat, 3 bottles, 67.5ms
+0: 480x640 1 person, 1 cat, 5 bottles, 1 cell phone, 59.3ms
+0: 480x640 1 person, 1 cat, 4 bottles, 1 laptop, 70.3ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 67.6ms
+0: 480x640 1 person, 1 cat, 4 bottles, 1 laptop, 1 cell phone, 66.2ms
+0: 480x640 1 person, 5 bottles, 58.5ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 cell phone, 68.3ms
+0: 480x640 1 person, 1 cat, 4 bottles, 1 laptop, 66.0ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 65.0ms
+0: 480x640 1 person, 1 cat, 5 bottles, 1 laptop, 1 cell phone, 72.2ms
+0: 480x640 1 person, 6 bottles, 1 laptop, 66.3ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 64.4ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 67.8ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 59.0ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 69.6ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 66.3ms
+0: 480x640 1 person, 1 cat, 3 bottles, 1 laptop, 1 cell phone, 60.7ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 84.3ms
+0: 480x640 1 person, 4 bottles, 1 cell phone, 67.6ms
+0: 480x640 1 person, 1 cat, 4 bottles, 1 laptop, 71.7ms
+0: 480x640 1 person, 6 bottles, 1 laptop, 66.2ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 68.1ms
+0: 480x640 1 person, 6 bottles, 1 cell phone, 65.8ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 67.8ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 67.7ms
+0: 480x640 1 person, 1 cat, 5 bottles, 1 laptop, 1 cell phone, 60.0ms
+0: 480x640 1 person, 5 bottles, 1 cell phone, 65.8ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 65.4ms
+0: 480x640 1 person, 6 bottles, 1 laptop, 1 cell phone, 71.6ms
+0: 480x640 1 person, 1 cat, 4 bottles, 1 laptop, 72.8ms
+0: 480x640 1 person, 1 cat, 5 bottles, 1 cell phone, 80.4ms
+0: 480x640 1 person, 1 cat, 5 bottles, 1 cell phone, 61.2ms
+0: 480x640 1 person, 1 cat, 5 bottles, 1 laptop, 1 cell phone, 65.8ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 65.5ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 58.9ms
+0: 480x640 1 person, 1 dog, 3 bottles, 1 cell phone, 72.4ms
+0: 480x640 1 person, 1 dog, 4 bottles, 1 laptop, 61.8ms
+0: 480x640 1 person, 3 bottles, 1 laptop, 1 cell phone, 62.5ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 68.9ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 63.6ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 cell phone, 65.0ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 71.6ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 62.0ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 63.6ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 59.5ms
+0: 480x640 1 person, 3 bottles, 1 laptop, 64.1ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 73.8ms
+0: 480x640 1 person, 5 bottles, 1 cell phone, 64.5ms
+0: 480x640 1 person, 5 bottles, 1 cell phone, 86.0ms
+0: 480x640 1 person, 5 bottles, 1 cell phone, 74.1ms
+0: 480x640 1 person, 1 dog, 5 bottles, 1 cell phone, 65.1ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 62.5ms
+0: 480x640 1 person, 1 dog, 6 bottles, 1 laptop, 90.9ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 84.5ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 90.6ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 63.9ms
+0: 480x640 1 person, 5 bottles, 1 cell phone, 61.3ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 63.7ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 cell phone, 60.7ms
+0: 480x640 1 person, 4 bottles, 1 cell phone, 63.5ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 65.3ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 cell phone, 63.7ms
+0: 480x640 1 person, 6 bottles, 1 laptop, 1 cell phone, 66.1ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 71.6ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 61.5ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 63.0ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 67.7ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 68.4ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 67.3ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 cell phone, 63.4ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 cell phone, 61.1ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 73.3ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 62.6ms
+0: 480x640 1 person, 1 dog, 5 bottles, 1 cell phone, 62.3ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 63.0ms
+0: 480x640 1 person, 5 bottles, 1 cell phone, 67.3ms
+0: 480x640 1 person, 4 bottles, 1 cell phone, 66.3ms
+0: 480x640 1 person, 4 bottles, 1 cell phone, 59.5ms
+0: 480x640 1 person, 5 bottles, 1 cell phone, 74.6ms
+0: 480x640 1 person, 5 bottles, 1 cell phone, 65.9ms
+0: 480x640 1 person, 4 bottles, 1 cell phone, 68.5ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 cell phone, 61.4ms
+0: 480x640 1 person, 3 bottles, 1 cell phone, 80.1ms
+0: 480x640 1 person, 1 dog, 5 bottles, 1 laptop, 1 cell phone, 74.7ms
+0: 480x640 1 person, 1 dog, 5 bottles, 1 laptop, 80.2ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 1 cell phone, 75.4ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 64.5ms
+[ChangeDetection] vanish person
+0: 480x640 1 person, 6 bottles, 1 cell phone, 67.9ms
+0: 480x640 1 person, 4 bottles, 1 cell phone, 61.0ms
+0: 480x640 1 person, 1 dog, 6 bottles, 1 cell phone, 68.1ms
+[ChangeDetection] frames=1800 raw=490 sent=30 suppressed=93.9%
+0: 480x640 1 person, 4 bottles, 1 cell phone, 60.5ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 62.9ms
+0: 480x640 1 person, 5 bottles, 1 cell phone, 68.3ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 59.9ms
+0: 480x640 1 person, 1 dog, 3 bottles, 1 laptop, 65.9ms
+0: 480x640 1 person, 1 cat, 4 bottles, 1 laptop, 1 cell phone, 62.5ms
+0: 480x640 1 person, 1 dog, 4 bottles, 1 laptop, 1 cell phone, 78.6ms
+0: 480x640 1 person, 1 cat, 5 bottles, 1 cell phone, 56.7ms
+0: 480x640 1 person, 1 cat, 4 bottles, 1 cell phone, 72.6ms
+0: 480x640 1 person, 1 dog, 4 bottles, 1 laptop, 1 cell phone, 74.7ms
+0: 480x640 1 person, 1 cat, 5 bottles, 1 cell phone, 66.0ms
+0: 480x640 1 person, 1 cat, 3 bottles, 1 cell phone, 60.1ms
+0: 480x640 1 person, 2 bottles, 1 laptop, 58.7ms
+0: 480x640 1 person, 1 dog, 2 bottles, 1 laptop, 65.1ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 67.1ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 64.4ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 60.6ms
+[ChangeDetection] 201 5667 person | person 0.52
+0: 480x640 1 person, 1 cat, 3 bottles, 1 laptop, 1 cell phone, 81.0ms
+0: 480x640 1 person, 5 bottles, 1 cell phone, 63.5ms
+0: 480x640 1 person, 5 bottles, 1 cell phone, 57.6ms
+0: 480x640 1 person, 5 bottles, 1 cell phone, 52.8ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 53.5ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 1 cell phone, 56.3ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 60.1ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 49.9ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 53.0ms
+0: 480x640 1 person, 2 bottles, 1 laptop, 56.6ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 59.2ms
+0: 480x640 1 person, 5 bottles, 49.5ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 63.7ms
+0: 480x640 1 person, 2 bottles, 1 laptop, 90.7ms
+0: 480x640 1 person, 1 cat, 1 bottle, 94.6ms
+0: 480x640 1 person, 2 bottles, 90.0ms
+0: 480x640 1 person, 4 bottles, 60.1ms
+0: 480x640 1 person, 4 bottles, 66.2ms
+0: 480x640 1 person, 4 bottles, 65.0ms
+0: 480x640 1 person, 1 cat, 5 bottles, 53.2ms
+0: 480x640 1 person, 1 cat, 4 bottles, 1 laptop, 57.8ms
+0: 480x640 1 person, 3 bottles, 58.7ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 67.6ms
+0: 480x640 1 person, 5 bottles, 61.5ms
+0: 480x640 1 person, 1 dog, 5 bottles, 81.7ms
+0: 480x640 1 person, 1 dog, 4 bottles, 72.0ms
+0: 480x640 1 person, 5 bottles, 76.4ms
+0: 480x640 1 person, 5 bottles, 60.1ms
+0: 480x640 1 person, 5 bottles, 64.6ms
+0: 480x640 1 person, 5 bottles, 58.9ms
+0: 480x640 1 person, 1 dog, 4 bottles, 1 laptop, 66.4ms
+0: 480x640 1 person, 4 bottles, 1 chair, 74.2ms
+0: 480x640 1 person, 1 dog, 4 bottles, 69.4ms
+0: 480x640 1 person, 1 dog, 3 bottles, 64.9ms
+0: 480x640 1 person, 3 bottles, 81.6ms
+0: 480x640 1 person, 3 bottles, 59.9ms
+0: 480x640 1 person, 5 bottles, 73.1ms
+0: 480x640 1 person, 4 bottles, 69.9ms
+0: 480x640 1 person, 4 bottles, 77.6ms
+0: 480x640 1 person, 4 bottles, 72.7ms
+0: 480x640 1 person, 4 bottles, 65.2ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 72.2ms
+0: 480x640 1 person, 5 bottles, 86.3ms
+0: 480x640 1 person, 3 bottles, 1 book, 88.5ms
+0: 480x640 1 person, 5 bottles, 1 book, 99.1ms
+0: 480x640 1 person, 5 bottles, 94.2ms
+0: 480x640 1 person, 4 bottles, 100.7ms
+0: 480x640 1 person, 3 bottles, 109.1ms
+0: 480x640 1 person, 4 bottles, 87.3ms
+0: 480x640 1 person, 4 bottles, 63.1ms
+0: 480x640 1 person, 4 bottles, 78.9ms
+0: 480x640 1 person, 1 dog, 6 bottles, 1 book, 68.1ms
+0: 480x640 1 person, 5 bottles, 72.3ms
+0: 480x640 1 person, 5 bottles, 1 book, 78.6ms
+0: 480x640 1 person, 4 bottles, 84.0ms
+0: 480x640 1 person, 4 bottles, 1 chair, 98.3ms
+0: 480x640 1 person, 5 bottles, 110.5ms
+0: 480x640 1 person, 4 bottles, 107.2ms
+0: 480x640 1 person, 3 bottles, 108.6ms
+0: 480x640 1 person, 5 bottles, 96.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 98.7ms
+0: 480x640 1 person, 4 bottles, 96.5ms
+0: 480x640 1 person, 5 bottles, 1 book, 103.5ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 99.7ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 laptop, 100.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 106.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 105.3ms
+0: 480x640 1 person, 4 bottles, 116.7ms
+0: 480x640 1 person, 4 bottles, 86.9ms
+0: 480x640 1 person, 4 bottles, 80.1ms
+0: 480x640 1 person, 4 bottles, 75.7ms
+0: 480x640 1 person, 4 bottles, 78.0ms
+0: 480x640 1 person, 4 bottles, 70.3ms
+0: 480x640 1 person, 5 bottles, 69.6ms
+0: 480x640 1 person, 6 bottles, 1 book, 70.4ms
+0: 480x640 1 person, 5 bottles, 62.8ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 76.6ms
+0: 480x640 1 person, 5 bottles, 63.0ms
+0: 480x640 1 person, 6 bottles, 70.5ms
+0: 480x640 1 person, 5 bottles, 78.2ms
+0: 480x640 1 person, 5 bottles, 65.4ms
+0: 480x640 1 person, 3 bottles, 80.6ms
+0: 480x640 1 person, 3 bottles, 77.4ms
+[ChangeDetection] frames=1900 raw=529 sent=31 suppressed=94.1%
+0: 480x640 1 person, 1 dog, 4 bottles, 72.4ms
+0: 480x640 1 person, 5 bottles, 84.9ms
+0: 480x640 1 person, 4 bottles, 66.5ms
+0: 480x640 1 person, 3 bottles, 1 book, 61.5ms
+0: 480x640 1 person, 4 bottles, 71.4ms
+0: 480x640 1 person, 4 bottles, 62.5ms
+0: 480x640 1 person, 3 bottles, 71.1ms
+0: 480x640 1 person, 4 bottles, 67.2ms
+0: 480x640 1 person, 3 bottles, 73.6ms
+0: 480x640 1 person, 3 bottles, 77.9ms
+0: 480x640 1 person, 5 bottles, 78.8ms
+0: 480x640 1 person, 5 bottles, 92.0ms
+0: 480x640 1 person, 4 bottles, 72.2ms
+0: 480x640 1 person, 5 bottles, 73.1ms
+0: 480x640 1 person, 4 bottles, 61.0ms
+0: 480x640 1 person, 4 bottles, 63.7ms
+0: 480x640 1 person, 3 bottles, 66.6ms
+0: 480x640 1 person, 1 cat, 4 bottles, 73.5ms
+0: 480x640 1 person, 1 cat, 4 bottles, 75.6ms
+0: 480x640 1 person, 3 bottles, 86.0ms
+0: 480x640 1 person, 4 bottles, 76.9ms
+0: 480x640 1 person, 1 cat, 4 bottles, 74.7ms
+0: 480x640 1 person, 1 cat, 5 bottles, 64.6ms
+0: 480x640 1 person, 4 bottles, 80.8ms
+0: 480x640 1 person, 4 bottles, 94.1ms
+0: 480x640 1 person, 5 bottles, 1 laptop, 62.2ms
+0: 480x640 1 person, 5 bottles, 65.5ms
+0: 480x640 1 person, 5 bottles, 65.0ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 66.0ms
+0: 480x640 1 person, 5 bottles, 67.7ms
+0: 480x640 1 person, 4 bottles, 75.1ms
+0: 480x640 1 person, 4 bottles, 67.6ms
+0: 480x640 1 person, 3 bottles, 62.1ms
+0: 480x640 1 person, 4 bottles, 71.0ms
+0: 480x640 1 person, 1 cat, 4 bottles, 64.7ms
+0: 480x640 1 person, 1 cat, 3 bottles, 62.7ms
+0: 480x640 1 person, 1 cat, 4 bottles, 59.8ms
+0: 480x640 1 person, 1 dog, 5 bottles, 66.1ms
+0: 480x640 1 person, 4 bottles, 61.6ms
+0: 480x640 1 person, 1 cat, 2 bottles, 60.3ms
+0: 480x640 1 person, 1 cat, 1 bottle, 65.3ms
+0: 480x640 1 person, 2 bottles, 67.1ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 63.0ms
+0: 480x640 1 person, 4 bottles, 58.4ms
+0: 480x640 1 person, 5 bottles, 1 chair, 68.9ms
+0: 480x640 1 person, 4 bottles, 63.6ms
+0: 480x640 1 person, 1 cat, 4 bottles, 69.3ms
+0: 480x640 1 person, 1 cat, 4 bottles, 63.2ms
+0: 480x640 1 person, 1 cat, 4 bottles, 63.5ms
+0: 480x640 1 person, 1 cat, 2 bottles, 57.4ms
+0: 480x640 1 person, 4 bottles, 69.5ms
+0: 480x640 1 person, 1 cat, 1 bottle, 70.7ms
+0: 480x640 1 person, 1 cat, 1 bottle, 73.5ms
+0: 480x640 1 person, 1 cat, 3 bottles, 68.7ms
+0: 480x640 1 person, 1 cat, 5 bottles, 66.7ms
+0: 480x640 1 person, 1 cat, 5 bottles, 63.1ms
+0: 480x640 1 person, 1 cat, 5 bottles, 63.5ms
+0: 480x640 1 person, 1 cat, 4 bottles, 64.7ms
+0: 480x640 1 person, 4 bottles, 67.8ms
+0: 480x640 1 person, 1 cat, 2 bottles, 58.3ms
+0: 480x640 1 person, 1 cat, 3 bottles, 61.2ms
+0: 480x640 1 person, 1 cat, 2 bottles, 68.1ms
+0: 480x640 1 person, 1 bottle, 67.9ms
+0: 480x640 1 person, 68.7ms
+0: 480x640 1 person, 1 cat, 1 bottle, 63.2ms
+0: 480x640 1 person, 1 cat, 2 bottles, 1 chair, 62.0ms
+0: 480x640 1 person, 2 bottles, 73.4ms
+0: 480x640 1 person, 2 bottles, 68.3ms
+0: 480x640 1 person, 1 bottle, 67.4ms
+0: 480x640 1 person, 1 cat, 2 bottles, 57.9ms
+0: 480x640 1 person, 1 cat, 2 bottles, 69.1ms
+0: 480x640 1 person, 1 bottle, 63.8ms
+0: 480x640 1 person, 1 bottle, 71.6ms
+0: 480x640 1 person, 3 bottles, 67.1ms
+0: 480x640 1 person, 1 cat, 2 bottles, 65.3ms
+0: 480x640 1 person, 2 bottles, 62.6ms
+0: 480x640 1 person, 1 chair, 58.3ms
+0: 480x640 1 person, 4 bottles, 63.2ms
+0: 480x640 1 person, 4 bottles, 1 book, 60.4ms
+0: 480x640 1 person, 5 bottles, 66.2ms
+0: 480x640 1 person, 4 bottles, 1 laptop, 68.8ms
+0: 480x640 1 person, 4 bottles, 71.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 60.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 64.6ms
+0: 480x640 1 person, 5 bottles, 1 chair, 63.2ms
+0: 480x640 1 person, 5 bottles, 1 chair, 63.1ms
+0: 480x640 1 person, 4 bottles, 1 chair, 78.3ms
+0: 480x640 1 person, 3 bottles, 66.4ms
+0: 480x640 1 person, 5 bottles, 1 chair, 66.8ms
+0: 480x640 1 person, 5 bottles, 1 chair, 56.3ms
+0: 480x640 1 person, 4 bottles, 1 chair, 71.3ms
+0: 480x640 1 person, 5 bottles, 1 chair, 61.0ms
+0: 480x640 1 person, 4 bottles, 1 chair, 64.4ms
+0: 480x640 1 person, 5 bottles, 1 chair, 58.4ms
+0: 480x640 1 person, 4 bottles, 1 chair, 67.5ms
+0: 480x640 1 person, 4 bottles, 1 chair, 61.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 61.6ms
+0: 480x640 1 person, 5 bottles, 1 chair, 61.3ms
+0: 480x640 1 person, 5 bottles, 1 chair, 86.0ms
+0: 480x640 1 person, 5 bottles, 1 chair, 64.2ms
+[ChangeDetection] frames=2000 raw=553 sent=31 suppressed=94.4%
+0: 480x640 1 person, 5 bottles, 1 chair, 66.4ms
+0: 480x640 1 person, 5 bottles, 1 chair, 67.4ms
+0: 480x640 1 person, 5 bottles, 1 chair, 66.9ms
+0: 480x640 1 person, 5 bottles, 1 chair, 66.5ms
+0: 480x640 1 person, 5 bottles, 1 chair, 55.7ms
+0: 480x640 1 person, 4 bottles, 1 chair, 66.9ms
+0: 480x640 1 person, 5 bottles, 1 chair, 67.9ms
+0: 480x640 1 person, 5 bottles, 1 chair, 64.3ms
+0: 480x640 1 person, 5 bottles, 1 chair, 65.4ms
+0: 480x640 1 person, 4 bottles, 1 chair, 57.3ms
+0: 480x640 1 person, 5 bottles, 1 chair, 78.0ms
+0: 480x640 1 person, 4 bottles, 1 chair, 64.9ms
+0: 480x640 1 person, 5 bottles, 1 chair, 72.9ms
+0: 480x640 1 person, 6 bottles, 1 chair, 91.3ms
+0: 480x640 1 person, 5 bottles, 1 chair, 79.0ms
+0: 480x640 1 person, 4 bottles, 1 chair, 60.4ms
+0: 480x640 1 person, 3 bottles, 70.2ms
+0: 480x640 1 person, 4 bottles, 1 dining table, 71.5ms
+0: 480x640 1 person, 5 bottles, 2 dining tables, 59.9ms
+[ChangeDetection] 201 5667 bottle | bottle 0.54
+0: 480x640 1 person, 5 bottles, 1 chair, 2 dining tables, 63.5ms
+0: 480x640 1 person, 5 bottles, 1 chair, 64.6ms
+0: 480x640 1 person, 5 bottles, 1 chair, 59.6ms
+0: 480x640 1 person, 2 bottles, 1 chair, 64.3ms
+0: 480x640 1 person, 4 bottles, 1 chair, 67.4ms
+0: 480x640 1 person, 4 bottles, 60.7ms
+0: 480x640 1 person, 4 bottles, 1 chair, 64.5ms
+0: 480x640 1 person, 5 bottles, 1 chair, 57.4ms
+0: 480x640 1 person, 4 bottles, 1 chair, 56.7ms
+0: 480x640 1 person, 4 bottles, 1 chair, 63.0ms
+0: 480x640 1 person, 5 bottles, 1 chair, 55.9ms
+0: 480x640 1 person, 5 bottles, 1 chair, 63.5ms
+0: 480x640 1 person, 4 bottles, 1 chair, 61.1ms
+[ChangeDetection] 201 5667 chair | chair 0.54
+0: 480x640 1 person, 4 bottles, 1 chair, 93.9ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 book, 106.7ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 book, 84.4ms
+0: 480x640 1 person, 4 bottles, 1 chair, 89.3ms
+[ChangeDetection] vanish bottle
+0: 480x640 1 person, 4 bottles, 1 chair, 1 book, 102.0ms
+0: 480x640 1 person, 4 bottles, 1 chair, 104.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 book, 91.7ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 book, 102.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 109.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 100.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 96.6ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 book, 93.8ms
+0: 480x640 1 person, 3 bottles, 1 chair, 100.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 book, 113.4ms
+0: 480x640 1 person, 3 bottles, 1 chair, 98.4ms
+0: 480x640 1 person, 4 bottles, 1 chair, 73.0ms
+0: 480x640 1 person, 3 bottles, 1 chair, 59.8ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 book, 75.6ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 book, 67.8ms
+0: 480x640 1 person, 4 bottles, 1 chair, 2 books, 64.9ms
+0: 480x640 1 person, 4 bottles, 1 chair, 59.2ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 book, 59.3ms
+0: 480x640 1 person, 3 bottles, 1 chair, 79.4ms
+0: 480x640 1 person, 3 bottles, 1 chair, 101.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 58.3ms
+0: 480x640 1 person, 2 bottles, 1 chair, 1 book, 73.2ms
+0: 480x640 1 person, 3 bottles, 1 chair, 70.4ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 book, 74.1ms
+0: 480x640 1 person, 3 bottles, 1 chair, 1 book, 76.7ms
+0: 480x640 1 person, 4 bottles, 1 chair, 1 book, 72.4ms
+[StudySession] end 2 seated=234s net=213s
+Speed: 0.7ms pre-process, 69.0ms inference, 1.1ms NMS per image at shape (1, 3, 640, 640)
+Results saved to [1mruns\detect\exp13[0m
