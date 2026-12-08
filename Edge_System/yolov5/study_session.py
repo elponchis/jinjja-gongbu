@@ -248,6 +248,7 @@ class StudySessionRecorder:
         self.phone = PhoneTracker()
         # F3 졸음: 기준 높이 h0 (캘리브레이션 1단계, 없으면 세션 첫 30초로 자동), 지속 시간
         self.base_height = config.get('base_height')
+        self.lie_height = config.get('lie_height')   # 초기 설정 4단계에서 잰 엎드린 자세 (없으면 0.6 * h0 규칙)
         self.drowsy_sec = env_float('DROWSY_SEC', config.get('drowsy_sec', 180))
         self.drowsy = self.new_drowsy()
         self.client.close_leftovers()
@@ -260,12 +261,12 @@ class StudySessionRecorder:
         print('[StudySession] phone: config v{} use_conf={:.3f} ar_max={} appearance={}'.format(
             config.get('version', '-'), self.use_conf, self.ar_max,
             'on' if self.hist_pen and self.hist_phone else 'off'))
-        print('[StudySession] drowsy: h0={} drowsy_sec={:.0f}s'.format(
-            self.base_height or 'auto (first 30s)', self.drowsy_sec))
+        print('[StudySession] drowsy: h0={} lie={} drowsy_sec={:.0f}s'.format(
+            self.base_height or 'auto (first 30s)', self.lie_height or '-', self.drowsy_sec))
         atexit.register(self.close)   # Ctrl+C로 끝나도 세션을 닫는다
 
     def new_drowsy(self):
-        return DrowsyTracker(h0=self.base_height, drowsy_sec=self.drowsy_sec)
+        return DrowsyTracker(h0=self.base_height, drowsy_sec=self.drowsy_sec, lie_height=self.lie_height)
 
     @staticmethod
     def now():
@@ -290,7 +291,8 @@ class StudySessionRecorder:
         now = self.now()
         box, pconf = pick_seated(persons, self.roi, w, h, self.tracker.open,
                                  self.PERSON_CONF, self.KEEP_CONF)
-        self.seated = box is not None
+        # 엎드림+정지 중에 사람이 안 보이면(얼굴이 가려져 conf 하락) 자리를 비운 것이 아니라 계속 엎드린 것으로 본다
+        self.seated = box is not None or (self.tracker.open and self.drowsy.holding)
         for event in self.tracker.update(self.seated, now):
             if event[0] == 'end':
                 self.close_segments(event[1])
@@ -313,7 +315,10 @@ class StudySessionRecorder:
         self.diag_at = now
         d = self.drowsy
         if box is None:
-            print('[StudySession] diag {} seated=- (no person >= {})'.format(now.strftime('%H:%M:%S'), self.KEEP_CONF))
+            print('[StudySession] diag {} seated={} (no person >= {}) drowsy={}'.format(
+                now.strftime('%H:%M:%S'), 'hold' if self.seated else '-', self.KEEP_CONF,
+                'active' if d.active else ('cond {:.0f}s'.format((now - d.cond_start).total_seconds())
+                                           if d.cond_start else '-')))
             return
         ratio = (box[3] - box[1]) / img_h / d.h0 if d.h0 else None
         print('[StudySession] diag {} conf={:.2f} h/h0={} move={:.3f} drowsy={}'.format(

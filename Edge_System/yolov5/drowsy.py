@@ -7,6 +7,10 @@
   박스 높이가 high_ratio(0.8) * h0 이상으로 recover_sec(2초) 이어지면 졸음 끝 (끝은 처음 돌아온 시각)
   고개를 숙여 필기하는 자세는 높이 감소가 작고 손과 머리가 움직여 해당하지 않는다.
 
+엎드린 자세를 초기 설정에서 등록했으면(lie_height) 위의 0.6, 0.8 대신 "h0와 lie_height 중 어느 쪽에 더 가까운가"로
+엎드림을 판정한다. 노트북 웹캠처럼 카메라가 가까우면 엎드릴 때 박스가 오히려 커지기 때문이다 (2026-12-08 실제 측정 h/h0 1.19).
+엎드림+정지가 이어지는 중에 사람이 검출되지 않으면(엎드려 얼굴이 가려져 conf가 떨어짐) 계속 엎드려 있는 것으로 본다.
+
 검출이 잠깐 빠지거나 높이가 경계에서 흔들리는 것은 grace_sec(3초)까지 봐준다.
 h0가 없으면(캘리브레이션 전) 세션 첫 auto_sec(30초) 동안의 박스 높이 중앙값을 h0로 쓴다.
 
@@ -31,8 +35,12 @@ class DrowsyTracker:
     """
 
     def __init__(self, h0=None, drowsy_sec=180.0, low_ratio=0.6, high_ratio=0.8, still_ratio=0.05,
-                 still_win=10.0, recover_sec=2.0, grace_sec=3.0, auto_sec=30.0):
+                 still_win=10.0, recover_sec=2.0, grace_sec=3.0, auto_sec=30.0, lie_height=None,
+                 hidden_max=1800.0):
         self.h0 = h0
+        self.lie_height = lie_height   # 초기 설정에서 잰 엎드린 자세 높이 (없으면 0.6 * h0 규칙)
+        # 엎드린 채 안 보여도 계속 엎드린 것으로 보는 최대 시간. 이 시간은 졸음으로 차감되므로 길게 잡아도 순공이 늘지 않는다
+        self.hidden_max = timedelta(seconds=hidden_max)
         self.last_ratio = None   # 화면 표시용: 마지막 프레임의 높이/h0
         self.drowsy_sec = timedelta(seconds=drowsy_sec)
         self.low_ratio, self.high_ratio, self.still_ratio = low_ratio, high_ratio, still_ratio
@@ -55,8 +63,25 @@ class DrowsyTracker:
         self.evidence = None
 
     # ---- 프레임 판정
+    def lie_mode(self):
+        """등록한 엎드린 자세를 쓰는가. h0와 5% 이상 달라야 구분할 수 있다."""
+        return (self.h0 is not None and self.lie_height is not None
+                and abs(self.lie_height - self.h0) > 0.05 * self.h0)
+
     def lying(self, height):
+        if self.lie_mode():
+            return abs(height - self.lie_height) < abs(height - self.h0)
         return self.h0 is not None and height < self.low_ratio * self.h0
+
+    def recovered(self, height):
+        if self.lie_mode():
+            return not self.lying(height)
+        return height >= self.high_ratio * self.h0
+
+    @property
+    def holding(self):
+        """엎드림+정지가 이어지는 중 (사람이 안 보여도 앉아 있는 것으로 볼 때)."""
+        return self.active or self.cond_start is not None
 
     def still(self, now):
         """최근 still_win 동안 중심 이동 범위가 대각선의 still_ratio 미만. 기록이 still_win만큼 쌓여야 판정."""
@@ -79,6 +104,13 @@ class DrowsyTracker:
 
     def update(self, box, now, image=None):
         if box is None:   # 착석 person이 없는 프레임 (자리 이탈은 F1이 처리)
+            if self.holding and (self.last_seen is None or now - self.last_seen <= self.hidden_max):
+                # 엎드려 얼굴이 가려진 것으로 본다: 조건이 계속 이어진다
+                if not self.active:
+                    self.cond_last = now
+                    if now - self.cond_start >= self.drowsy_sec:
+                        self.active = True
+                return []
             if self.last_seen is not None and now - self.last_seen > self.grace_sec:
                 if self.active:
                     return [self._finish(self.last_seen)]
@@ -103,7 +135,7 @@ class DrowsyTracker:
         self.ratios.append((now, self.last_ratio))
 
         if self.active:
-            if height >= self.high_ratio * self.h0:
+            if self.recovered(height):
                 if self.up_since is None:
                     self.up_since = now
                 if now - self.up_since >= self.recover_sec:

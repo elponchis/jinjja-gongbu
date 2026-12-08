@@ -1,13 +1,15 @@
 """F2 초기 설정: 내 펜과 휴대폰 등록 (docs/SPEC.md 3. F2 초기 설정)
 
-웹캠 앞에서 4단계(단계당 10초, 각 단계 첫 1초는 버림)를 안내하며 샘플을 모으고,
+웹캠 앞에서 5단계(단계당 10초, 각 단계 첫 1초는 버림)를 안내하며 샘플을 모으고,
 서버(POST /api_root/config/calibrate/)가 임계값을 산출해 저장한다. 성공하면 설정 version이 1 오른다.
 detect.py는 시작할 때 이 설정을 읽어 휴대폰 사용을 판정한다.
 
   1 평소처럼 앉기          person 박스 중앙값 -> 좌석 ROI, 기준 높이 h0 (F3)
   2 펜을 들고 필기          cell phone 박스 conf, 모양 -> c_pen, 펜 색 분포
   3 휴대폰을 들고 사용      cell phone 박스 conf, 모양 -> c_use, 휴대폰 색 분포
-  4 자리 비우기            빈 좌석 확인 (ROI 안 person 프레임 비율)
+  4 엎드리기               ROI 안 가장 큰 person 박스 높이, conf -> lie_height, lie_conf (F3)
+                           카메라 구도에 따라 엎드리면 박스가 작아지기도, 커지기도 해서 직접 잰다
+  5 자리 비우기            빈 좌석 확인 (ROI 안 person 프레임 비율)
 
     ..\\venv\\Scripts\\python.exe ..\\tools\\calibrate.py              (Edge_System/yolov5 에서)
     ..\\venv\\Scripts\\python.exe ..\\tools\\calibrate.py --dry-run    (서버에 보내지 않고 결과만 출력)
@@ -44,6 +46,7 @@ STEPS = [
     ('sit', '평소처럼 앉아 있기'),
     ('pen', '펜을 들고 필기하기 (휴대폰은 치우기)'),
     ('phone', '휴대폰을 들고 사용하기'),
+    ('lie', '책상에 엎드려 가만히 있기'),
     ('empty', '자리 비우기 (카메라 밖으로)'),
 ]
 DET_CONF = 0.25      # detect.py 기본 conf_thres
@@ -96,6 +99,7 @@ def main():
     samples = {'pen': [], 'phone': []}   # (conf, wide, hist)
     saved = {'pen': 0, 'phone': 0}
     empty_frames = empty_person = 0
+    lies, lie_frames = [], 0             # 4단계: (높이 비율, conf), 전체 프레임 수
     W = H = None
 
     for i, (code, desc) in enumerate(STEPS, 1):
@@ -116,6 +120,16 @@ def main():
             det = res.xyxy[0].cpu().numpy()
             if el >= 1.0:                                  # 각 단계 첫 1초는 버린다
                 person_seen = False
+                if code == 'lie':
+                    lie_frames += 1
+                    best = None   # 좌석 쪽(1단계 박스 중심 x 근처)에서 가장 큰 person 박스
+                    cx_sit = statistics.median((p[0] + p[2]) / 2 for p in persons) if persons else 0.5
+                    for x1, y1, x2, y2, conf, c in det:
+                        if names[int(c)] == 'person' and abs((x1 + x2) / 2 / W - cx_sit) < 0.3:
+                            if best is None or (x2 - x1) * (y2 - y1) > best[0]:
+                                best = ((x2 - x1) * (y2 - y1), float((y2 - y1) / H), float(conf))
+                    if best:
+                        lies.append(best[1:])
                 for x1, y1, x2, y2, conf, c in det:
                     cls = names[int(c)]
                     if code == 'sit' and cls == 'person' and conf >= PERSON_CONF:
@@ -155,11 +169,16 @@ def main():
         body['roi'] = [round(max(0.0, med[0] - ROI_MARGIN), 3), 0.0,
                        round(min(1.0, med[2] + ROI_MARGIN), 3), 1.0]
         body['base_height'] = round(med[3] - med[1], 3)
+    # 엎드린 자세: 프레임의 30% 이상에서 보였을 때만 높이를 등록한다 (안 보이면 Edge가 "가려진 엎드림"으로 처리)
+    if lies and len(lies) >= 0.3 * max(1, lie_frames):
+        body['lie_height'] = round(float(statistics.median(h for h, _ in lies)), 3)
+        body['lie_conf'] = round(float(statistics.median(c for _, c in lies)), 3)
     (out / 'request.json').write_text(json.dumps(body), encoding='utf-8')
 
     pen_wide = sum(1 for s in samples['pen'] if s[1])
     phone_wide = sum(1 for s in samples['phone'] if s[1])
     print(f'[calibrate] person boxes={len(persons)} roi={body.get("roi")} h0={body.get("base_height")}')
+    print(f'[calibrate] lie: person in {len(lies)}/{lie_frames} frames -> lie_height={body.get("lie_height")} lie_conf={body.get("lie_conf")}')
     print(f'[calibrate] pen boxes={len(samples["pen"])} (wide {pen_wide}), '
           f'phone boxes={len(samples["phone"])} (wide {phone_wide})')
     if empty_frames:

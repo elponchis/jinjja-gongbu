@@ -82,11 +82,37 @@ class DrowsyTrackerTest(unittest.TestCase):
         self.assertEqual(len(segs), 1)
         self.assertAlmostEqual(segs[0][1], 270, delta=0.3)
 
-    def test_leaving_ends_at_last_seen(self):
-        # 졸다가 자리를 뜨면 마지막으로 보인 시각에 끝난다 (이탈은 F1이 away로 기록)
+    def test_hidden_while_lying_continues(self):
+        # 2026-12-08 실제 확인: 엎드리면 얼굴이 가려져 사람이 검출되지 않는다. 엎드린 채 안 보이면 졸음이 이어진다
         segs = run([(30, *SIT), (240, *SLEEP), (20, None, 0)])
         self.assertEqual(len(segs), 1)
+        self.assertAlmostEqual(segs[0][1], 290, delta=0.3)
+
+    def test_hidden_too_long_ends_at_last_seen(self):
+        # 안 보이는 시간이 hidden_max를 넘으면 마지막으로 보인 시각에 끝난다 (자리를 뜬 것으로 본다)
+        tr = DrowsyTracker(h0=H0, drowsy_sec=180, hidden_max=10)
+        segs = run([(30, *SIT), (240, *SLEEP), (20, None, 0)], tracker=tr)
+        self.assertEqual(len(segs), 1)
         self.assertAlmostEqual(segs[0][1], 270, delta=0.3)
+
+    def test_hidden_lying_reaches_drowsy(self):
+        # 엎드린 지 40초 만에 안 보이게 되어도 엎드림이 이어져 졸음이 된다 (기준 60초)
+        segs = run([(30, *SIT), (40, *SLEEP), (80, None, 0), (20, *SIT)], drowsy_sec=60)
+        self.assertEqual(len(segs), 1)
+        self.assertAlmostEqual(segs[0][0], 30, delta=1.5)
+
+    def test_registered_lie_posture_box_grows(self):
+        # 노트북 웹캠: 엎드리면 박스가 h0의 1.19배로 커진다. 등록한 엎드린 높이로 판정한다
+        tr = DrowsyTracker(h0=H0, drowsy_sec=60, lie_height=1.19 * H0)
+        segs = run([(30, H0 * 1.03, 0.03), (90, H0 * 1.19, 0.002), (20, H0 * 1.03, 0.03)], tracker=tr)
+        self.assertEqual(len(segs), 1)
+        self.assertAlmostEqual(segs[0][0], 30, delta=1.5)
+        self.assertAlmostEqual(segs[0][1], 120, delta=1.5)
+
+    def test_registered_lie_posture_writing_not_drowsy(self):
+        # 같은 설정에서 바로 앉아 필기(h/h0 1.03, 움직임)는 졸음이 아니다
+        tr = DrowsyTracker(h0=H0, drowsy_sec=60, lie_height=1.19 * H0)
+        self.assertEqual(run([(300, H0 * 1.03, 0.03)], tracker=tr), [])
 
     def test_auto_h0_without_calibration(self):
         # 캘리브레이션 전: 첫 30초 앉은 높이로 h0를 정한 뒤 같은 규칙으로 판정
