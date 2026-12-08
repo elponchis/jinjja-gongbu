@@ -44,8 +44,8 @@
 - [x] F2 (휴대폰 사용: 초기 설정으로 기준 산출, 사용 구간과 근거 캡처)
 - [x] F3 (졸음: 엎드린 자세 등록, 졸음 구간과 근거 캡처)
 - [x] 실제 카메라 확인 (F1, F2, F3 각 1회, 클라우드 단계 연결, docs/TEST_LOG.md)
-- [x] 자동 시험 (Service 74개, Edge 46개). 시나리오별 오차 측정은 하지 않았다 (docs/SPEC.md 10절)
-- [x] 시연 (세션 10, docs/TEST_LOG.md "시연", "시나리오 결과")
+- [x] 자동 시험 (Service 74개, Edge 46개)
+- [x] 시연 (세션 10, docs/TEST_LOG.md "시연", "동작 확인 요약")
 
 ## 가져온 원본
 
@@ -124,7 +124,7 @@ cd Service_System
 | SEAT_START_SEC | Edge (선택) | 세션 시작까지 이어 앉는 시간, 기본 5 |
 | SEAT_BLIP_SEC | Edge (선택) | 무시하는 짧은 이탈, 기본 5 |
 | SEAT_AWAY_SEC | Edge (선택) | 세션 종료까지 비우는 시간, 기본 120 (판정 설정 값) |
-| DROWSY_SEC | Edge (선택) | 졸음 확정까지의 시간, 기본 180 (판정 설정 값). 시연에서 줄일 때 쓴다 |
+| DROWSY_SEC | Edge (선택) | 졸음 확정까지의 시간, 기본 60 (판정 설정 값). 시연에서 줄일 때 쓴다 |
 | OBJECT_POSTS | Edge (선택) | 1이면 물체가 나타날 때마다 게시하던 예전 방식도 켠다. 기본 꺼짐 |
 
 ## 문서
@@ -132,5 +132,5 @@ cd Service_System
 | 파일 | 내용 |
 |---|---|
 | docs/SPEC.md | 기능 정의, 데이터 모델, API, 판정 수식, 검증 계획 |
-| docs/TEST_LOG.md | 기준 측정과 시나리오 결과 |
+| docs/TEST_LOG.md | 기준 측정, 실제 카메라 확인, 시연 결과 |
 | docs/TROUBLESHOOTING.md | 문제 해결 기록 |
