@@ -32,6 +32,7 @@ import argparse
 import csv
 import os
 import platform
+OBJECT_POSTS = os.environ.get("OBJECT_POSTS") == "1"  # added: 물체별 게시 (기본 꺼짐, 상태 변화 게시로 대체)
 import sys
 from glob import glob, has_magic
 from pathlib import Path
@@ -327,7 +328,8 @@ def run(
                         vid_writer[i] = cv2.VideoWriter(save_path, cv2.VideoWriter_fourcc(*"mp4v"), fps, (w, h))
                     vid_writer[i].write(im0)
 
-            cd.add(names, detected, save_dir, im0, confs)  # added
+            if OBJECT_POSTS:  # changed: 물체 게시는 끄고, 공부 상태가 바뀔 때만 게시한다 (OBJECT_POSTS=1이면 예전처럼)
+                cd.add(names, detected, save_dir, im0, confs)  # added
 
         # Print time (inference-only)
         LOGGER.info(f"{s}{'' if len(det) else '(no detections), '}{dt[1].dt * 1e3:.1f}ms")

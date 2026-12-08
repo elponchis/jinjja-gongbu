@@ -125,8 +125,21 @@ class SessionTracker:
         return [('end', self.last_seen if self.absent else now)]
 
 
-EVIDENCE_TITLE = {'phone': '5667 phone use', 'drowsy': '5667 drowsy'}
-METRIC_TEXT = {'phone': 'conf median', 'drowsy': 'height/h0 median'}
+# 공부 상태가 바뀌는 순간의 캡처를 게시한다. 제목: "5667 <사건> <시각>"
+EVENT_NAME = {'start': '착석', 'phone': '휴대폰 사용', 'drowsy': '졸음', 'away': '자리 이탈', 'end': '공부 끝'}
+EVIDENCE_TITLE = {'phone': EVENT_NAME['phone'], 'drowsy': EVENT_NAME['drowsy']}   # 구간에 근거로 붙이는 종류
+METRIC_TEXT = {'phone': '휴대폰 conf 중앙값', 'drowsy': '높이/h0 중앙값'}
+
+
+def hms(t):
+    return t.strftime('%H:%M:%S')
+
+
+def event_title(kind, start, end=None):
+    """게시물 제목. 구간이면 '시작~끝 (N초)'."""
+    if end is None:
+        return '5667 {} {}'.format(EVENT_NAME[kind], hms(start))
+    return '5667 {} {}~{} ({:.0f}초)'.format(EVENT_NAME[kind], hms(start), hms(end), (end - start).total_seconds())
 
 
 class SessionClient:
@@ -157,14 +170,16 @@ class SessionClient:
         """F2 판정 설정 (GET /api_root/config/). 서버에 닿지 않으면 None (기본값으로 판정)."""
         return self._call('GET', '/api_root/config/', None)
 
-    def post_evidence(self, image, kind, text):
-        """근거 캡처를 기존 Image Blog 게시물로 올리고 번호를 돌려준다."""
+    def post_evidence(self, image, kind, title, text):
+        """상태가 바뀐 순간의 캡처를 Image Blog 게시물로 올리고 번호를 돌려준다."""
+        if image is None:
+            return None
         ok, buf = cv2.imencode('.jpg', image)
         if not ok:
             return None
         now = datetime.now().astimezone().isoformat()
         data = self._call('POST', '/api_root/Post/', {
-            'author_name': self.username, 'title': EVIDENCE_TITLE[kind], 'text': text,
+            'author_name': self.username, 'title': title, 'text': text,
             'created_date': now, 'published_date': now,
         }, files={'image': (kind + '.jpg', buf.tobytes(), 'image/jpeg')})
         return data.get('id') if data else None
@@ -185,25 +200,30 @@ class SessionClient:
             if self._call('PATCH', '/api_root/sessions/{}/'.format(ses['id']), {'ended_at': end}):
                 print('[StudySession] closed leftover session', ses['id'], 'at', end)
 
-    def handle(self, event):
+    def handle(self, event, image=None):
+        """image: 그 순간의 화면 (start, away, end). phone, drowsy는 event 안에 근거 이미지가 있다."""
         kind = event[0]
         if kind == 'start':
             data = self._call('POST', '/api_root/sessions/', {'started_at': event[1].isoformat(),
                                                                'config_ver': self.config_ver})
             self.session_id = data['id'] if data else None
-            print('[StudySession] start', self.session_id, event[1].strftime('%H:%M:%S'))
+            post = self.post_evidence(image, kind, event_title('start', event[1]),
+                                      '세션 {} 시작 (5초 이어 앉음)'.format(self.session_id))
+            print('[StudySession] start', self.session_id, hms(event[1]), 'post={}'.format(post))
         elif kind == 'away' and self.session_id:
+            post = self.post_evidence(image, kind, event_title('away', event[1], event[2]),
+                                      '세션 {} 자리 비움 (돌아온 순간 캡처)'.format(self.session_id))
             self._call('POST', '/api_root/segments/', {
-                'session': self.session_id, 'kind': 'away',
+                'session': self.session_id, 'kind': 'away', 'evidence': post,
                 'started_at': event[1].isoformat(), 'ended_at': event[2].isoformat()})
-            print('[StudySession] away {:.0f}s'.format((event[2] - event[1]).total_seconds()))
+            print('[StudySession] away {:.0f}s post={}'.format((event[2] - event[1]).total_seconds(), post))
         elif kind in EVIDENCE_TITLE and self.session_id:   # phone (F2), drowsy (F3): 근거 캡처와 함께
             _, start, end, metric, image = event
             sec = (end - start).total_seconds()
             evidence = None
             if image is not None:
-                evidence = self.post_evidence(image, kind, '{} {:.0f}s, {} {}'.format(
-                    kind, sec, METRIC_TEXT[kind], metric))
+                evidence = self.post_evidence(image, kind, event_title(kind, start, end),
+                                              '세션 {}, {} {}'.format(self.session_id, METRIC_TEXT[kind], metric))
             self._call('POST', '/api_root/segments/', {
                 'session': self.session_id, 'kind': kind, 'metric': metric, 'evidence': evidence,
                 'started_at': start.isoformat(), 'ended_at': end.isoformat()})
@@ -212,8 +232,12 @@ class SessionClient:
             data = self._call('PATCH', '/api_root/sessions/{}/'.format(self.session_id),
                               {'ended_at': event[1].isoformat()})
             if data:
-                print('[StudySession] end {} seated={}s net={}s'.format(
-                    self.session_id, data['seated_sec'], data['net_sec']))
+                net = data['net_sec']
+                post = self.post_evidence(image, kind, event_title('end', event[1]),
+                                          '세션 {}: 착석 {}초, 순공 {}:{:02d}'.format(
+                                              self.session_id, data['seated_sec'], net // 60, net % 60))
+                print('[StudySession] end {} seated={}s net={}s post={}'.format(
+                    self.session_id, data['seated_sec'], net, post))
             self.session_id = None
 
 
@@ -255,6 +279,7 @@ class StudySessionRecorder:
         self.seated = False
         self.phone_cand = False
         self.diag_at = None
+        self.last_image = None   # 마지막으로 그린 화면 (프로그램 종료 때 '공부 끝' 캡처)
         print('[StudySession] roi={} start={}s blip={}s away={}s'.format(
             self.roi, self.tracker.start_sec.seconds, self.tracker.blip_sec.seconds,
             self.tracker.away_sec.seconds))
@@ -293,13 +318,14 @@ class StudySessionRecorder:
                                  self.PERSON_CONF, self.KEEP_CONF)
         # 엎드림+정지 중에 사람이 안 보이면(얼굴이 가려져 conf 하락) 자리를 비운 것이 아니라 계속 엎드린 것으로 본다
         self.seated = box is not None or (self.tracker.open and self.drowsy.holding)
-        for event in self.tracker.update(self.seated, now):
-            if event[0] == 'end':
-                self.close_segments(event[1])
-            self.client.handle(event)
-
+        events = self.tracker.update(self.seated, now)
         self.phone_cand, conf = self.phone_candidate(phones, raw)
         self.draw(image)
+        self.last_image = image.copy()
+        for event in events:   # 착석, 자리 이탈(돌아온 순간), 공부 끝: 그 순간 화면을 함께 게시
+            if event[0] == 'end':
+                self.close_segments(event[1])
+            self.client.handle(event, self.last_image)
         if self.tracker.open:   # 휴대폰 사용은 세션 중에만 판정한다
             for seg in self.phone.update(self.phone_cand, now, conf, image):
                 self.client.handle(('phone',) + seg)
@@ -338,7 +364,7 @@ class StudySessionRecorder:
         if end:
             self.close_segments(end[0][1])
         for event in end:
-            self.client.handle(event)
+            self.client.handle(event, self.last_image)
 
     def draw(self, image):
         h, w = image.shape[:2]

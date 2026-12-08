@@ -8,7 +8,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'yolov5'))
-from study_session import SessionTracker, pick_seated, seated_box, parse_roi  # noqa: E402
+from study_session import SessionClient, SessionTracker, event_title, pick_seated, seated_box, parse_roi  # noqa: E402
 
 T0 = datetime(2026, 12, 6, 10, 0, 0).astimezone()
 FPS = 10
@@ -121,3 +121,31 @@ class KeepConfTest(unittest.TestCase):
             events += tracker.update(box is not None, t + timedelta(seconds=sec))
         kinds = [e[0] for e in events]
         self.assertEqual(kinds, ['start'])
+
+
+class EventPostTest(unittest.TestCase):
+    """공부 상태가 바뀌는 순간(착석, 휴대폰 사용, 졸음, 자리 이탈, 공부 끝)만 제목과 시각을 붙여 게시한다."""
+
+    def test_titles(self):
+        t = datetime(2026, 12, 8, 15, 7, 35)
+        self.assertEqual(event_title('start', t), '5667 착석 15:07:35')
+        self.assertEqual(event_title('away', t, t + timedelta(seconds=30)), '5667 자리 이탈 15:07:35~15:08:05 (30초)')
+        self.assertEqual(event_title('drowsy', t, t + timedelta(seconds=131)), '5667 졸음 15:07:35~15:09:46 (131초)')
+
+    def test_each_event_posts_once_with_image(self):
+        import numpy as np
+        posts, calls = [], []
+        c = SessionClient('http://x', 't', 'me')
+        c._call = lambda m, p, d, files=None: (calls.append((m, p, d)) or
+                                               ({'id': 7} if p != '/api_root/sessions/7/' else
+                                                {'seated_sec': 300, 'net_sec': 270}))
+        c.post_evidence = lambda image, kind, title, text: posts.append(title) or 9
+        img = np.zeros((4, 4, 3), np.uint8)
+        t = T0
+        c.handle(('start', t), img)
+        c.handle(('away', t + timedelta(seconds=60), t + timedelta(seconds=90)), img)
+        c.handle(('phone', t + timedelta(seconds=100), t + timedelta(seconds=120), 0.8, img))
+        c.handle(('end', t + timedelta(seconds=300)), img)
+        self.assertEqual([p.split()[1] for p in posts], ['착석', '자리', '휴대폰', '공부'])
+        away_seg = [d for m, p, d in calls if p == '/api_root/segments/' and d['kind'] == 'away'][0]
+        self.assertEqual(away_seg['evidence'], 9)
