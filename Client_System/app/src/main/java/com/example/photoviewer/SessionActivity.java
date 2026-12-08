@@ -80,7 +80,9 @@ public class SessionActivity extends AppCompatActivity {
         textStatus = findViewById(R.id.textSessionStatus);
         listSessions = findViewById(R.id.listSessions);
 
-        findViewById(R.id.btnBack).setOnClickListener(v -> finish());
+        // 첫 화면이므로 뒤로 가기 대신 게시물 목록(기본 요구조건 3.2, 서버 설정 포함)으로 간다
+        findViewById(R.id.btnBack).setOnClickListener(
+                v -> startActivity(new Intent(this, MainActivity.class)));
         findViewById(R.id.btnPrevDay).setOnClickListener(v -> moveDay(-1));
         btnNextDay = findViewById(R.id.btnNextDay);
         btnNextDay.setOnClickListener(v -> moveDay(1));
@@ -91,15 +93,15 @@ public class SessionActivity extends AppCompatActivity {
         findViewById(R.id.btnRefresh).setOnClickListener(v -> load());
         findViewById(R.id.btnCalibration).setOnClickListener(
                 v -> startActivity(new Intent(this, CalibrationActivity.class)));
-
-        siteUrl = getSharedPreferences(PREFS, MODE_PRIVATE).getString("site_url", "");
-        token = getSharedPreferences(PREFS, MODE_PRIVATE).getString("token", "");
     }
 
     @Override
     protected void onResume() {
         super.onResume();
         resumed = true;
+        // 게시물 화면의 설정에서 서버나 토큰을 바꾸고 돌아올 수 있어 매번 다시 읽는다
+        siteUrl = getSharedPreferences(PREFS, MODE_PRIVATE).getString("site_url", "");
+        token = getSharedPreferences(PREFS, MODE_PRIVATE).getString("token", "");
         load();   // 화면으로 돌아올 때마다 진행 중 세션 시간을 새로 받는다
     }
 
@@ -135,7 +137,7 @@ public class SessionActivity extends AppCompatActivity {
         textDay.setText(today ? dayText() + " (오늘)" : dayText());
         btnNextDay.setEnabled(!today);
         if (token.isEmpty()) {
-            textStatus.setText("설정에서 API 토큰을 입력하세요");
+            textStatus.setText("왼쪽 위 [게시물] → [설정]에서 서버 주소와 API 토큰을 입력하세요");
             return;
         }
         if (taskDay != null) {

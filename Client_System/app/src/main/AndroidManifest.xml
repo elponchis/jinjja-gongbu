@@ -20,20 +20,22 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.PhotoViewer"
         tools:targetApi="31">
+        <!-- 기본 요구조건 3.2 게시물(이미지) 목록과 서버 설정 -->
         <activity
             android:name=".MainActivity"
-            android:exported="true"
+            android:exported="false"
             android:windowSoftInputMode="adjustResize">
+        </activity>
+        <!-- 첫 화면. F1 오늘 순공, 세션 목록과 상세 -->
+        <activity
+            android:name=".SessionActivity"
+            android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <!-- F1 오늘 순공, 세션 목록과 상세 -->
-        <activity
-            android:name=".SessionActivity"
-            android:exported="false" />
         <!-- F2 판정 설정 (캘리브레이션 결과) -->
         <activity
             android:name=".CalibrationActivity"

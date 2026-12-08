@@ -326,7 +326,11 @@ public class MainActivity extends AppCompatActivity {
 
     // 오늘 순공 버튼 (F1)
     public void onClickStudy(View v) {
-        startActivity(new Intent(this, SessionActivity.class));
+        // 순공 화면이 첫 화면이라 보통 그 위에 이 화면이 열려 있다. 닫으면 순공 화면으로 돌아간다
+        if (isTaskRoot()) {
+            startActivity(new Intent(this, SessionActivity.class));
+        }
+        finish();
     }
 
     // 설정 버튼
