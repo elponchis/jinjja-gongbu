@@ -3,7 +3,7 @@
 착석 중인 person 박스 하나를 프레임마다 받아
   엎드림 : 박스 높이 < low_ratio(0.6) * h0          h0 = 기준 자세 높이 (캘리브레이션 1단계)
   정지   : 최근 still_win(10초) 박스 중심 이동 범위 / 박스 대각선 < still_ratio(0.05)
-  엎드림과 정지가 함께 drowsy_sec(180초) 이어지면 졸음. 구간 시작은 조건이 처음 맞은 시각
+  엎드림과 정지가 함께 drowsy_sec(60초) 이어지면 졸음. 구간 시작은 조건이 처음 맞은 시각
   박스 높이가 high_ratio(0.8) * h0 이상으로 recover_sec(2초) 이어지면 졸음 끝 (끝은 처음 돌아온 시각)
   고개를 숙여 필기하는 자세는 높이 감소가 작고 손과 머리가 움직여 해당하지 않는다.
 
@@ -34,7 +34,7 @@ class DrowsyTracker:
     box: box_metrics()의 결과, 이 프레임에 착석 person이 없으면 None
     """
 
-    def __init__(self, h0=None, drowsy_sec=180.0, low_ratio=0.6, high_ratio=0.8, still_ratio=0.05,
+    def __init__(self, h0=None, drowsy_sec=60.0, low_ratio=0.6, high_ratio=0.8, still_ratio=0.05,
                  still_win=10.0, recover_sec=2.0, grace_sec=3.0, auto_sec=30.0, lie_height=None,
                  hidden_max=1800.0):
         self.h0 = h0

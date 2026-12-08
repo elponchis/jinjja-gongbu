@@ -720,6 +720,7 @@ class DetectorConfigApiTest(TestCase):
         self.assertEqual((data['version'], data['calibrated']), (0, False))
         self.assertAlmostEqual(data['use_conf'], 0.735)
         self.assertIsNone(data['hist_phone'])
+        self.assertEqual(data['drowsy_sec'], 60)  # F3 졸음 확정 기본 60초
 
     def test_calibrate_saves_and_bumps_version(self):
         res = self.calibrate()

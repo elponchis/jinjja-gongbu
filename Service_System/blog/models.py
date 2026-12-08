@@ -174,7 +174,7 @@ class DetectorConfig(models.Model):
     n_pen = models.IntegerField(default=0)
     n_phone = models.IntegerField(default=0)
     away_sec = models.IntegerField(default=120)
-    drowsy_sec = models.IntegerField(default=180)
+    drowsy_sec = models.IntegerField(default=60)
     calibrated_at = models.DateTimeField(blank=True, null=True)
 
     @classmethod

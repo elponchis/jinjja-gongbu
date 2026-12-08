@@ -302,7 +302,7 @@ class StudySessionRecorder:
         # F3 졸음: 기준 높이 h0 (캘리브레이션 1단계, 없으면 세션 첫 30초로 자동), 지속 시간
         self.base_height = config.get('base_height')
         self.lie_height = config.get('lie_height')   # 초기 설정 4단계에서 잰 엎드린 자세 (없으면 0.6 * h0 규칙)
-        self.drowsy_sec = env_float('DROWSY_SEC', config.get('drowsy_sec', 180))
+        self.drowsy_sec = env_float('DROWSY_SEC', config.get('drowsy_sec', 60))
         self.drowsy = self.new_drowsy()
         self.client.close_leftovers()
         self.seated = False
