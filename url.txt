@@ -1,4 +1,5 @@
 서비스 URL : https://elponchis.pythonanywhere.com
 소스코드 git 주소 : https://github.com/elponchis/jinjja-gongbu
-조회용 계정 : grader (비밀번호는 저장소에 올리지 않고 제출 양식에 따로 적음)
+조회용 계정 : grader
+조회용 비밀번호 : 2023105667!
   - 게시물은 모두 보이고, 순공 세션과 판정 설정은 로그인한 계정 본인 것만 보인다 (다른 사용자 데이터 차단)
