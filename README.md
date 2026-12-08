@@ -133,4 +133,5 @@ cd Service_System
 |---|---|
 | docs/SPEC.md | 기능 정의, 데이터 모델, API, 판정 수식, 검증 계획 |
 | docs/TEST_LOG.md | 기준 측정, 실제 카메라 확인, 시연 결과 |
+| docs/demo/demo_5667_final.mp4 | 데모 영상 (2분 50초): 시연 세션 10 (2.25배속) + 실시간 반영 세션 13 (1배속) |
 | docs/TROUBLESHOOTING.md | 문제 해결 기록 |
