@@ -23,14 +23,14 @@
             android:layout_height="wrap_content"
             android:minWidth="0dp"
             android:onClick="onClickStudy"
-            android:text="← 순공" />
+            android:text="@string/main_btn_study_text" />
 
         <TextView
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:gravity="center"
-            android:text="게시물"
+            android:text="@string/main_text"
             android:textSize="18sp"
             android:textStyle="bold" />
 
@@ -39,10 +39,10 @@
             style="?attr/borderlessButtonStyle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:contentDescription="새로고침"
+            android:contentDescription="@string/main_btn_load_content_description"
             android:minWidth="0dp"
             android:onClick="onClickDownload"
-            android:text="↻" />
+            android:text="@string/calib_btn_calib_refresh_text" />
 
         <Button
             android:id="@+id/btn_settings"
@@ -51,7 +51,7 @@
             android:layout_height="wrap_content"
             android:minWidth="0dp"
             android:onClick="onClickSettings"
-            android:text="연결" />
+            android:text="@string/main_btn_settings_text" />
     </LinearLayout>
 
     <Button
@@ -60,7 +60,7 @@
         android:layout_height="wrap_content"
         android:layout_marginHorizontal="16dp"
         android:onClick="onClickUpload"
-        android:text="+ 이미지 게시" />
+        android:text="@string/main_btn_save_text" />
 
     <!-- 3.2 목록 조건: 제목 검색(q)과 날짜(date)는 서버 목록 API의 쿼리로 보낸다 -->
     <LinearLayout
@@ -72,10 +72,11 @@
 
         <EditText
             android:id="@+id/editSearch"
+            android:importantForAutofill="no"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:hint="제목 검색"
+            android:hint="@string/main_edit_search_hint"
             android:imeOptions="actionSearch"
             android:inputType="text"
             android:maxLines="1"
@@ -88,7 +89,7 @@
             android:layout_height="wrap_content"
             android:layout_marginStart="8dp"
             android:maxLines="1"
-            android:text="날짜: 전체" />
+            android:text="@string/main_btn_date_text" />
     </LinearLayout>
 
     <TextView
@@ -130,7 +131,7 @@
             style="?attr/materialButtonOutlinedStyle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="전체 보기" />
+            android:text="@string/main_btn_clear_author_text" />
     </LinearLayout>
 
     <ProgressBar

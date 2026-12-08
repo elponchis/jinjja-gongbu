@@ -11,7 +11,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="8dp"
-        android:text="← 목록으로" />
+        android:text="@string/detail_btn_detail_back_text" />
 
     <ScrollView
         android:layout_width="match_parent"
@@ -43,6 +43,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:paddingVertical="4dp"
+                    android:paddingStart="0dp"
                     android:paddingEnd="8dp"
                     android:textSize="14sp"
                     android:textStyle="bold"

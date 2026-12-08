@@ -1,0 +1,449 @@
+C:\jinjja-gongbu\Client_System\app\src\main\AndroidManifest.xml:12: Warning: Your app is currently not handling Selected Photos Access introduced in Android 14+ [SelectedPhotoAccess]
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "SelectedPhotoAccess":
+   Selected Photo Access is a new ability for users to share partial access to
+   their photo library when apps request access to their device storage on
+   Android 14+.
+
+   Instead of letting the system manage the selection lifecycle, we recommend
+   you adapt your app to handle partial access to the photo library.
+
+   https://developer.android.com/about/versions/14/changes/partial-photo-video-access
+
+C:\jinjja-gongbu\Client_System\gradle\libs.versions.toml:2: Warning: A newer version of com.android.application than 9.4.1 is available: 9.5.3 [AndroidGradlePluginVersion]
+agp = "9.4.1"
+      ~~~~~~~
+
+   Explanation for issues of type "AndroidGradlePluginVersion":
+   This detector looks for usage of the Android Gradle Plugin where the
+   version you are using is not the current stable release. Using older
+   versions is fine, and there are cases where you deliberately want to stick
+   with an older version. However, you may simply not be aware that a more
+   recent version is available, and that is what this lint check helps find.
+
+C:\jinjja-gongbu\Client_System\gradle\libs.versions.toml:11: Warning: A newer version of androidx.swiperefreshlayout:swiperefreshlayout than 1.1.0 is available: 1.2.0 [GradleDependency]
+swiperefreshlayout = "1.1.0"
+                     ~~~~~~~
+
+   Explanation for issues of type "GradleDependency":
+   This detector looks for usages of libraries where the version you are using
+   is not the current stable release. Using older versions is fine, and there
+   are cases where you deliberately want to stick with an older version.
+   However, you may simply not be aware that a more recent version is
+   available, and that is what this lint check helps find.
+
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\SessionActivity.java:324: Warning: Use AppCompatResources.getDrawable() [UseCompatLoadingForDrawables from androidx.appcompat]
+        return getDrawable(bg.resourceId);
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "UseCompatLoadingForDrawables":
+   Use Compat loading of drawables
+
+   Vendor: Android Open Source Project
+   Identifier: androidx.appcompat
+   Feedback: https://issuetracker.google.com/issues/new?component=460343
+
+C:\jinjja-gongbu\Client_System\app\src\main\res\xml\network_security_config.xml:3: Warning: Insecure Base Configuration [InsecureBaseConfiguration]
+    <base-config cleartextTrafficPermitted="true">
+                                            ~~~~
+
+   Explanation for issues of type "InsecureBaseConfiguration":
+   Permitting cleartext traffic could allow eavesdroppers to intercept data
+   sent by your app, which impacts the privacy of your users. Consider only
+   allowing encrypted traffic by setting the cleartextTrafficPermitted tag to
+   false.
+
+   https://goo.gle/InsecureBaseConfiguration
+   https://developer.android.com/preview/features/security-config.html
+
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\TimelineBar.java:113: Warning: Avoid object allocations during draw/layout operations (preallocate and reuse instead) [DrawAllocation]
+        Path clip = new Path();
+                    ~~~~~~~~~~
+
+   Explanation for issues of type "DrawAllocation":
+   You should avoid allocating objects during a drawing or layout operation.
+   These are called frequently, so a smooth UI can be interrupted by garbage
+   collection pauses caused by the object allocations.
+
+   The way this is generally handled is to allocate the needed objects up
+   front and to reuse them for each drawing operation.
+
+   Some methods allocate memory on your behalf (such as Bitmap.create), and
+   these should be handled in the same way.
+
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\MainActivity.java:516: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
+            adapter.notifyDataSetChanged();
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "NotifyDataSetChanged":
+   The RecyclerView adapter's onNotifyDataSetChanged method does not specify
+   what about the data set has changed, forcing any observers to assume that
+   all existing items and structure may no longer be valid. `LayoutManager`s
+   will be forced to fully rebind and relayout all visible views.
+
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\CalibrationActivity.java:181: Warning: This AsyncTask class should be static or leaks might occur (com.example.photoviewer.CalibrationActivity.LoadConfig) [StaticFieldLeak]
+    private class LoadConfig extends AsyncTask<Void, Void, JSONObject> {
+                  ~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\MainActivity.java:424: Warning: This AsyncTask class should be static or leaks might occur (com.example.photoviewer.MainActivity.CloadImage) [StaticFieldLeak]
+    private class CloadImage extends AsyncTask<String, Integer, List<PostItem>> {
+                  ~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\MainActivity.java:524: Warning: This AsyncTask class should be static or leaks might occur (com.example.photoviewer.MainActivity.GetDetail) [StaticFieldLeak]
+    private class GetDetail extends AsyncTask<String, Void, JSONObject> {
+                  ~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\MainActivity.java:571: Warning: This AsyncTask class should be static or leaks might occur (com.example.photoviewer.MainActivity.PutPost) [StaticFieldLeak]
+    private class PutPost extends AsyncTask<String, Void, Boolean> {
+                  ~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\SessionActivity.java:217: Warning: This AsyncTask class should be static or leaks might occur (com.example.photoviewer.SessionActivity.LoadDay) [StaticFieldLeak]
+    private class LoadDay extends AsyncTask<String, Void, JSONObject[]> {
+                  ~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\SessionActivity.java:327: Warning: This AsyncTask class should be static or leaks might occur (com.example.photoviewer.SessionActivity.LoadSession) [StaticFieldLeak]
+    private class LoadSession extends AsyncTask<Integer, Void, JSONObject> {
+                  ~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\SessionActivity.java:429: Warning: This AsyncTask class should be static or leaks might occur (com.example.photoviewer.SessionActivity.LoadEvidence) [StaticFieldLeak]
+    private class LoadEvidence extends AsyncTask<String, Void, Bitmap> {
+                  ~~~~~~~~~~~~
+
+   Explanation for issues of type "StaticFieldLeak":
+   A static field will leak contexts.
+
+   Non-static inner classes have an implicit reference to their outer class.
+   If that outer class is for example a Fragment or Activity, then this
+   reference means that the long-running handler/loader/task will hold a
+   reference to the activity which prevents it from getting garbage
+   collected.
+
+   Similarly, direct field references to activities and fragments from these
+   longer running instances can cause leaks.
+
+   ViewModel classes should never point to Views or non-application Contexts.
+
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\item_image.xml:5: Warning: Possible overdraw: Root element paints background ?attr/selectableItemBackground with a theme that also paints a background (inferred theme is @style/Theme.PhotoViewer) [Overdraw]
+    android:background="?attr/selectableItemBackground"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "Overdraw":
+   If you set a background drawable on a root view, then you should use a
+   custom theme where the theme background is null. Otherwise, the theme
+   background will be painted first, only to have your custom background
+   completely cover it; this is called "overdraw".
+
+   NOTE: This detector relies on figuring out which layouts are associated
+   with which activities based on scanning the Java code, and it's currently
+   doing that using an inexact pattern matching algorithm. Therefore, it can
+   incorrectly conclude which activity the layout is associated with and then
+   wrongly complain that a background-theme is hidden.
+
+   If you want your custom background on multiple pages, then you should
+   consider making a custom theme with your custom background and just using
+   that theme instead of a root element background.
+
+   Of course it's possible that your custom drawable is translucent and you
+   want it to be mixed with the background. However, you will get better
+   performance if you pre-mix the background with your drawable and use that
+   resulting image or color as a custom theme background instead.
+
+C:\jinjja-gongbu\Client_System\app\src\main\res\xml\backup_rules.xml:8: Warning: The resource R.xml.backup_rules appears to be unused [UnusedResources]
+<full-backup-content>
+^
+C:\jinjja-gongbu\Client_System\app\src\main\res\values\colors.xml:3: Warning: The resource R.color.black appears to be unused [UnusedResources]
+    <color name="black">#FF000000</color>
+           ~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\values\colors.xml:4: Warning: The resource R.color.white appears to be unused [UnusedResources]
+    <color name="white">#FFFFFFFF</color>
+           ~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\xml\data_extraction_rules.xml:6: Warning: The resource R.xml.data_extraction_rules appears to be unused [UnusedResources]
+<data-extraction-rules>
+^
+
+   Explanation for issues of type "UnusedResources":
+   Unused resources make applications larger and slow down builds.
+
+
+   The unused resource check can ignore tests. If you want to include
+   resources that are only referenced from tests, consider packaging them in a
+   test source set instead.
+
+   You can include test sources in the unused resource check by setting the
+   system property lint.unused-resources.include-tests=true, and to exclude
+   them (usually for performance reasons), use
+   lint.unused-resources.exclude-tests=true.
+
+   Available options:
+
+   **skip-libraries** (default is true):
+   Whether the unused resource check should skip reporting unused resources in libraries.
+
+   Many libraries will declare resources that are part of the library surface; other modules depending on the library will also reference the resources. To avoid reporting all these resources as unused (in the context of a library), the unused resource check normally skips reporting unused resources in libraries. Instead, run the unused resource check on the consuming app module (along with `checkDependencies=true`).
+
+   However, there are cases where you want to check that all the resources declared in a library are used; in that case, you can disable the skip option.
+
+   To configure this option, use a `lint.xml` file with an <option> like this:
+
+   ```xml
+   <lint>
+       <issue id="UnusedResources">
+           <option name="skip-libraries" value="true" />
+       </issue>
+   </lint>
+   ```
+
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\activity_main.xml:73: Warning: Missing autofillHints attribute [Autofill]
+        <EditText
+         ~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\dialog_settings.xml:46: Warning: Missing autofillHints attribute [Autofill]
+        <EditText
+         ~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\dialog_settings.xml:88: Warning: Missing autofillHints attribute [Autofill]
+        <EditText
+         ~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\dialog_upload.xml:18: Warning: Missing autofillHints attribute [Autofill]
+        <EditText
+         ~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\dialog_upload.xml:32: Warning: Missing autofillHints attribute [Autofill]
+        <EditText
+         ~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\dialog_upload.xml:46: Warning: Missing autofillHints attribute [Autofill]
+        <EditText
+         ~~~~~~~~
+
+   Explanation for issues of type "Autofill":
+   Specify an autofillHints attribute when targeting SDK version 26 or higher
+   or explicitly specify that the view is not important for autofill. Your app
+   can help an autofill service classify the data correctly by providing the
+   meaning of each view that could be autofillable, such as views representing
+   usernames, passwords, credit card fields, email addresses, etc.
+
+   The hints can have any value, but it is recommended to use predefined
+   values like 'username' for a username or 'creditCardNumber' for a credit
+   card number. For a list of all predefined autofill hint constants, see the
+   AUTOFILL_HINT_ constants in the View reference at
+   https://developer.android.com/reference/android/view/View.html.
+
+   You can mark a view unimportant for autofill by specifying an
+   importantForAutofill attribute on that view or a parent view. See
+   https://developer.android.com/reference/android/view/View.html#setImportant
+   ForAutofill(int).
+
+   https://developer.android.com/guide/topics/text/autofill.html
+
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\CalibrationActivity.java:74: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+        textGuide.setText("등록(다시 등록)하는 법\n"
+                          ^
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\CalibrationActivity.java:202: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                textState.setText("불러오기 실패: " + error);
+                                  ~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\MainActivity.java:377: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            textAuthorFilter.setText(authorFilter + "님의 글");
+                                     ~~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\MainActivity.java:391: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            textView.setText("전체 " + totalCount + "개 중 " + postList.size() + "개 불러옴"
+                             ^
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\MainActivity.java:395: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            textAuthorFilter.setText(authorFilter + "님의 글 (" + totalCount + "개)");
+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\MainActivity.java:507: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                textView.setText("동기화 실패: " + error);
+                                 ~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\MainActivity.java:548: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                body.setText("상세 정보를 불러오지 못했습니다: " + error);
+                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\SessionActivity.java:244: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                    textStatus.setText("불러오기 실패: " + error + " · ↻로 다시 시도");
+                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\SessionActivity.java:267: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                textStatus.setText("세션 " + n + "개 · 누르면 차감 구간과 근거 캡처를 봅니다"
+                                   ^
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\SessionActivity.java:343: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                textStatus.setText("세션을 불러오지 못했습니다: " + error);
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\SessionActivity.java:450: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                textStatus.setText("근거 캡처를 불러오지 못했습니다: " + error);
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "SetTextI18n":
+   When calling TextView#setText
+   * Never call Number#toString() to format numbers; it will not handle
+   fraction separators and locale-specific digits properly. Consider using
+   String#format with proper format specifications (%d or %f) instead.
+   * Do not pass a string literal (e.g. "Hello") to display text. Hardcoded
+   text can not be properly translated to other languages. Consider using
+   Android resource strings instead.
+   * Do not build messages by concatenating text chunks. Such messages can not
+   be properly translated.
+
+   https://developer.android.com/guide/topics/resources/localization.html
+
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\activity_calibration.xml:22: Warning: Hardcoded string "←", should use @string resource [HardcodedText]
+            android:text="←" />
+            ~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\activity_calibration.xml:29: Warning: Hardcoded string "판정 설정", should use @string resource [HardcodedText]
+            android:text="판정 설정"
+            ~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\activity_calibration.xml:39: Warning: Hardcoded string "↻", should use @string resource [HardcodedText]
+            android:text="↻" />
+            ~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\activity_calibration.xml:73: Warning: Hardcoded string "등록한 색 (휴대폰과 펜을 구분할 때 씀)", should use @string resource [HardcodedText]
+                android:text="등록한 색 (휴대폰과 펜을 구분할 때 씀)"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\activity_calibration.xml:80: Warning: Hardcoded string "내 휴대폰", should use @string resource [HardcodedText]
+                android:text="내 휴대폰" />
+                ~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\activity_calibration.xml:92: Warning: Hardcoded string "내 펜 (필기하는 손)", should use @string resource [HardcodedText]
+                android:text="내 펜 (필기하는 손)" />
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\activity_calibration.xml:108: Warning: Hardcoded string "자세한 수치 보기 ▾", should use @string resource [HardcodedText]
+                android:text="자세한 수치 보기 ▾" />
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\activity_main.xml:26: Warning: Hardcoded string "← 순공", should use @string resource [HardcodedText]
+            android:text="← 순공" />
+            ~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\activity_main.xml:33: Warning: Hardcoded string "게시물", should use @string resource [HardcodedText]
+            android:text="게시물"
+            ~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\activity_main.xml:42: Warning: Hardcoded string "새로고침", should use @string resource [HardcodedText]
+            android:contentDescription="새로고침"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\activity_main.xml:45: Warning: Hardcoded string "↻", should use @string resource [HardcodedText]
+            android:text="↻" />
+            ~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\activity_main.xml:54: Warning: Hardcoded string "연결", should use @string resource [HardcodedText]
+            android:text="연결" />
+            ~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\activity_main.xml:63: Warning: Hardcoded string "+ 이미지 게시", should use @string resource [HardcodedText]
+        android:text="+ 이미지 게시" />
+        ~~~~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\activity_main.xml:78: Warning: Hardcoded string "제목 검색", should use @string resource [HardcodedText]
+            android:hint="제목 검색"
+            ~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\activity_main.xml:91: Warning: Hardcoded string "날짜: 전체", should use @string resource [HardcodedText]
+            android:text="날짜: 전체" />
+            ~~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\activity_main.xml:133: Warning: Hardcoded string "전체 보기", should use @string resource [HardcodedText]
+            android:text="전체 보기" />
+            ~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\activity_session.xml:24: Warning: Hardcoded string "진짜공부", should use @string resource [HardcodedText]
+            android:text="진짜공부"
+            ~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\activity_session.xml:33: Warning: Hardcoded string "새로고침", should use @string resource [HardcodedText]
+            android:contentDescription="새로고침"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\activity_session.xml:35: Warning: Hardcoded string "↻", should use @string resource [HardcodedText]
+            android:text="↻" />
+            ~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\activity_session.xml:43: Warning: Hardcoded string "연결", should use @string resource [HardcodedText]
+            android:text="연결" />
+            ~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\activity_session.xml:58: Warning: Hardcoded string "전날", should use @string resource [HardcodedText]
+            android:contentDescription="전날"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\activity_session.xml:60: Warning: Hardcoded string "‹", should use @string resource [HardcodedText]
+            android:text="‹"
+            ~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\activity_session.xml:78: Warning: Hardcoded string "다음날", should use @string resource [HardcodedText]
+            android:contentDescription="다음날"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\activity_session.xml:80: Warning: Hardcoded string "›", should use @string resource [HardcodedText]
+            android:text="›"
+            ~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\activity_session.xml:97: Warning: Hardcoded string "순공 시간", should use @string resource [HardcodedText]
+        android:text="순공 시간"
+        ~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\activity_session.xml:125: Warning: Hardcoded string "서버에 연결하면 노트북 카메라로 잰 순공 시간이 여기에 보입니다.", should use @string resource [HardcodedText]
+            android:text="서버에 연결하면 노트북 카메라로 잰 순공 시간이 여기에 보입니다."
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\activity_session.xml:133: Warning: Hardcoded string "서버 연결하기", should use @string resource [HardcodedText]
+            android:text="서버 연결하기" />
+            ~~~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\activity_session.xml:173: Warning: Hardcoded string "게시물", should use @string resource [HardcodedText]
+            android:text="게시물" />
+            ~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\activity_session.xml:182: Warning: Hardcoded string "판정 설정", should use @string resource [HardcodedText]
+            android:text="판정 설정" />
+            ~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\dialog_detail.xml:14: Warning: Hardcoded string "← 목록으로", should use @string resource [HardcodedText]
+        android:text="← 목록으로" />
+        ~~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\dialog_settings.xml:18: Warning: Hardcoded string "서버", should use @string resource [HardcodedText]
+            android:text="서버"
+            ~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\dialog_settings.xml:32: Warning: Hardcoded string "클라우드", should use @string resource [HardcodedText]
+                android:text="클라우드"
+                ~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\dialog_settings.xml:42: Warning: Hardcoded string "노트북 (로컬)", should use @string resource [HardcodedText]
+                android:text="노트북 (로컬)"
+                ~~~~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\dialog_settings.xml:50: Warning: Hardcoded string "https://...", should use @string resource [HardcodedText]
+            android:hint="https://..."
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\dialog_settings.xml:59: Warning: Hardcoded string "로그인", should use @string resource [HardcodedText]
+            android:text="로그인"
+            ~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\dialog_settings.xml:67: Warning: Hardcoded string "아이디", should use @string resource [HardcodedText]
+            android:hint="아이디"
+            ~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\dialog_settings.xml:76: Warning: Hardcoded string "비밀번호 (저장하지 않습니다)", should use @string resource [HardcodedText]
+            android:hint="비밀번호 (저장하지 않습니다)"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\dialog_settings.xml:85: Warning: Hardcoded string "토큰을 직접 입력", should use @string resource [HardcodedText]
+            android:text="토큰을 직접 입력"
+            ~~~~~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\dialog_settings.xml:92: Warning: Hardcoded string "40자리 토큰", should use @string resource [HardcodedText]
+            android:hint="40자리 토큰"
+            ~~~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\dialog_upload.xml:15: Warning: Hardcoded string "작성자", should use @string resource [HardcodedText]
+            android:text="작성자"
+            ~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\dialog_upload.xml:22: Warning: Hardcoded string "이름 (없으면 새로 만들어짐)", should use @string resource [HardcodedText]
+            android:hint="이름 (없으면 새로 만들어짐)"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\dialog_upload.xml:29: Warning: Hardcoded string "제목", should use @string resource [HardcodedText]
+            android:text="제목"
+            ~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\dialog_upload.xml:36: Warning: Hardcoded string "게시물 제목", should use @string resource [HardcodedText]
+            android:hint="게시물 제목"
+            ~~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\dialog_upload.xml:43: Warning: Hardcoded string "내용", should use @string resource [HardcodedText]
+            android:text="내용"
+            ~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\dialog_upload.xml:51: Warning: Hardcoded string "본문", should use @string resource [HardcodedText]
+            android:hint="본문"
+            ~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\dialog_upload.xml:59: Warning: Hardcoded string "이미지", should use @string resource [HardcodedText]
+            android:text="이미지"
+            ~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\dialog_upload.xml:66: Warning: Hardcoded string "이미지 선택", should use @string resource [HardcodedText]
+            android:text="이미지 선택" />
+            ~~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\dialog_upload.xml:84: Warning: Hardcoded string "선택된 파일 없음", should use @string resource [HardcodedText]
+            android:text="선택된 파일 없음" />
+            ~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "HardcodedText":
+   Hardcoding text attributes directly in layout files is bad for several
+   reasons:
+
+   * When creating configuration variations (for example for landscape or
+   portrait) you have to repeat the actual text (and keep it up to date when
+   making changes)
+
+   * The application cannot be translated to other languages by just adding
+   new translations for existing string resources.
+
+   There are quickfixes to automatically extract this hardcoded string into a
+   resource lookup.
+
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\dialog_detail.xml:46: Warning: When you define paddingEnd you should probably also define paddingStart for right-to-left symmetry [RtlSymmetry]
+                    android:paddingEnd="8dp"
+                    ~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\item_image.xml:42: Warning: When you define paddingEnd you should probably also define paddingStart for right-to-left symmetry [RtlSymmetry]
+            android:paddingEnd="8dp"
+            ~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "RtlSymmetry":
+   If you specify padding or margin on the left side of a layout, you should
+   probably also specify padding on the right side (and vice versa) for
+   right-to-left layout symmetry.
+
+0 errors, 86 warnings

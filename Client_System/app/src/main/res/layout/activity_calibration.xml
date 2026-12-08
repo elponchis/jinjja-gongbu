@@ -19,14 +19,14 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:minWidth="0dp"
-            android:text="←" />
+            android:text="@string/calib_btn_calib_back_text" />
 
         <TextView
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:gravity="center"
-            android:text="판정 설정"
+            android:text="@string/calib_text"
             android:textSize="16sp"
             android:textStyle="bold" />
 
@@ -36,7 +36,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:minWidth="0dp"
-            android:text="↻" />
+            android:text="@string/calib_btn_calib_refresh_text" />
     </LinearLayout>
 
     <ScrollView
@@ -70,14 +70,14 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:paddingTop="16dp"
-                android:text="등록한 색 (휴대폰과 펜을 구분할 때 씀)"
+                android:text="@string/calib_text_2"
                 android:textStyle="bold" />
 
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:paddingTop="8dp"
-                android:text="내 휴대폰" />
+                android:text="@string/calib_text_3" />
 
             <LinearLayout
                 android:id="@+id/swatchPhone"
@@ -89,7 +89,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:paddingTop="8dp"
-                android:text="내 펜 (필기하는 손)" />
+                android:text="@string/calib_text_4" />
 
             <LinearLayout
                 android:id="@+id/swatchPen"
@@ -105,7 +105,7 @@
                 android:layout_marginTop="12dp"
                 android:minWidth="0dp"
                 android:paddingHorizontal="0dp"
-                android:text="자세한 수치 보기 ▾" />
+                android:text="@string/calib_btn_calib_more_text" />
 
             <TextView
                 android:id="@+id/textCalibTech"

@@ -321,7 +321,7 @@ public class SessionActivity extends AppCompatActivity {
     private android.graphics.drawable.Drawable selectable() {
         TypedValue bg = new TypedValue();
         getTheme().resolveAttribute(android.R.attr.selectableItemBackground, bg, true);
-        return getDrawable(bg.resourceId);
+        return androidx.appcompat.content.res.AppCompatResources.getDrawable(this, bg.resourceId);
     }
 
     private class LoadSession extends AsyncTask<Integer, Void, JSONObject> {

@@ -27,6 +27,7 @@ public class TimelineBar extends View {
 
     private final Paint paint = new Paint(Paint.ANTI_ALIAS_FLAG);
     private final RectF rect = new RectF();
+    private final Path clip = new Path();
     private long start;
     private long end;
     private float[][] parts = new float[0][];   // {시작 비율, 끝 비율}
@@ -110,7 +111,7 @@ public class TimelineBar extends View {
         float r = h / 2;
         canvas.save();
         rect.set(0, 0, w, h);
-        Path clip = new Path();
+        clip.reset();
         clip.addRoundRect(rect, r, r, Path.Direction.CW);
         canvas.clipPath(clip);
         paint.setColor(COLOR_NET);

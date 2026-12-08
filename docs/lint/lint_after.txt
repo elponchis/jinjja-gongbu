@@ -1,0 +1,155 @@
+C:\jinjja-gongbu\Client_System\app\src\main\AndroidManifest.xml:12: Warning: Your app is currently not handling Selected Photos Access introduced in Android 14+ [SelectedPhotoAccess]
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "SelectedPhotoAccess":
+   Selected Photo Access is a new ability for users to share partial access to
+   their photo library when apps request access to their device storage on
+   Android 14+.
+
+   Instead of letting the system manage the selection lifecycle, we recommend
+   you adapt your app to handle partial access to the photo library.
+
+   https://developer.android.com/about/versions/14/changes/partial-photo-video-access
+
+C:\jinjja-gongbu\Client_System\gradle\libs.versions.toml:2: Warning: A newer version of com.android.application than 9.4.1 is available: 9.5.3 [AndroidGradlePluginVersion]
+agp = "9.4.1"
+      ~~~~~~~
+
+   Explanation for issues of type "AndroidGradlePluginVersion":
+   This detector looks for usage of the Android Gradle Plugin where the
+   version you are using is not the current stable release. Using older
+   versions is fine, and there are cases where you deliberately want to stick
+   with an older version. However, you may simply not be aware that a more
+   recent version is available, and that is what this lint check helps find.
+
+C:\jinjja-gongbu\Client_System\gradle\libs.versions.toml:11: Warning: A newer version of androidx.swiperefreshlayout:swiperefreshlayout than 1.1.0 is available: 1.2.0 [GradleDependency]
+swiperefreshlayout = "1.1.0"
+                     ~~~~~~~
+
+   Explanation for issues of type "GradleDependency":
+   This detector looks for usages of libraries where the version you are using
+   is not the current stable release. Using older versions is fine, and there
+   are cases where you deliberately want to stick with an older version.
+   However, you may simply not be aware that a more recent version is
+   available, and that is what this lint check helps find.
+
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\MainActivity.java:516: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
+            adapter.notifyDataSetChanged();
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "NotifyDataSetChanged":
+   The RecyclerView adapter's onNotifyDataSetChanged method does not specify
+   what about the data set has changed, forcing any observers to assume that
+   all existing items and structure may no longer be valid. `LayoutManager`s
+   will be forced to fully rebind and relayout all visible views.
+
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\CalibrationActivity.java:181: Warning: This AsyncTask class should be static or leaks might occur (com.example.photoviewer.CalibrationActivity.LoadConfig) [StaticFieldLeak]
+    private class LoadConfig extends AsyncTask<Void, Void, JSONObject> {
+                  ~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\MainActivity.java:424: Warning: This AsyncTask class should be static or leaks might occur (com.example.photoviewer.MainActivity.CloadImage) [StaticFieldLeak]
+    private class CloadImage extends AsyncTask<String, Integer, List<PostItem>> {
+                  ~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\MainActivity.java:524: Warning: This AsyncTask class should be static or leaks might occur (com.example.photoviewer.MainActivity.GetDetail) [StaticFieldLeak]
+    private class GetDetail extends AsyncTask<String, Void, JSONObject> {
+                  ~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\MainActivity.java:571: Warning: This AsyncTask class should be static or leaks might occur (com.example.photoviewer.MainActivity.PutPost) [StaticFieldLeak]
+    private class PutPost extends AsyncTask<String, Void, Boolean> {
+                  ~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\SessionActivity.java:217: Warning: This AsyncTask class should be static or leaks might occur (com.example.photoviewer.SessionActivity.LoadDay) [StaticFieldLeak]
+    private class LoadDay extends AsyncTask<String, Void, JSONObject[]> {
+                  ~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\SessionActivity.java:327: Warning: This AsyncTask class should be static or leaks might occur (com.example.photoviewer.SessionActivity.LoadSession) [StaticFieldLeak]
+    private class LoadSession extends AsyncTask<Integer, Void, JSONObject> {
+                  ~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\SessionActivity.java:429: Warning: This AsyncTask class should be static or leaks might occur (com.example.photoviewer.SessionActivity.LoadEvidence) [StaticFieldLeak]
+    private class LoadEvidence extends AsyncTask<String, Void, Bitmap> {
+                  ~~~~~~~~~~~~
+
+   Explanation for issues of type "StaticFieldLeak":
+   A static field will leak contexts.
+
+   Non-static inner classes have an implicit reference to their outer class.
+   If that outer class is for example a Fragment or Activity, then this
+   reference means that the long-running handler/loader/task will hold a
+   reference to the activity which prevents it from getting garbage
+   collected.
+
+   Similarly, direct field references to activities and fragments from these
+   longer running instances can cause leaks.
+
+   ViewModel classes should never point to Views or non-application Contexts.
+
+C:\jinjja-gongbu\Client_System\app\src\main\res\layout\item_image.xml:5: Warning: Possible overdraw: Root element paints background ?attr/selectableItemBackground with a theme that also paints a background (inferred theme is @style/Theme.PhotoViewer) [Overdraw]
+    android:background="?attr/selectableItemBackground"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "Overdraw":
+   If you set a background drawable on a root view, then you should use a
+   custom theme where the theme background is null. Otherwise, the theme
+   background will be painted first, only to have your custom background
+   completely cover it; this is called "overdraw".
+
+   NOTE: This detector relies on figuring out which layouts are associated
+   with which activities based on scanning the Java code, and it's currently
+   doing that using an inexact pattern matching algorithm. Therefore, it can
+   incorrectly conclude which activity the layout is associated with and then
+   wrongly complain that a background-theme is hidden.
+
+   If you want your custom background on multiple pages, then you should
+   consider making a custom theme with your custom background and just using
+   that theme instead of a root element background.
+
+   Of course it's possible that your custom drawable is translucent and you
+   want it to be mixed with the background. However, you will get better
+   performance if you pre-mix the background with your drawable and use that
+   resulting image or color as a custom theme background instead.
+
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\CalibrationActivity.java:74: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+        textGuide.setText("등록(다시 등록)하는 법\n"
+                          ^
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\CalibrationActivity.java:202: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                textState.setText("불러오기 실패: " + error);
+                                  ~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\MainActivity.java:377: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            textAuthorFilter.setText(authorFilter + "님의 글");
+                                     ~~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\MainActivity.java:391: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            textView.setText("전체 " + totalCount + "개 중 " + postList.size() + "개 불러옴"
+                             ^
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\MainActivity.java:395: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            textAuthorFilter.setText(authorFilter + "님의 글 (" + totalCount + "개)");
+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\MainActivity.java:507: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                textView.setText("동기화 실패: " + error);
+                                 ~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\MainActivity.java:548: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                body.setText("상세 정보를 불러오지 못했습니다: " + error);
+                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\SessionActivity.java:244: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                    textStatus.setText("불러오기 실패: " + error + " · ↻로 다시 시도");
+                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\SessionActivity.java:267: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                textStatus.setText("세션 " + n + "개 · 누르면 차감 구간과 근거 캡처를 봅니다"
+                                   ^
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\SessionActivity.java:343: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                textStatus.setText("세션을 불러오지 못했습니다: " + error);
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\jinjja-gongbu\Client_System\app\src\main\java\com\example\photoviewer\SessionActivity.java:450: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                textStatus.setText("근거 캡처를 불러오지 못했습니다: " + error);
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "SetTextI18n":
+   When calling TextView#setText
+   * Never call Number#toString() to format numbers; it will not handle
+   fraction separators and locale-specific digits properly. Consider using
+   String#format with proper format specifications (%d or %f) instead.
+   * Do not pass a string literal (e.g. "Hello") to display text. Hardcoded
+   text can not be properly translated to other languages. Consider using
+   Android resource strings instead.
+   * Do not build messages by concatenating text chunks. Such messages can not
+   be properly translated.
+
+   https://developer.android.com/guide/topics/resources/localization.html
+
+0 errors, 23 warnings

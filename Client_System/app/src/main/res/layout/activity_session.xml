@@ -21,7 +21,7 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:text="진짜공부"
+            android:text="@string/app_name"
             android:textSize="20sp"
             android:textStyle="bold" />
 
@@ -30,9 +30,9 @@
             style="?attr/borderlessButtonStyle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:contentDescription="새로고침"
+            android:contentDescription="@string/main_btn_load_content_description"
             android:minWidth="0dp"
-            android:text="↻" />
+            android:text="@string/calib_btn_calib_refresh_text" />
 
         <Button
             android:id="@+id/btnSettings"
@@ -40,7 +40,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:minWidth="0dp"
-            android:text="연결" />
+            android:text="@string/main_btn_settings_text" />
     </LinearLayout>
 
     <!-- 날짜 이동: 날짜를 누르면 오늘로 -->
@@ -55,9 +55,9 @@
             style="?attr/borderlessButtonStyle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:contentDescription="전날"
+            android:contentDescription="@string/session_btn_prev_day_content_description"
             android:minWidth="48dp"
-            android:text="‹"
+            android:text="@string/session_btn_prev_day_text"
             android:textSize="22sp" />
 
         <TextView
@@ -75,9 +75,9 @@
             style="?attr/borderlessButtonStyle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:contentDescription="다음날"
+            android:contentDescription="@string/session_btn_next_day_content_description"
             android:minWidth="48dp"
-            android:text="›"
+            android:text="@string/session_btn_next_day_text"
             android:textSize="22sp" />
     </LinearLayout>
 
@@ -94,7 +94,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:gravity="center"
-        android:text="순공 시간"
+        android:text="@string/session_text_net_label_text"
         android:textColor="#888888" />
 
     <TextView
@@ -122,7 +122,7 @@
             android:id="@+id/textSetup"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="서버에 연결하면 노트북 카메라로 잰 순공 시간이 여기에 보입니다."
+            android:text="@string/session_text_setup_text"
             android:textSize="14sp" />
 
         <Button
@@ -130,7 +130,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:text="서버 연결하기" />
+            android:text="@string/session_btn_setup_text" />
     </LinearLayout>
 
     <TextView
@@ -170,7 +170,7 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:text="게시물" />
+            android:text="@string/main_text" />
 
         <Button
             android:id="@+id/btnCalibration"
@@ -179,7 +179,7 @@
             android:layout_height="wrap_content"
             android:layout_marginStart="8dp"
             android:layout_weight="1"
-            android:text="판정 설정" />
+            android:text="@string/calib_text" />
     </LinearLayout>
 
 </LinearLayout>

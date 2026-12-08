@@ -15,7 +15,7 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="서버"
+            android:text="@string/settings_text"
             android:textStyle="bold" />
 
         <LinearLayout
@@ -29,7 +29,7 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="클라우드"
+                android:text="@string/settings_btn_preset_cloud_text"
                 android:textSize="13sp" />
 
             <Button
@@ -39,15 +39,16 @@
                 android:layout_height="wrap_content"
                 android:layout_marginStart="8dp"
                 android:layout_weight="1"
-                android:text="노트북 (로컬)"
+                android:text="@string/settings_btn_preset_local_text"
                 android:textSize="13sp" />
         </LinearLayout>
 
         <EditText
             android:id="@+id/editUrl"
+            android:importantForAutofill="no"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="https://..."
+            android:hint="@string/settings_edit_url_hint"
             android:inputType="textUri"
             android:maxLines="1"
             android:textSize="14sp" />
@@ -56,7 +57,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
-            android:text="로그인"
+            android:text="@string/settings_text_2"
             android:textStyle="bold" />
 
         <EditText
@@ -64,7 +65,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:autofillHints="username"
-            android:hint="아이디"
+            android:hint="@string/settings_edit_username_hint"
             android:inputType="text"
             android:maxLines="1" />
 
@@ -73,7 +74,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:autofillHints="password"
-            android:hint="비밀번호 (저장하지 않습니다)"
+            android:hint="@string/settings_edit_password_hint"
             android:inputType="textPassword"
             android:maxLines="1" />
 
@@ -82,14 +83,15 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:text="토큰을 직접 입력"
+            android:text="@string/settings_check_token_direct_text"
             android:textSize="13sp" />
 
         <EditText
             android:id="@+id/editToken"
+            android:importantForAutofill="no"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="40자리 토큰"
+            android:hint="@string/settings_edit_token_hint"
             android:inputType="textPassword"
             android:maxLines="1"
             android:visibility="gone" />
