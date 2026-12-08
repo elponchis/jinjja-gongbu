@@ -105,10 +105,14 @@ public class CalibrationActivity extends AppCompatActivity {
         sb.append("· 휴대폰을 내려놓고 5초가 지나면 끝납니다\n");
         sb.append("· 등록한 휴대폰 색과 비교: ").append(appearance ? "사용 중" : "등록 전이라 안 함").append("\n\n");
         sb.append("졸음\n");
-        sb.append("· 앉은 키가 평소의 60% 아래로 낮아진 채 거의 움직이지 않는 상태가 ")
+        boolean lie = !c.isNull("lie_height");
+        sb.append(lie ? "· 등록한 엎드린 자세에 가까운 채 거의 움직이지 않는 상태가 "
+                        : "· 앉은 키가 평소의 60% 아래로 낮아진 채 거의 움직이지 않는 상태가 ")
                 .append(minutes(c.optInt("drowsy_sec"))).append(" 이어지면 졸음으로 보고, 엎드린 때부터 뺍니다\n");
-        sb.append("· 고개를 숙여 필기하는 자세는 덜 낮고 손이 움직여서 졸음이 아닙니다\n");
-        sb.append("· 평소 앉은 키: ").append(c.isNull("base_height") ? "등록 전 (공부를 시작하고 첫 30초로 잽니다)" : "등록됨").append("\n\n");
+        sb.append("· 엎드려 얼굴이 가려져 사람이 안 보여도 계속 엎드린 것으로 봅니다\n");
+        sb.append("· 고개를 숙여 필기하는 자세는 손과 머리가 움직여서 졸음이 아닙니다\n");
+        sb.append("· 평소 앉은 키: ").append(c.isNull("base_height") ? "등록 전 (공부를 시작하고 첫 30초로 잽니다)" : "등록됨").append("\n");
+        sb.append("· 엎드린 자세: ").append(lie ? "등록됨" : "등록 전 (평소의 60% 기준을 씁니다)").append("\n\n");
         sb.append("자리 이탈\n");
         sb.append("· 5초 넘게 자리를 비우면 비운 시간을 뺍니다\n");
         sb.append("· ").append(minutes(c.optInt("away_sec"))).append(" 넘게 비우면 공부를 끝낸 것으로 봅니다");
@@ -137,7 +141,12 @@ public class CalibrationActivity extends AppCompatActivity {
                 ? String.format(Locale.ROOT, "가로 %.2f ~ %.2f", roi.optDouble(0), roi.optDouble(2))
                 : "기본값 가로 0.20 ~ 0.80").append("\n");
         t.append("평소 앉은 키 h0  ").append(c.isNull("base_height") ? "자동" : num(c, "base_height", "%.2f")).append("\n");
-        t.append("졸음  높이 < 0.6 h0, 10초 움직임 < 대각선 5%, ").append(c.optInt("drowsy_sec")).append("초 / 0.8 h0로 2초면 끝\n");
+        if (c.isNull("lie_height")) {
+            t.append("졸음  높이 < 0.6 h0, 10초 움직임 < 대각선 5%, ").append(c.optInt("drowsy_sec")).append("초 / 0.8 h0로 2초면 끝\n");
+        } else {
+            t.append("엎드린 높이  ").append(num(c, "lie_height", "%.2f")).append("  conf ").append(num(c, "lie_conf", "%.2f")).append("\n");
+            t.append("졸음  h0보다 엎드린 높이에 가깝고 10초 움직임 < 대각선 5%, ").append(c.optInt("drowsy_sec")).append("초\n");
+        }
         t.append("설정 버전  v").append(c.optInt("version"));
         textTech.setText(t.toString());
 
