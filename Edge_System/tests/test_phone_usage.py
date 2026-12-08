@@ -112,3 +112,15 @@ class PhoneTrackerTest(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class JsonTypeTest(unittest.TestCase):
+    """2026-12-08 실제 등록에서 numpy.bool_ 때문에 request.json 저장이 실패한 문제의 재발 방지."""
+
+    def test_is_wide_returns_python_bool_for_numpy_coords(self):
+        import json
+        from phone_usage import is_wide
+        x1, y1, x2, y2 = np.array([10, 20, 110, 70], dtype=np.float32)   # YOLO 검출 좌표와 같은 형
+        wide = is_wide(x1, y1, x2, y2)
+        self.assertIs(type(wide), bool)
+        self.assertEqual(json.dumps({'wide': wide}), '{"wide": true}')

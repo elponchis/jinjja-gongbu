@@ -44,7 +44,8 @@ def crop_of(frame, x1, y1, x2, y2):
 
 
 def is_wide(x1, y1, x2, y2, ar_max=1.0):
-    return (y2 - y1) / max(1.0, x2 - x1) < ar_max
+    # 검출 좌표는 numpy 값이라 비교 결과가 numpy.bool_이 된다. JSON으로 보낼 수 있게 파이썬 bool로 돌려준다
+    return bool((y2 - y1) / max(1.0, x2 - x1) < ar_max)
 
 
 def is_use_candidate(box, conf, use_conf, ar_max=1.0, sim_phone=None, sim_pen=None):

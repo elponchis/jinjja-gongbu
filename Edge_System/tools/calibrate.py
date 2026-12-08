@@ -150,7 +150,8 @@ def main():
         'hist_phone': mean_hist([h for _, w, h in samples['phone'] if w]),   # 사용 자세(가로 박스)만
     }
     if persons:
-        med = [statistics.median(p[k] for p in persons) for k in range(4)]
+        # 박스 좌표가 numpy.float32라 그대로 두면 JSON 변환이 실패한다
+        med = [float(statistics.median(p[k] for p in persons)) for k in range(4)]
         body['roi'] = [round(max(0.0, med[0] - ROI_MARGIN), 3), 0.0,
                        round(min(1.0, med[2] + ROI_MARGIN), 3), 1.0]
         body['base_height'] = round(med[3] - med[1], 3)
