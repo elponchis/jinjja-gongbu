@@ -259,7 +259,7 @@ class DetectorConfigViewSet(viewsets.ViewSet):
         config.version += 1
         config.use_conf, config.c_pen, config.c_use = use_conf, c_pen, c_use
         config.n_pen, config.n_phone = len(v['pen']), len(v['phone'])
-        for field in ('hist_pen', 'hist_phone', 'roi', 'base_height'):
+        for field in ('hist_pen', 'hist_phone', 'roi', 'base_height', 'lie_height', 'lie_conf'):
             if v.get(field) is not None:
                 setattr(config, field, v[field])
         config.calibrated_at = timezone.now()

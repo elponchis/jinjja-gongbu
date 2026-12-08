@@ -745,6 +745,12 @@ class DetectorConfigApiTest(TestCase):
         self.assertEqual(self.calibrate(roi=[0.9, 0, 0.1, 1]).status_code, 400)
         self.assertEqual(self.calibrate(phone=[{'conf': 1.5, 'wide': True}]).status_code, 400)
 
+    def test_calibrate_saves_lie_posture(self):
+        """F3 초기 설정의 엎드리기 단계: 엎드린 자세의 박스 높이와 conf를 저장해 Edge에 내려준다."""
+        data = self.calibrate(lie_height=0.87, lie_conf=0.36).json()
+        self.assertEqual((data['lie_height'], data['lie_conf']), (0.87, 0.36))
+        self.assertEqual(self.client.get(self.URL).json()['lie_height'], 0.87)
+
     def test_config_is_per_user(self):
         self.calibrate()
         other = APIClient()

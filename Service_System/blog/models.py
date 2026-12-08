@@ -163,6 +163,8 @@ class DetectorConfig(models.Model):
     version = models.IntegerField(default=0)                   # 0 = 캘리브레이션 전 (기본값)
     roi = models.JSONField(blank=True, null=True)              # [x1, y1, x2, y2] 0~1 비율
     base_height = models.FloatField(blank=True, null=True)     # h0: 앉은 자세 person 박스 높이 비율 (F3)
+    lie_height = models.FloatField(blank=True, null=True)      # 엎드린 자세 person 박스 높이 비율 (F3, 초기 설정 4단계)
+    lie_conf = models.FloatField(blank=True, null=True)        # 엎드린 자세 person conf 중앙값 (산출 근거)
     use_conf = models.FloatField(default=DEFAULT_USE_CONF)
     ar_max = models.FloatField(default=1.0)                    # h/w 가 이보다 작으면 가로 박스
     hist_pen = models.JSONField(blank=True, null=True)         # 등록한 펜의 색 분포 (144칸)

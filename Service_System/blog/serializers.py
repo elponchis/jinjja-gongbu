@@ -169,7 +169,8 @@ class DetectorConfigSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = DetectorConfig
-        fields = ('version', 'calibrated', 'calibrated_at', 'roi', 'base_height', 'use_conf', 'ar_max',
+        fields = ('version', 'calibrated', 'calibrated_at', 'roi', 'base_height', 'lie_height', 'lie_conf',
+                  'use_conf', 'ar_max',
                   'c_pen', 'c_use', 'n_pen', 'n_phone', 'away_sec', 'drowsy_sec', 'hist_pen', 'hist_phone')
         read_only_fields = fields
 
@@ -191,6 +192,8 @@ class CalibrateSerializer(serializers.Serializer):
     roi = serializers.ListField(child=serializers.FloatField(min_value=0, max_value=1),
                                 min_length=4, max_length=4, required=False, allow_null=True)
     base_height = serializers.FloatField(min_value=0, max_value=1, required=False, allow_null=True)
+    lie_height = serializers.FloatField(min_value=0, max_value=1, required=False, allow_null=True)
+    lie_conf = serializers.FloatField(min_value=0, max_value=1, required=False, allow_null=True)
 
     def validate_hist_pen(self, value):
         return self._hist(value)
