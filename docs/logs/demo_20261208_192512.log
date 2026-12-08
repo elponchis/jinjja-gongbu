@@ -1,0 +1,3705 @@
+[34m[1mdetect: [0mweights=['yolov5s.pt'], source=0, data=data\coco128.yaml, imgsz=[640, 640], conf_thres=0.25, iou_thres=0.45, max_det=1000, device=, view_img=True, save_txt=False, save_format=0, save_csv=False, save_conf=False, save_crop=False, nosave=False, classes=None, agnostic_nms=False, augment=False, update=False, project=runs\detect, name=exp, exist_ok=False, line_thickness=3, hide_labels=False, hide_conf=False, half=False, dnn=False, vid_stride=1
+YOLOv5  2026-12-1 Python-3.13.7 torch-2.15.0+cpu CPU
+
+Fusing layers... 
+YOLOv5s summary: 124 layers, 7,225,885 parameters, 0 gradients, 16.4 GFLOPs
+1/1: 0...  Success (inf frames 640x480 at 30.00 FPS)
+
+[ChangeDetection] min_conf=0.5 appear=3f vanish=15f cooldown=10.0s
+[ChangeDetection] login ok, token = <masked>
+[StudySession] roi=(0.151, 0.0, 0.809, 1.0) start=5s blip=5s away=120s
+[StudySession] phone: config v3 use_conf=0.500 ar_max=1.0 appearance=on
+[StudySession] drowsy: h0=0.73 lie=0.927 drowsy_sec=20s
+0: 480x640 1 person, 1 book, 83.2ms
+0: 480x640 1 person, 1 couch, 1 book, 70.9ms
+0: 480x640 1 person, 1 book, 80.9ms
+0: 480x640 1 person, 1 book, 80.0ms
+0: 480x640 1 person, 1 book, 80.5ms
+0: 480x640 1 person, 1 cell phone, 1 book, 73.1ms
+0: 480x640 1 person, 1 book, 73.2ms
+0: 480x640 1 person, 1 book, 72.3ms
+0: 480x640 1 person, 1 book, 70.7ms
+0: 480x640 1 person, 1 book, 98.8ms
+0: 480x640 1 person, 1 book, 79.3ms
+0: 480x640 1 person, 1 book, 80.6ms
+0: 480x640 1 person, 2 books, 79.8ms
+0: 480x640 1 person, 1 book, 81.7ms
+0: 480x640 1 person, 1 book, 77.5ms
+0: 480x640 1 person, 1 cell phone, 1 book, 74.1ms
+0: 480x640 1 person, 1 book, 72.7ms
+0: 480x640 1 person, 1 book, 71.8ms
+0: 480x640 1 person, 1 cell phone, 1 book, 68.8ms
+0: 480x640 1 person, 2 books, 72.3ms
+0: 480x640 1 person, 1 book, 69.2ms
+0: 480x640 1 person, 2 books, 70.4ms
+0: 480x640 1 person, 1 book, 68.1ms
+0: 480x640 1 person, 1 cell phone, 1 book, 73.8ms
+0: 480x640 1 person, 1 book, 76.8ms
+0: 480x640 1 person, 1 book, 70.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 64.6ms
+0: 480x640 1 person, 1 book, 97.1ms
+0: 480x640 1 person, 1 book, 73.8ms
+0: 480x640 1 person, 1 book, 83.6ms
+0: 480x640 1 person, 1 book, 74.6ms
+0: 480x640 1 person, 2 books, 73.9ms
+0: 480x640 1 person, 2 books, 81.8ms
+0: 480x640 1 person, 2 books, 65.1ms
+0: 480x640 1 person, 2 books, 71.0ms
+0: 480x640 1 person, 1 book, 75.7ms
+0: 480x640 1 person, 1 book, 66.9ms
+0: 480x640 1 person, 1 book, 66.4ms
+0: 480x640 1 person, 1 book, 70.2ms
+0: 480x640 1 person, 1 book, 69.4ms
+0: 480x640 1 person, 1 book, 88.1ms
+0: 480x640 1 person, 1 book, 86.7ms
+0: 480x640 1 person, 1 book, 68.4ms
+0: 480x640 1 person, 1 book, 68.0ms
+0: 480x640 1 person, 1 book, 75.1ms
+0: 480x640 1 person, 1 book, 92.0ms
+0: 480x640 1 person, 1 book, 77.1ms
+[StudySession] start 10 19:25:25 post=95
+[StudySession] diag 19:25:30 conf=0.83 h/h0=0.99 move=0.000 drowsy=-
+0: 480x640 1 person, 1 book, 82.9ms
+0: 480x640 1 person, 1 book, 92.6ms
+0: 480x640 1 person, 1 book, 98.6ms
+0: 480x640 1 person, 1 book, 91.8ms
+0: 480x640 1 person, 1 book, 90.8ms
+0: 480x640 1 person, 1 book, 94.1ms
+0: 480x640 1 person, 1 book, 96.9ms
+0: 480x640 1 person, 1 book, 92.7ms
+0: 480x640 1 person, 1 book, 107.6ms
+0: 480x640 1 person, 1 book, 87.6ms
+0: 480x640 1 person, 1 book, 77.6ms
+0: 480x640 1 person, 1 book, 75.2ms
+0: 480x640 1 person, 1 book, 80.2ms
+0: 480x640 1 person, 1 book, 67.9ms
+0: 480x640 1 person, 1 book, 70.8ms
+0: 480x640 1 person, 1 cell phone, 1 book, 72.6ms
+0: 480x640 1 person, 1 book, 66.0ms
+0: 480x640 1 person, 2 books, 74.2ms
+0: 480x640 1 person, 1 book, 68.9ms
+0: 480x640 1 person, 1 book, 69.1ms
+0: 480x640 1 person, 1 book, 73.1ms
+0: 480x640 1 person, 1 book, 69.6ms
+0: 480x640 1 person, 1 book, 64.2ms
+[StudySession] diag 19:25:35 conf=0.81 h/h0=0.98 move=0.005 drowsy=-
+0: 480x640 1 person, 1 cell phone, 1 book, 66.8ms
+0: 480x640 1 person, 1 book, 67.1ms
+0: 480x640 1 person, 1 book, 70.1ms
+0: 480x640 1 person, 1 book, 73.4ms
+0: 480x640 1 person, 1 book, 78.8ms
+0: 480x640 1 person, 1 book, 93.1ms
+0: 480x640 1 person, 1 book, 72.2ms
+0: 480x640 1 person, 1 book, 69.4ms
+0: 480x640 1 person, 1 book, 92.2ms
+0: 480x640 1 person, 1 book, 84.8ms
+0: 480x640 1 person, 1 book, 78.0ms
+0: 480x640 1 person, 2 books, 74.1ms
+0: 480x640 1 person, 2 books, 71.8ms
+0: 480x640 1 person, 1 book, 66.8ms
+0: 480x640 1 person, 1 book, 68.6ms
+0: 480x640 1 person, 1 book, 66.9ms
+0: 480x640 1 person, 1 book, 71.8ms
+0: 480x640 1 person, 1 book, 82.7ms
+0: 480x640 1 person, 1 book, 89.7ms
+0: 480x640 1 person, 2 books, 90.7ms
+0: 480x640 1 person, 2 books, 92.7ms
+0: 480x640 1 person, 1 book, 95.7ms
+0: 480x640 1 person, 1 book, 90.9ms
+0: 480x640 1 person, 1 book, 98.6ms
+0: 480x640 1 person, 1 book, 97.8ms
+0: 480x640 1 person, 1 book, 93.3ms
+0: 480x640 1 person, 2 books, 96.8ms
+0: 480x640 1 person, 1 book, 97.6ms
+0: 480x640 1 person, 1 book, 68.8ms
+0: 480x640 1 person, 1 book, 67.5ms
+0: 480x640 1 person, 1 book, 71.6ms
+0: 480x640 1 person, 1 book, 75.1ms
+0: 480x640 1 person, 2 books, 64.5ms
+0: 480x640 1 person, 1 book, 69.5ms
+0: 480x640 1 person, 1 book, 65.3ms
+0: 480x640 1 person, 1 book, 69.7ms
+0: 480x640 1 person, 1 book, 70.4ms
+0: 480x640 1 person, 1 dining table, 1 book, 68.5ms
+0: 480x640 1 person, 1 book, 67.8ms
+0: 480x640 1 person, 1 book, 66.4ms
+0: 480x640 1 person, 1 book, 65.0ms
+0: 480x640 1 person, 1 book, 70.1ms
+0: 480x640 1 person, 1 book, 60.7ms
+0: 480x640 1 person, 1 book, 74.3ms
+0: 480x640 1 person, 1 book, 78.5ms
+0: 480x640 1 person, 1 book, 79.7ms
+0: 480x640 1 person, 1 cell phone, 1 book, 84.1ms
+0: 480x640 1 person, 1 book, 61.2ms
+[StudySession] diag 19:25:40 conf=0.86 h/h0=0.99 move=0.021 drowsy=-
+0: 480x640 1 person, 1 book, 67.4ms
+0: 480x640 1 person, 1 book, 72.4ms
+0: 480x640 1 person, 1 book, 75.0ms
+0: 480x640 1 person, 1 book, 69.2ms
+0: 480x640 1 person, 1 book, 72.1ms
+0: 480x640 1 person, 1 book, 71.9ms
+0: 480x640 1 person, 1 book, 70.6ms
+0: 480x640 1 person, 1 book, 69.2ms
+0: 480x640 1 person, 1 book, 78.3ms
+0: 480x640 1 person, 1 book, 80.3ms
+0: 480x640 1 person, 1 cell phone, 1 book, 78.7ms
+0: 480x640 1 person, 1 book, 82.0ms
+0: 480x640 1 person, 1 book, 82.3ms
+0: 480x640 1 person, 1 book, 79.5ms
+0: 480x640 1 person, 1 book, 73.6ms
+0: 480x640 1 person, 1 book, 72.9ms
+0: 480x640 1 person, 1 book, 84.5ms
+0: 480x640 1 person, 1 book, 76.4ms
+0: 480x640 1 person, 1 book, 72.5ms
+0: 480x640 1 person, 1 book, 81.2ms
+0: 480x640 1 person, 1 book, 82.8ms
+0: 480x640 1 person, 1 book, 74.9ms
+0: 480x640 1 person, 1 book, 62.1ms
+0: 480x640 1 person, 1 book, 68.6ms
+0: 480x640 1 person, 1 book, 72.8ms
+0: 480x640 1 person, 1 book, 70.3ms
+0: 480x640 1 person, 1 book, 59.1ms
+0: 480x640 1 person, 2 books, 65.3ms
+0: 480x640 1 person, 1 book, 69.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 66.4ms
+0: 480x640 1 person, 1 book, 64.2ms
+0: 480x640 1 person, 1 book, 71.4ms
+0: 480x640 1 person, 1 book, 66.1ms
+0: 480x640 1 person, 2 books, 71.3ms
+0: 480x640 1 person, 2 books, 87.5ms
+0: 480x640 1 person, 1 book, 70.3ms
+0: 480x640 1 person, 1 book, 67.4ms
+0: 480x640 1 person, 1 book, 87.6ms
+0: 480x640 1 person, 1 cell phone, 1 book, 74.3ms
+0: 480x640 1 person, 1 book, 67.0ms
+0: 480x640 1 person, 1 book, 71.3ms
+0: 480x640 1 person, 1 book, 68.3ms
+0: 480x640 1 person, 1 book, 69.8ms
+0: 480x640 1 person, 1 book, 74.4ms
+0: 480x640 1 person, 1 book, 73.9ms
+0: 480x640 1 person, 1 book, 70.7ms
+0: 480x640 1 person, 1 book, 72.7ms
+0: 480x640 1 person, 1 book, 66.2ms
+0: 480x640 1 person, 1 book, 70.1ms
+0: 480x640 1 person, 1 book, 66.3ms
+0: 480x640 1 person, 1 book, 67.7ms
+[StudySession] diag 19:25:45 conf=0.87 h/h0=0.98 move=0.023 drowsy=-
+0: 480x640 1 person, 1 book, 64.8ms
+0: 480x640 1 person, 1 book, 86.7ms
+0: 480x640 1 person, 1 book, 75.6ms
+0: 480x640 1 person, 1 book, 78.4ms
+0: 480x640 1 person, 1 book, 68.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 68.0ms
+0: 480x640 1 person, 2 books, 65.6ms
+0: 480x640 1 person, 1 book, 72.0ms
+0: 480x640 1 person, 1 book, 92.5ms
+0: 480x640 1 person, 1 book, 93.3ms
+0: 480x640 1 person, 1 book, 86.6ms
+0: 480x640 1 person, 1 book, 83.3ms
+0: 480x640 1 person, 2 books, 83.3ms
+0: 480x640 1 person, 1 book, 80.3ms
+0: 480x640 1 person, 1 book, 80.2ms
+0: 480x640 1 person, 1 book, 77.2ms
+0: 480x640 1 person, 1 book, 84.0ms
+0: 480x640 1 person, 1 book, 69.8ms
+0: 480x640 1 person, 1 book, 91.4ms
+0: 480x640 1 person, 1 book, 82.9ms
+0: 480x640 1 person, 1 book, 82.8ms
+0: 480x640 1 person, 1 book, 88.5ms
+0: 480x640 1 person, 85.7ms
+0: 480x640 1 person, 1 book, 84.5ms
+0: 480x640 1 person, 1 book, 85.3ms
+0: 480x640 1 person, 1 cell phone, 1 book, 79.1ms
+0: 480x640 1 person, 1 book, 80.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 78.6ms
+0: 480x640 1 person, 1 book, 88.4ms
+0: 480x640 1 person, 88.8ms
+0: 480x640 1 person, 1 book, 74.8ms
+0: 480x640 1 person, 1 book, 90.7ms
+0: 480x640 1 person, 1 book, 91.3ms
+0: 480x640 1 person, 80.6ms
+0: 480x640 1 person, 80.4ms
+0: 480x640 1 person, 1 book, 77.6ms
+0: 480x640 1 person, 1 book, 78.0ms
+0: 480x640 1 person, 1 book, 81.9ms
+0: 480x640 1 person, 85.2ms
+0: 480x640 1 person, 1 book, 86.6ms
+0: 480x640 1 person, 1 book, 84.5ms
+0: 480x640 1 person, 1 book, 88.3ms
+0: 480x640 1 person, 1 book, 82.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 103.0ms
+0: 480x640 1 person, 2 books, 84.3ms
+0: 480x640 1 person, 70.1ms
+[StudySession] diag 19:25:50 conf=0.79 h/h0=0.99 move=0.044 drowsy=-
+0: 480x640 1 person, 87.1ms
+0: 480x640 1 person, 80.0ms
+0: 480x640 1 person, 1 book, 69.5ms
+0: 480x640 1 person, 1 dog, 1 book, 90.1ms
+0: 480x640 1 person, 1 dog, 80.6ms
+0: 480x640 1 person, 82.6ms
+0: 480x640 1 person, 1 dining table, 79.7ms
+0: 480x640 1 person, 1 dining table, 81.9ms
+0: 480x640 1 person, 1 dining table, 75.8ms
+0: 480x640 1 person, 1 dining table, 82.6ms
+0: 480x640 1 person, 1 dining table, 83.8ms
+0: 480x640 1 person, 1 dining table, 1 book, 80.9ms
+0: 480x640 1 person, 1 fork, 1 dining table, 89.6ms
+0: 480x640 1 person, 1 dining table, 1 toothbrush, 90.5ms
+0: 480x640 1 person, 82.8ms
+0: 480x640 1 person, 80.9ms
+0: 480x640 1 person, 1 dining table, 1 book, 75.2ms
+0: 480x640 1 person, 1 fork, 1 book, 1 scissors, 81.4ms
+0: 480x640 1 person, 1 dining table, 1 scissors, 83.3ms
+0: 480x640 1 person, 1 book, 83.8ms
+0: 480x640 1 person, 81.5ms
+0: 480x640 1 person, 95.2ms
+0: 480x640 1 person, 1 chair, 1 dining table, 106.8ms
+0: 480x640 1 person, 1 book, 1 scissors, 87.7ms
+0: 480x640 1 person, 1 dining table, 85.0ms
+0: 480x640 1 person, 83.5ms
+0: 480x640 1 person, 1 dining table, 77.4ms
+0: 480x640 1 person, 1 book, 80.6ms
+0: 480x640 1 person, 1 cell phone, 94.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 2 books, 96.0ms
+0: 480x640 1 person, 85.2ms
+0: 480x640 1 person, 96.6ms
+0: 480x640 1 person, 100.5ms
+0: 480x640 1 person, 1 dining table, 88.1ms
+0: 480x640 1 person, 108.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 93.1ms
+0: 480x640 1 person, 1 cell phone, 1 book, 81.5ms
+0: 480x640 1 person, 1 cell phone, 1 book, 83.0ms
+0: 480x640 1 person, 1 dining table, 2 books, 86.5ms
+0: 480x640 1 person, 85.8ms
+0: 480x640 1 person, 85.6ms
+0: 480x640 1 person, 1 cell phone, 2 books, 79.1ms
+0: 480x640 1 person, 2 books, 86.9ms
+0: 480x640 1 person, 1 scissors, 77.7ms
+[StudySession] diag 19:25:56 conf=0.41 h/h0=1.37 move=0.210 drowsy=-
+0: 480x640 1 person, 1 book, 81.7ms
+0: 480x640 1 person, 1 book, 74.7ms
+0: 480x640 1 person, 1 book, 1 scissors, 92.4ms
+0: 480x640 1 person, 77.5ms
+0: 480x640 1 person, 1 cell phone, 78.8ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 92.3ms
+0: 480x640 1 person, 83.5ms
+0: 480x640 1 person, 1 dining table, 1 scissors, 81.5ms
+0: 480x640 1 person, 1 dining table, 72.9ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 85.4ms
+0: 480x640 1 person, 1 dining table, 1 scissors, 84.8ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 84.9ms
+0: 480x640 1 person, 1 fork, 1 dining table, 1 cell phone, 1 book, 80.1ms
+0: 480x640 1 person, 1 dining table, 2 books, 1 scissors, 86.6ms
+0: 480x640 1 person, 1 fork, 2 dining tables, 1 book, 1 scissors, 77.7ms
+0: 480x640 1 person, 1 dining table, 87.5ms
+0: 480x640 1 person, 1 dining table, 81.9ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 72.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 1 scissors, 69.0ms
+0: 480x640 1 person, 1 dining table, 1 book, 78.0ms
+0: 480x640 1 person, 1 dining table, 1 book, 86.5ms
+0: 480x640 1 person, 1 dining table, 1 book, 85.6ms
+0: 480x640 1 person, 1 dining table, 1 book, 87.5ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 82.8ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 80.5ms
+0: 480x640 1 person, 1 dining table, 2 books, 1 scissors, 91.1ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 80.9ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 86.0ms
+0: 480x640 1 person, 1 dining table, 1 book, 86.0ms
+0: 480x640 1 person, 1 dining table, 1 book, 89.5ms
+0: 480x640 1 person, 1 dining table, 1 book, 78.6ms
+0: 480x640 1 person, 1 dining table, 1 book, 80.2ms
+0: 480x640 1 person, 1 dining table, 1 book, 83.7ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 79.8ms
+0: 480x640 1 person, 1 dining table, 1 book, 80.6ms
+0: 480x640 1 person, 1 dining table, 1 book, 78.2ms
+0: 480x640 1 person, 1 dining table, 1 book, 101.0ms
+0: 480x640 1 person, 1 dining table, 1 book, 87.4ms
+0: 480x640 1 person, 1 book, 1 scissors, 85.4ms
+0: 480x640 1 person, 1 dining table, 1 book, 84.9ms
+0: 480x640 1 person, 1 dining table, 1 book, 86.4ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 81.4ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 85.9ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 81.9ms
+[StudySession] diag 19:26:01 conf=0.87 h/h0=1.00 move=0.208 drowsy=-
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 82.1ms
+0: 480x640 1 person, 1 dining table, 2 books, 1 scissors, 73.7ms
+0: 480x640 1 person, 1 dining table, 2 books, 1 scissors, 80.8ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 81.5ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 85.0ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 84.8ms
+0: 480x640 1 person, 1 dining table, 1 book, 80.2ms
+0: 480x640 1 person, 1 dining table, 1 book, 78.1ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 77.1ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 91.0ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 78.0ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 93.5ms
+0: 480x640 1 person, 1 dining table, 1 book, 80.4ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 83.5ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 94.6ms
+0: 480x640 1 person, 1 dining table, 2 books, 1 scissors, 86.2ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 82.7ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 85.0ms
+0: 480x640 1 person, 1 dining table, 84.0ms
+0: 480x640 1 person, 1 book, 1 scissors, 86.4ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 88.3ms
+0: 480x640 1 person, 1 book, 1 scissors, 87.2ms
+0: 480x640 1 person, 1 dining table, 1 book, 82.7ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 1 cell phone, 69.8ms
+0: 480x640 1 person, 1 dining table, 77.2ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 81.8ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 1 cell phone, 1 book, 1 scissors, 80.2ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 1 book, 75.5ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 83.0ms
+0: 480x640 1 person, 1 book, 1 scissors, 77.1ms
+0: 480x640 1 person, 1 cell phone, 1 book, 1 scissors, 74.3ms
+0: 480x640 1 person, 2 books, 74.2ms
+0: 480x640 1 person, 1 dining table, 1 book, 83.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 78.5ms
+0: 480x640 1 person, 1 dining table, 1 book, 79.6ms
+0: 480x640 1 person, 1 book, 73.4ms
+0: 480x640 1 person, 1 dining table, 1 book, 78.9ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 69.3ms
+0: 480x640 1 person, 1 dining table, 81.2ms
+0: 480x640 1 person, 1 dining table, 1 book, 84.5ms
+0: 480x640 1 person, 1 dining table, 1 book, 84.3ms
+0: 480x640 1 person, 1 dining table, 1 scissors, 88.3ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 78.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 2 books, 76.0ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 82.0ms
+0: 480x640 1 person, 1 chair, 1 dining table, 1 book, 1 scissors, 87.5ms
+[StudySession] diag 19:26:06 conf=0.85 h/h0=0.99 move=0.096 drowsy=-
+0: 480x640 1 person, 1 dining table, 1 cell phone, 2 books, 75.2ms
+0: 480x640 1 person, 1 dining table, 2 books, 1 scissors, 76.5ms
+0: 480x640 1 person, 1 dining table, 85.2ms
+0: 480x640 1 person, 1 dining table, 2 books, 87.2ms
+0: 480x640 1 person, 1 dining table, 1 scissors, 85.1ms
+0: 480x640 1 person, 1 dining table, 1 book, 77.6ms
+0: 480x640 1 person, 1 dining table, 1 book, 75.3ms
+0: 480x640 1 person, 1 dining table, 1 book, 84.4ms
+0: 480x640 1 person, 1 dining table, 76.1ms
+0: 480x640 1 person, 1 dining table, 1 book, 80.1ms
+0: 480x640 1 person, 1 dining table, 1 book, 85.0ms
+0: 480x640 1 person, 1 dining table, 84.4ms
+0: 480x640 1 person, 1 dining table, 1 book, 84.8ms
+0: 480x640 1 person, 1 dining table, 1 book, 82.9ms
+0: 480x640 1 person, 1 dining table, 86.0ms
+0: 480x640 1 person, 1 dining table, 1 book, 84.2ms
+0: 480x640 1 person, 1 dining table, 1 book, 86.2ms
+0: 480x640 1 person, 1 dining table, 72.3ms
+0: 480x640 1 person, 1 dining table, 1 book, 82.2ms
+0: 480x640 1 person, 1 dining table, 2 books, 1 scissors, 77.4ms
+0: 480x640 1 person, 1 dining table, 79.2ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 89.4ms
+0: 480x640 1 person, 1 dining table, 1 book, 87.6ms
+0: 480x640 1 person, 1 dining table, 1 book, 81.8ms
+0: 480x640 1 person, 1 dining table, 1 book, 89.0ms
+0: 480x640 1 person, 1 dining table, 86.7ms
+0: 480x640 1 person, 1 dining table, 79.3ms
+0: 480x640 1 person, 1 dining table, 1 book, 80.2ms
+0: 480x640 1 person, 1 dining table, 1 book, 75.2ms
+0: 480x640 1 person, 1 dining table, 1 book, 78.5ms
+0: 480x640 1 person, 1 dining table, 1 book, 82.4ms
+0: 480x640 1 person, 1 dining table, 1 book, 81.4ms
+0: 480x640 1 person, 1 dining table, 1 book, 80.6ms
+0: 480x640 1 person, 1 dining table, 1 book, 78.7ms
+0: 480x640 1 person, 1 dining table, 1 book, 78.8ms
+0: 480x640 1 person, 1 dining table, 1 book, 84.9ms
+0: 480x640 1 person, 1 dining table, 1 book, 78.5ms
+0: 480x640 1 person, 1 dining table, 1 book, 87.5ms
+0: 480x640 1 person, 1 dining table, 1 book, 88.5ms
+0: 480x640 1 person, 1 dining table, 1 book, 80.2ms
+0: 480x640 1 person, 1 dining table, 82.9ms
+0: 480x640 1 person, 1 dining table, 1 book, 79.1ms
+0: 480x640 1 person, 1 dining table, 1 book, 72.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 2 scissorss, 83.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 scissors, 72.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 74.7ms
+[StudySession] diag 19:26:11 conf=0.87 h/h0=1.02 move=0.010 drowsy=-
+0: 480x640 1 person, 1 dining table, 1 book, 78.6ms
+0: 480x640 1 person, 1 dining table, 1 book, 75.0ms
+0: 480x640 1 person, 1 dining table, 80.1ms
+0: 480x640 1 person, 1 dining table, 1 book, 86.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 81.9ms
+0: 480x640 1 person, 1 dining table, 1 book, 87.3ms
+0: 480x640 1 person, 1 dining table, 1 book, 83.8ms
+0: 480x640 1 person, 1 dining table, 1 book, 76.7ms
+0: 480x640 1 person, 1 book, 82.1ms
+0: 480x640 1 person, 1 book, 77.1ms
+0: 480x640 1 person, 1 book, 97.2ms
+0: 480x640 1 person, 1 dining table, 1 book, 84.2ms
+0: 480x640 1 person, 1 book, 76.8ms
+0: 480x640 1 person, 1 dining table, 1 book, 78.5ms
+0: 480x640 1 person, 1 book, 86.1ms
+0: 480x640 1 person, 2 books, 86.1ms
+0: 480x640 1 person, 2 books, 83.8ms
+0: 480x640 1 person, 1 dining table, 1 book, 82.2ms
+0: 480x640 1 person, 1 dining table, 1 book, 76.8ms
+0: 480x640 1 person, 1 book, 79.7ms
+0: 480x640 1 person, 2 books, 80.5ms
+0: 480x640 1 person, 1 book, 88.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 84.0ms
+0: 480x640 1 person, 2 books, 88.9ms
+0: 480x640 1 person, 1 book, 76.9ms
+0: 480x640 1 person, 1 dining table, 1 book, 84.1ms
+0: 480x640 1 person, 1 dining table, 1 book, 90.9ms
+0: 480x640 1 person, 1 dining table, 1 book, 82.5ms
+0: 480x640 1 person, 1 dining table, 1 book, 82.0ms
+0: 480x640 1 person, 1 book, 92.8ms
+0: 480x640 1 person, 1 dining table, 1 book, 81.4ms
+0: 480x640 1 person, 1 book, 79.4ms
+0: 480x640 1 person, 1 book, 86.7ms
+0: 480x640 1 person, 1 dining table, 1 book, 93.7ms
+0: 480x640 1 person, 1 dining table, 1 book, 86.5ms
+0: 480x640 1 person, 1 book, 82.2ms
+0: 480x640 1 person, 1 dining table, 1 book, 75.0ms
+0: 480x640 1 person, 1 book, 77.1ms
+0: 480x640 1 person, 1 dining table, 1 book, 80.2ms
+0: 480x640 1 person, 1 dining table, 1 book, 79.5ms
+0: 480x640 1 person, 1 book, 85.3ms
+0: 480x640 1 person, 1 dining table, 2 books, 80.1ms
+0: 480x640 1 person, 1 chair, 1 dining table, 1 cell phone, 2 books, 76.7ms
+0: 480x640 1 person, 1 dining table, 1 book, 78.7ms
+0: 480x640 1 person, 1 dining table, 1 book, 80.4ms
+[StudySession] diag 19:26:16 conf=0.86 h/h0=1.00 move=0.010 drowsy=-
+0: 480x640 1 person, 1 cell phone, 1 book, 70.3ms
+0: 480x640 1 person, 1 book, 80.6ms
+0: 480x640 1 person, 1 dining table, 1 book, 74.0ms
+0: 480x640 1 person, 1 dining table, 1 book, 92.1ms
+0: 480x640 1 person, 1 dining table, 2 books, 86.3ms
+0: 480x640 1 person, 1 dining table, 1 book, 88.9ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 94.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 scissors, 89.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 87.7ms
+0: 480x640 1 person, 1 dining table, 1 book, 99.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 85.7ms
+0: 480x640 1 person, 1 fork, 1 book, 89.3ms
+0: 480x640 1 person, 1 fork, 1 book, 1 scissors, 82.2ms
+0: 480x640 1 person, 1 book, 1 scissors, 85.0ms
+0: 480x640 1 person, 2 books, 1 scissors, 86.0ms
+0: 480x640 1 person, 1 book, 1 scissors, 81.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 1 scissors, 80.5ms
+0: 480x640 1 person, 1 dining table, 1 book, 2 scissorss, 74.6ms
+0: 480x640 1 person, 1 dining table, 1 book, 83.8ms
+0: 480x640 1 person, 71.8ms
+0: 480x640 1 person, 1 dining table, 1 book, 85.5ms
+0: 480x640 1 person, 1 dining table, 1 book, 81.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 72.8ms
+0: 480x640 1 person, 1 cell phone, 1 book, 78.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 77.0ms
+0: 480x640 1 person, 1 book, 1 scissors, 86.4ms
+0: 480x640 1 person, 1 dining table, 1 book, 80.9ms
+0: 480x640 1 person, 1 dining table, 1 book, 82.2ms
+0: 480x640 1 person, 1 dining table, 1 book, 82.7ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 85.6ms
+0: 480x640 1 person, 1 dining table, 1 book, 92.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 87.2ms
+0: 480x640 1 person, 1 dining table, 1 book, 82.5ms
+0: 480x640 1 person, 1 dining table, 1 book, 76.5ms
+0: 480x640 1 person, 1 dining table, 1 book, 83.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 74.1ms
+0: 480x640 1 person, 1 dining table, 1 book, 83.6ms
+0: 480x640 1 person, 1 dining table, 1 book, 79.4ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 79.4ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 82.2ms
+0: 480x640 1 person, 1 dining table, 1 book, 72.6ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 84.7ms
+0: 480x640 1 person, 1 book, 1 scissors, 88.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 83.0ms
+[StudySession] diag 19:26:21 conf=0.86 h/h0=1.00 move=0.012 drowsy=-
+0: 480x640 1 person, 1 book, 84.6ms
+0: 480x640 1 person, 1 book, 89.0ms
+0: 480x640 1 person, 1 dining table, 1 book, 79.6ms
+0: 480x640 1 person, 1 dining table, 1 book, 83.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 80.7ms
+0: 480x640 1 person, 1 dining table, 1 book, 92.0ms
+0: 480x640 1 person, 1 dining table, 1 book, 84.6ms
+0: 480x640 1 person, 1 dining table, 1 book, 84.3ms
+0: 480x640 1 person, 1 dining table, 1 book, 85.3ms
+0: 480x640 1 person, 1 dining table, 1 book, 84.9ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 97.7ms
+0: 480x640 1 person, 1 dining table, 1 book, 79.7ms
+0: 480x640 1 person, 1 dining table, 1 book, 86.8ms
+0: 480x640 1 person, 1 dining table, 1 book, 80.5ms
+0: 480x640 1 person, 1 dining table, 2 books, 1 scissors, 84.7ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 73.3ms
+0: 480x640 1 person, 1 dining table, 2 books, 81.4ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 75.4ms
+0: 480x640 1 person, 1 dining table, 1 book, 79.1ms
+0: 480x640 1 person, 1 book, 74.3ms
+0: 480x640 1 person, 1 dining table, 1 book, 81.2ms
+0: 480x640 1 person, 1 dining table, 1 book, 76.2ms
+0: 480x640 1 person, 1 dining table, 1 book, 83.4ms
+0: 480x640 1 person, 1 dining table, 1 book, 85.7ms
+0: 480x640 1 person, 1 book, 1 scissors, 95.3ms
+0: 480x640 1 person, 1 dining table, 1 book, 94.7ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 80.7ms
+0: 480x640 1 person, 1 dining table, 2 books, 76.5ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 78.0ms
+0: 480x640 1 person, 1 dining table, 1 book, 75.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 89.0ms
+0: 480x640 1 person, 2 books, 81.0ms
+0: 480x640 1 person, 1 dining table, 2 books, 1 scissors, 88.2ms
+0: 480x640 1 person, 1 dining table, 1 book, 90.3ms
+0: 480x640 1 person, 1 dining table, 1 book, 82.8ms
+0: 480x640 1 person, 1 dining table, 2 books, 79.3ms
+0: 480x640 1 person, 1 book, 78.6ms
+0: 480x640 1 person, 1 book, 72.1ms
+0: 480x640 1 person, 1 dining table, 1 book, 79.2ms
+0: 480x640 1 person, 1 dining table, 1 book, 83.7ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 83.9ms
+0: 480x640 1 person, 1 dining table, 1 book, 82.3ms
+0: 480x640 1 person, 1 fork, 1 dining table, 86.5ms
+0: 480x640 1 person, 1 fork, 1 dining table, 1 book, 79.8ms
+0: 480x640 1 person, 1 dining table, 1 book, 80.8ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 78.8ms
+[StudySession] diag 19:26:26 conf=0.86 h/h0=1.01 move=0.013 drowsy=-
+0: 480x640 1 person, 1 dining table, 2 books, 79.0ms
+0: 480x640 1 person, 1 dining table, 1 book, 81.3ms
+0: 480x640 1 person, 1 book, 81.0ms
+0: 480x640 1 person, 1 fork, 1 book, 83.1ms
+0: 480x640 1 person, 1 fork, 1 dining table, 1 book, 82.7ms
+0: 480x640 1 person, 1 fork, 1 cell phone, 1 book, 90.5ms
+0: 480x640 1 person, 1 fork, 1 dining table, 1 cell phone, 2 books, 81.6ms
+0: 480x640 1 person, 1 fork, 1 book, 77.1ms
+0: 480x640 1 person, 2 books, 85.1ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 90.0ms
+0: 480x640 1 person, 1 dining table, 2 books, 77.1ms
+0: 480x640 1 person, 1 dining table, 1 book, 79.0ms
+0: 480x640 1 person, 1 dining table, 1 book, 74.4ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 72.7ms
+0: 480x640 1 person, 1 book, 84.0ms
+0: 480x640 1 person, 1 book, 1 scissors, 84.8ms
+0: 480x640 1 person, 1 dining table, 81.8ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 79.8ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 73.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 78.4ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 78.1ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 90.2ms
+0: 480x640 1 person, 1 dining table, 2 books, 1 scissors, 80.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 1 scissors, 85.4ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 81.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 1 scissors, 83.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 1 scissors, 79.6ms
+0: 480x640 1 person, 1 dining table, 2 books, 84.5ms
+0: 480x640 1 person, 2 books, 1 scissors, 78.2ms
+0: 480x640 1 person, 2 books, 1 scissors, 82.1ms
+0: 480x640 1 person, 2 books, 81.4ms
+0: 480x640 1 person, 1 book, 86.2ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 86.7ms
+0: 480x640 1 person, 2 books, 1 scissors, 83.9ms
+0: 480x640 1 person, 2 books, 1 scissors, 86.3ms
+0: 480x640 1 person, 1 fork, 2 cell phones, 2 books, 1 scissors, 90.7ms
+0: 480x640 1 person, 2 books, 1 scissors, 80.2ms
+0: 480x640 1 person, 1 cell phone, 2 books, 1 scissors, 68.7ms
+0: 480x640 1 person, 1 cell phone, 2 books, 1 scissors, 91.7ms
+0: 480x640 1 person, 1 cell phone, 1 book, 1 scissors, 90.5ms
+0: 480x640 1 person, 2 books, 1 scissors, 101.0ms
+0: 480x640 1 person, 1 cell phone, 2 books, 1 scissors, 81.1ms
+0: 480x640 1 person, 2 books, 75.0ms
+0: 480x640 1 person, 1 cell phone, 2 books, 76.3ms
+0: 480x640 1 person, 1 cell phone, 2 books, 79.3ms
+[StudySession] diag 19:26:31 conf=0.76 h/h0=1.03 move=0.034 drowsy=-
+0: 480x640 1 person, 2 books, 73.3ms
+0: 480x640 1 person, 2 books, 77.3ms
+0: 480x640 1 person, 1 fork, 2 books, 84.2ms
+0: 480x640 1 person, 2 books, 1 scissors, 85.8ms
+0: 480x640 1 person, 1 book, 1 scissors, 79.7ms
+0: 480x640 1 person, 2 books, 80.6ms
+0: 480x640 1 person, 1 book, 71.7ms
+0: 480x640 1 person, 1 cell phone, 2 books, 85.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 1 scissors, 95.8ms
+0: 480x640 1 person, 2 books, 1 scissors, 89.3ms
+0: 480x640 1 person, 1 cell phone, 2 books, 1 scissors, 80.8ms
+0: 480x640 1 person, 1 cell phone, 2 books, 1 scissors, 73.7ms
+0: 480x640 1 person, 1 cell phone, 2 books, 1 scissors, 81.5ms
+0: 480x640 1 person, 1 cell phone, 2 books, 82.6ms
+0: 480x640 1 person, 1 cell phone, 1 book, 1 scissors, 77.2ms
+0: 480x640 1 person, 1 cell phone, 2 books, 1 scissors, 71.1ms
+0: 480x640 1 person, 1 cell phone, 2 books, 83.3ms
+0: 480x640 1 person, 1 dining table, 2 books, 1 scissors, 70.4ms
+0: 480x640 1 person, 1 fork, 1 dining table, 2 books, 76.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 75.9ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 79.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 72.7ms
+0: 480x640 1 person, 1 dining table, 1 book, 83.6ms
+0: 480x640 1 person, 2 books, 74.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 76.3ms
+0: 480x640 1 person, 1 dining table, 2 books, 78.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 88.7ms
+0: 480x640 1 person, 2 books, 94.7ms
+0: 480x640 1 person, 1 dining table, 2 books, 78.5ms
+0: 480x640 1 person, 1 dining table, 2 books, 76.0ms
+0: 480x640 1 person, 1 dining table, 2 books, 76.2ms
+0: 480x640 1 person, 1 fork, 1 dining table, 2 books, 82.8ms
+0: 480x640 1 person, 2 books, 80.8ms
+0: 480x640 1 person, 1 dining table, 2 books, 70.9ms
+0: 480x640 1 person, 1 dining table, 2 books, 84.0ms
+0: 480x640 1 person, 2 books, 77.7ms
+0: 480x640 1 person, 1 dining table, 2 books, 87.6ms
+0: 480x640 1 person, 1 dining table, 2 books, 73.3ms
+0: 480x640 1 person, 1 dining table, 2 books, 78.6ms
+0: 480x640 1 person, 1 dining table, 2 books, 81.1ms
+0: 480x640 1 person, 1 dining table, 1 book, 80.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 87.7ms
+0: 480x640 1 person, 2 books, 78.0ms
+0: 480x640 1 person, 1 cell phone, 1 book, 1 scissors, 81.5ms
+0: 480x640 1 person, 1 book, 80.3ms
+[StudySession] diag 19:26:36 conf=0.82 h/h0=1.02 move=0.033 drowsy=-
+0: 480x640 1 person, 1 dining table, 2 books, 81.7ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 2 books, 81.1ms
+0: 480x640 1 person, 1 book, 86.7ms
+0: 480x640 1 person, 1 dining table, 2 books, 76.9ms
+0: 480x640 1 person, 2 books, 82.5ms
+0: 480x640 1 person, 2 books, 76.9ms
+0: 480x640 1 person, 2 books, 76.8ms
+0: 480x640 1 person, 1 dining table, 2 books, 80.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 78.8ms
+0: 480x640 1 person, 2 books, 74.6ms
+0: 480x640 1 person, 2 books, 86.1ms
+0: 480x640 1 person, 1 dining table, 2 books, 77.1ms
+0: 480x640 1 person, 1 dining table, 2 books, 82.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 86.9ms
+0: 480x640 1 person, 2 books, 81.9ms
+0: 480x640 1 person, 1 dining table, 2 books, 78.1ms
+0: 480x640 1 person, 2 books, 77.1ms
+0: 480x640 1 person, 1 dining table, 2 books, 71.6ms
+0: 480x640 1 person, 2 books, 74.3ms
+0: 480x640 1 person, 1 dining table, 2 books, 100.4ms
+0: 480x640 1 person, 2 books, 85.9ms
+0: 480x640 1 person, 1 cell phone, 2 books, 75.8ms
+0: 480x640 1 person, 1 cell phone, 2 books, 84.3ms
+0: 480x640 1 person, 2 books, 79.8ms
+0: 480x640 1 person, 2 books, 69.1ms
+0: 480x640 1 person, 1 dining table, 2 books, 77.0ms
+0: 480x640 1 person, 2 books, 76.6ms
+0: 480x640 1 person, 2 books, 92.4ms
+0: 480x640 1 person, 2 books, 79.0ms
+0: 480x640 1 person, 2 books, 77.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 79.9ms
+0: 480x640 1 person, 1 dining table, 2 books, 81.6ms
+0: 480x640 1 person, 1 dining table, 2 books, 73.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 80.8ms
+0: 480x640 1 person, 2 books, 92.6ms
+0: 480x640 1 person, 1 dining table, 2 books, 73.5ms
+0: 480x640 1 person, 1 dining table, 2 books, 74.9ms
+0: 480x640 1 person, 1 dining table, 2 books, 80.8ms
+0: 480x640 1 person, 1 dining table, 2 books, 86.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 74.6ms
+0: 480x640 1 person, 2 books, 80.0ms
+0: 480x640 1 person, 2 books, 78.8ms
+0: 480x640 1 person, 2 books, 78.2ms
+0: 480x640 1 person, 1 dining table, 2 books, 80.9ms
+0: 480x640 1 person, 2 books, 77.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 2 books, 88.5ms
+[StudySession] diag 19:26:41 conf=0.74 h/h0=1.02 move=0.010 drowsy=-
+0: 480x640 1 person, 1 dining table, 2 books, 78.2ms
+0: 480x640 1 person, 2 books, 78.6ms
+0: 480x640 1 person, 2 books, 77.4ms
+0: 480x640 1 person, 2 books, 81.0ms
+0: 480x640 1 person, 2 books, 89.5ms
+0: 480x640 1 person, 2 books, 88.3ms
+0: 480x640 1 person, 1 dining table, 2 books, 79.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 2 books, 94.8ms
+0: 480x640 1 person, 2 books, 96.6ms
+0: 480x640 1 person, 1 dining table, 2 books, 86.7ms
+0: 480x640 1 person, 1 dining table, 2 books, 72.7ms
+0: 480x640 1 person, 2 books, 86.4ms
+0: 480x640 1 person, 2 books, 87.1ms
+0: 480x640 1 person, 2 books, 83.3ms
+0: 480x640 1 person, 2 books, 81.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 81.3ms
+0: 480x640 1 person, 2 books, 71.0ms
+0: 480x640 1 person, 2 books, 77.0ms
+0: 480x640 1 person, 1 dining table, 2 books, 77.0ms
+0: 480x640 1 person, 2 books, 74.6ms
+0: 480x640 1 person, 2 books, 74.3ms
+0: 480x640 1 person, 1 dining table, 2 books, 82.1ms
+0: 480x640 1 person, 1 cell phone, 2 books, 78.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 2 books, 83.7ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 2 books, 75.0ms
+0: 480x640 1 person, 1 dining table, 2 books, 75.6ms
+0: 480x640 1 person, 2 books, 78.4ms
+0: 480x640 1 person, 1 cell phone, 2 books, 99.0ms
+0: 480x640 1 person, 1 dining table, 2 books, 82.2ms
+0: 480x640 1 person, 1 dining table, 2 books, 78.0ms
+0: 480x640 1 person, 1 dining table, 2 books, 84.7ms
+0: 480x640 1 person, 1 dining table, 2 books, 81.2ms
+0: 480x640 1 person, 1 dining table, 2 books, 72.7ms
+0: 480x640 1 person, 1 dining table, 2 books, 80.1ms
+0: 480x640 1 person, 2 books, 74.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 76.3ms
+0: 480x640 1 person, 2 books, 81.2ms
+0: 480x640 1 person, 1 dining table, 2 books, 79.1ms
+0: 480x640 1 person, 2 books, 72.0ms
+0: 480x640 1 person, 1 dining table, 2 books, 82.9ms
+0: 480x640 1 person, 1 dining table, 2 books, 85.7ms
+0: 480x640 1 person, 2 books, 83.5ms
+0: 480x640 1 person, 1 dining table, 2 books, 87.3ms
+0: 480x640 1 person, 1 dining table, 2 books, 80.8ms
+0: 480x640 1 person, 1 dining table, 2 books, 76.9ms
+0: 480x640 1 person, 1 dining table, 2 books, 82.4ms
+0: 480x640 1 person, 1 cell phone, 2 books, 1 scissors, 82.6ms
+[StudySession] diag 19:26:46 conf=0.80 h/h0=1.01 move=0.010 drowsy=-
+0: 480x640 1 person, 1 dining table, 2 books, 1 scissors, 81.1ms
+0: 480x640 1 person, 1 dining table, 2 books, 81.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 2 books, 1 scissors, 88.3ms
+0: 480x640 1 person, 1 dining table, 2 books, 100.6ms
+0: 480x640 1 person, 1 dining table, 2 books, 1 scissors, 85.7ms
+0: 480x640 1 person, 1 cell phone, 2 books, 1 scissors, 75.7ms
+0: 480x640 1 person, 1 cell phone, 2 books, 1 scissors, 86.2ms
+0: 480x640 1 person, 1 cell phone, 2 books, 1 scissors, 89.9ms
+0: 480x640 1 person, 1 cell phone, 2 books, 1 scissors, 75.6ms
+0: 480x640 1 person, 1 cell phone, 2 books, 81.0ms
+0: 480x640 1 person, 1 cell phone, 2 books, 79.9ms
+0: 480x640 1 person, 1 cell phone, 2 books, 80.0ms
+0: 480x640 1 person, 1 cell phone, 2 books, 81.7ms
+0: 480x640 1 person, 1 cell phone, 2 books, 87.0ms
+0: 480x640 1 person, 1 cell phone, 2 books, 77.6ms
+0: 480x640 1 person, 1 cell phone, 2 books, 74.3ms
+0: 480x640 1 person, 1 cell phone, 2 books, 78.2ms
+0: 480x640 1 person, 1 cell phone, 2 books, 76.7ms
+0: 480x640 1 person, 1 cell phone, 2 books, 88.6ms
+0: 480x640 1 person, 1 cell phone, 1 book, 73.5ms
+0: 480x640 1 person, 1 book, 86.5ms
+0: 480x640 1 person, 1 cell phone, 2 books, 87.3ms
+0: 480x640 1 person, 1 cell phone, 1 book, 1 scissors, 75.7ms
+0: 480x640 1 person, 2 books, 79.8ms
+0: 480x640 1 person, 2 books, 97.7ms
+0: 480x640 1 person, 2 books, 1 scissors, 101.0ms
+0: 480x640 1 person, 2 books, 1 scissors, 78.0ms
+0: 480x640 1 person, 1 dining table, 2 books, 1 scissors, 70.7ms
+0: 480x640 1 person, 1 dining table, 2 books, 1 scissors, 81.3ms
+0: 480x640 1 person, 1 dining table, 2 books, 80.1ms
+0: 480x640 1 person, 2 books, 86.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 80.5ms
+0: 480x640 1 person, 1 dining table, 2 books, 76.4ms
+0: 480x640 1 person, 2 books, 76.3ms
+0: 480x640 1 person, 2 books, 74.1ms
+0: 480x640 1 person, 2 books, 1 scissors, 74.2ms
+0: 480x640 1 person, 2 books, 80.1ms
+0: 480x640 1 person, 2 books, 78.0ms
+0: 480x640 1 person, 2 books, 77.1ms
+0: 480x640 1 person, 2 books, 80.6ms
+0: 480x640 1 person, 1 book, 80.8ms
+0: 480x640 1 person, 1 book, 73.4ms
+0: 480x640 1 person, 2 books, 1 scissors, 77.6ms
+0: 480x640 1 person, 1 book, 1 scissors, 76.8ms
+0: 480x640 1 person, 2 books, 1 scissors, 83.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 1 scissors, 70.8ms
+[StudySession] diag 19:26:51 conf=0.70 h/h0=1.04 move=0.026 drowsy=-
+0: 480x640 1 person, 1 cell phone, 2 books, 76.5ms
+0: 480x640 1 person, 2 books, 84.1ms
+0: 480x640 1 person, 1 cell phone, 2 books, 77.9ms
+0: 480x640 1 person, 2 books, 1 scissors, 85.9ms
+0: 480x640 1 person, 2 books, 1 scissors, 82.9ms
+0: 480x640 1 person, 2 books, 82.7ms
+0: 480x640 1 person, 2 books, 1 scissors, 85.1ms
+0: 480x640 1 person, 1 cell phone, 2 books, 94.5ms
+0: 480x640 1 person, 1 book, 85.0ms
+0: 480x640 1 person, 2 books, 1 scissors, 83.7ms
+0: 480x640 1 person, 2 books, 1 scissors, 88.3ms
+0: 480x640 1 person, 2 books, 1 scissors, 90.7ms
+0: 480x640 1 person, 1 book, 1 scissors, 110.3ms
+0: 480x640 1 person, 2 books, 1 scissors, 99.8ms
+0: 480x640 1 person, 2 books, 1 scissors, 97.6ms
+0: 480x640 1 person, 2 books, 102.0ms
+0: 480x640 1 person, 1 book, 1 scissors, 104.5ms
+0: 480x640 1 person, 2 books, 107.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 2 books, 1 scissors, 105.8ms
+0: 480x640 1 person, 2 books, 102.9ms
+0: 480x640 1 person, 1 book, 108.0ms
+0: 480x640 1 person, 1 book, 101.7ms
+0: 480x640 1 person, 2 books, 1 scissors, 101.2ms
+0: 480x640 1 person, 2 books, 104.3ms
+0: 480x640 1 person, 1 cell phone, 1 book, 1 scissors, 94.0ms
+0: 480x640 1 person, 2 books, 1 scissors, 106.6ms
+0: 480x640 1 person, 1 cell phone, 2 books, 1 scissors, 98.8ms
+0: 480x640 1 person, 2 books, 1 scissors, 105.5ms
+0: 480x640 1 person, 2 books, 1 scissors, 103.5ms
+0: 480x640 1 person, 1 cell phone, 2 books, 1 scissors, 92.9ms
+0: 480x640 1 person, 1 book, 1 scissors, 87.8ms
+0: 480x640 1 person, 2 books, 1 scissors, 82.8ms
+0: 480x640 1 person, 1 dining table, 2 books, 1 scissors, 72.5ms
+0: 480x640 1 person, 1 book, 84.7ms
+0: 480x640 1 person, 1 book, 1 scissors, 85.9ms
+0: 480x640 1 person, 1 book, 84.2ms
+0: 480x640 1 person, 1 book, 85.8ms
+0: 480x640 1 person, 2 books, 85.0ms
+0: 480x640 1 person, 2 books, 79.9ms
+0: 480x640 1 person, 1 book, 83.6ms
+0: 480x640 1 person, 1 book, 1 scissors, 80.2ms
+[StudySession] diag 19:26:56 conf=0.71 h/h0=1.04 move=0.041 drowsy=-
+0: 480x640 1 person, 1 book, 74.9ms
+0: 480x640 1 person, 1 book, 82.0ms
+0: 480x640 1 person, 1 book, 85.0ms
+0: 480x640 1 person, 2 books, 1 scissors, 86.5ms
+0: 480x640 1 person, 2 books, 81.9ms
+0: 480x640 1 person, 1 book, 1 scissors, 79.0ms
+0: 480x640 1 person, 2 books, 93.7ms
+0: 480x640 1 person, 2 books, 85.4ms
+0: 480x640 1 person, 2 books, 91.5ms
+0: 480x640 1 person, 2 books, 71.1ms
+0: 480x640 1 person, 2 books, 95.7ms
+0: 480x640 1 person, 2 books, 1 scissors, 82.3ms
+0: 480x640 1 person, 2 books, 83.9ms
+0: 480x640 1 person, 2 books, 82.3ms
+0: 480x640 1 person, 2 books, 76.0ms
+0: 480x640 1 person, 1 book, 80.8ms
+0: 480x640 1 person, 2 books, 73.5ms
+0: 480x640 1 person, 2 books, 86.8ms
+0: 480x640 1 person, 1 book, 85.4ms
+0: 480x640 1 person, 2 books, 79.8ms
+0: 480x640 1 person, 2 books, 75.4ms
+0: 480x640 1 person, 1 book, 1 scissors, 79.2ms
+0: 480x640 1 person, 2 books, 1 scissors, 78.5ms
+0: 480x640 1 person, 2 books, 83.0ms
+0: 480x640 1 person, 2 books, 79.2ms
+0: 480x640 1 person, 2 books, 76.2ms
+0: 480x640 1 person, 2 books, 1 scissors, 77.3ms
+0: 480x640 1 person, 1 book, 81.8ms
+0: 480x640 1 person, 2 books, 83.0ms
+0: 480x640 1 person, 2 books, 84.2ms
+0: 480x640 1 person, 2 books, 88.5ms
+0: 480x640 1 person, 2 books, 97.4ms
+0: 480x640 1 person, 2 books, 96.8ms
+0: 480x640 1 person, 1 book, 82.2ms
+0: 480x640 1 person, 2 books, 86.9ms
+0: 480x640 1 person, 1 book, 80.1ms
+0: 480x640 1 person, 2 books, 74.0ms
+0: 480x640 1 person, 1 book, 77.4ms
+0: 480x640 1 person, 1 book, 76.1ms
+0: 480x640 1 person, 2 books, 84.0ms
+0: 480x640 1 person, 2 books, 1 scissors, 81.7ms
+0: 480x640 1 person, 2 books, 84.6ms
+0: 480x640 1 person, 2 books, 81.9ms
+0: 480x640 1 person, 2 books, 72.2ms
+0: 480x640 1 person, 2 books, 1 scissors, 88.8ms
+[StudySession] diag 19:27:01 conf=0.73 h/h0=1.06 move=0.034 drowsy=-
+0: 480x640 1 person, 2 books, 1 scissors, 86.3ms
+0: 480x640 1 person, 2 books, 83.7ms
+0: 480x640 1 person, 1 book, 76.3ms
+0: 480x640 1 person, 1 book, 76.6ms
+0: 480x640 1 person, 1 book, 85.0ms
+0: 480x640 1 person, 1 book, 94.4ms
+0: 480x640 1 person, 2 books, 77.2ms
+0: 480x640 1 person, 2 books, 81.5ms
+0: 480x640 1 person, 2 books, 88.3ms
+0: 480x640 1 person, 2 books, 71.3ms
+0: 480x640 1 person, 1 book, 75.2ms
+0: 480x640 1 person, 2 books, 77.1ms
+0: 480x640 1 person, 1 book, 93.3ms
+0: 480x640 1 person, 1 book, 77.2ms
+0: 480x640 1 person, 2 books, 87.0ms
+0: 480x640 1 person, 1 dining table, 2 books, 72.1ms
+0: 480x640 1 person, 2 books, 83.4ms
+0: 480x640 1 person, 2 books, 76.0ms
+0: 480x640 1 person, 2 books, 85.2ms
+0: 480x640 1 person, 2 books, 72.7ms
+0: 480x640 1 person, 2 books, 82.7ms
+0: 480x640 1 person, 2 books, 80.0ms
+0: 480x640 1 person, 2 books, 86.0ms
+0: 480x640 1 person, 1 book, 84.5ms
+0: 480x640 1 person, 2 books, 74.7ms
+0: 480x640 1 person, 2 books, 76.3ms
+0: 480x640 1 person, 2 books, 1 scissors, 80.4ms
+0: 480x640 1 person, 2 books, 80.2ms
+0: 480x640 1 person, 2 books, 76.3ms
+0: 480x640 1 person, 1 book, 79.9ms
+0: 480x640 1 person, 2 books, 84.9ms
+0: 480x640 1 person, 2 books, 78.4ms
+0: 480x640 1 person, 2 books, 80.1ms
+0: 480x640 1 person, 2 books, 90.7ms
+0: 480x640 1 person, 2 books, 79.2ms
+0: 480x640 1 person, 1 book, 81.5ms
+0: 480x640 1 person, 1 book, 79.0ms
+0: 480x640 1 person, 1 cell phone, 2 books, 75.5ms
+0: 480x640 1 person, 1 book, 78.1ms
+0: 480x640 1 person, 2 books, 82.9ms
+0: 480x640 1 person, 2 books, 75.6ms
+0: 480x640 1 person, 2 books, 87.5ms
+0: 480x640 1 person, 2 books, 87.5ms
+0: 480x640 1 person, 2 books, 73.1ms
+0: 480x640 1 person, 2 books, 78.1ms
+0: 480x640 1 person, 2 books, 84.1ms
+[StudySession] diag 19:27:06 conf=0.74 h/h0=1.06 move=0.017 drowsy=-
+0: 480x640 1 person, 1 book, 77.7ms
+0: 480x640 1 person, 2 books, 87.0ms
+0: 480x640 1 person, 2 books, 95.3ms
+0: 480x640 1 person, 1 book, 80.7ms
+0: 480x640 1 person, 1 book, 1 scissors, 79.3ms
+0: 480x640 1 person, 2 books, 1 scissors, 91.6ms
+0: 480x640 1 person, 2 books, 1 scissors, 79.6ms
+0: 480x640 1 person, 1 book, 1 scissors, 82.4ms
+0: 480x640 1 person, 2 books, 1 scissors, 76.7ms
+0: 480x640 1 person, 2 books, 80.1ms
+0: 480x640 1 person, 1 dining table, 79.4ms
+0: 480x640 1 person, 1 book, 83.6ms
+0: 480x640 1 person, 1 book, 1 scissors, 83.4ms
+0: 480x640 1 person, 1 book, 1 scissors, 90.4ms
+0: 480x640 1 person, 2 books, 72.5ms
+0: 480x640 1 person, 1 book, 1 scissors, 80.9ms
+0: 480x640 1 person, 1 dining table, 2 books, 77.5ms
+0: 480x640 1 person, 2 books, 81.3ms
+0: 480x640 1 person, 1 book, 78.1ms
+0: 480x640 1 person, 2 books, 83.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 77.6ms
+0: 480x640 1 person, 2 books, 88.9ms
+0: 480x640 1 person, 2 books, 81.4ms
+0: 480x640 1 person, 2 books, 80.1ms
+0: 480x640 1 person, 1 dining table, 2 books, 77.1ms
+0: 480x640 1 person, 1 dining table, 2 books, 78.2ms
+0: 480x640 1 person, 2 books, 81.0ms
+0: 480x640 1 person, 1 book, 76.0ms
+0: 480x640 1 person, 2 books, 81.3ms
+0: 480x640 1 person, 2 books, 79.2ms
+0: 480x640 1 person, 2 books, 78.4ms
+0: 480x640 1 person, 2 books, 1 scissors, 83.9ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 85.8ms
+0: 480x640 1 person, 1 dining table, 1 book, 1 scissors, 90.7ms
+0: 480x640 1 person, 1 dining table, 2 books, 1 scissors, 90.4ms
+0: 480x640 1 person, 1 book, 1 scissors, 81.6ms
+0: 480x640 1 person, 1 dining table, 2 books, 1 scissors, 83.0ms
+0: 480x640 1 person, 1 dining table, 2 books, 1 scissors, 79.7ms
+0: 480x640 1 person, 1 cell phone, 2 books, 1 scissors, 79.3ms
+0: 480x640 1 person, 1 dining table, 2 books, 78.9ms
+0: 480x640 1 person, 1 dining table, 2 books, 71.8ms
+0: 480x640 1 person, 1 dining table, 2 books, 1 scissors, 83.8ms
+0: 480x640 1 person, 1 dining table, 2 books, 85.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 76.0ms
+0: 480x640 1 person, 1 dining table, 2 books, 87.5ms
+0: 480x640 1 person, 1 dining table, 1 book, 80.5ms
+[StudySession] diag 19:27:11 conf=0.71 h/h0=1.06 move=0.038 drowsy=-
+0: 480x640 1 person, 1 dining table, 1 book, 85.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 94.6ms
+0: 480x640 1 person, 1 dining table, 2 books, 88.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 85.0ms
+0: 480x640 1 person, 1 dining table, 2 books, 81.7ms
+0: 480x640 1 person, 1 dining table, 1 book, 93.2ms
+0: 480x640 1 person, 1 dining table, 2 books, 93.9ms
+0: 480x640 1 person, 1 dining table, 2 books, 111.7ms
+0: 480x640 1 person, 1 dining table, 2 books, 84.9ms
+0: 480x640 1 person, 1 dining table, 2 books, 85.3ms
+0: 480x640 1 person, 2 books, 88.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 79.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 77.5ms
+0: 480x640 1 person, 1 fork, 1 dining table, 2 books, 82.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 79.7ms
+0: 480x640 1 person, 2 books, 84.0ms
+0: 480x640 1 person, 1 dining table, 2 books, 82.5ms
+0: 480x640 1 person, 1 dining table, 2 books, 79.8ms
+0: 480x640 1 person, 2 books, 1 scissors, 82.1ms
+0: 480x640 1 person, 1 dining table, 2 books, 94.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 77.9ms
+0: 480x640 1 person, 1 dining table, 2 books, 83.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 82.3ms
+0: 480x640 1 person, 1 dining table, 2 books, 86.2ms
+0: 480x640 1 person, 1 dining table, 1 book, 82.5ms
+0: 480x640 1 person, 1 dining table, 2 books, 78.8ms
+0: 480x640 1 person, 1 dining table, 2 books, 73.1ms
+0: 480x640 1 person, 1 dining table, 2 books, 75.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 78.5ms
+0: 480x640 1 person, 1 dining table, 2 books, 80.7ms
+0: 480x640 1 person, 2 books, 71.1ms
+0: 480x640 1 person, 1 dining table, 2 books, 80.2ms
+0: 480x640 1 person, 1 dining table, 2 books, 88.5ms
+0: 480x640 1 person, 1 dining table, 2 books, 81.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 74.6ms
+0: 480x640 1 person, 1 dining table, 2 books, 88.0ms
+0: 480x640 1 person, 1 dining table, 2 books, 86.8ms
+0: 480x640 1 person, 1 dining table, 2 books, 80.9ms
+0: 480x640 1 person, 1 dining table, 2 books, 88.1ms
+0: 480x640 1 person, 1 dining table, 2 books, 81.9ms
+0: 480x640 1 person, 1 dining table, 2 books, 83.8ms
+0: 480x640 1 person, 1 dining table, 2 books, 81.7ms
+0: 480x640 1 person, 1 dining table, 2 books, 79.6ms
+0: 480x640 1 person, 1 dining table, 2 books, 72.7ms
+0: 480x640 1 person, 1 dining table, 2 books, 85.2ms
+[StudySession] diag 19:27:16 conf=0.72 h/h0=1.03 move=0.040 drowsy=-
+0: 480x640 1 person, 1 dining table, 2 books, 85.8ms
+0: 480x640 1 person, 1 dining table, 2 books, 83.5ms
+0: 480x640 1 person, 1 dining table, 2 books, 71.6ms
+0: 480x640 1 person, 2 books, 76.6ms
+0: 480x640 1 person, 2 books, 79.1ms
+0: 480x640 1 person, 1 dining table, 2 books, 82.9ms
+0: 480x640 1 person, 1 dining table, 2 books, 74.1ms
+0: 480x640 1 person, 1 dining table, 2 books, 90.5ms
+0: 480x640 1 person, 1 dining table, 2 books, 76.8ms
+0: 480x640 1 person, 1 dining table, 2 books, 86.2ms
+0: 480x640 1 person, 2 books, 79.9ms
+0: 480x640 1 person, 1 dining table, 2 books, 75.3ms
+0: 480x640 1 person, 2 books, 92.6ms
+0: 480x640 1 person, 1 dining table, 2 books, 81.6ms
+0: 480x640 1 person, 1 dining table, 2 books, 80.5ms
+0: 480x640 1 person, 1 dining table, 2 books, 79.1ms
+0: 480x640 1 person, 2 books, 76.8ms
+0: 480x640 1 person, 1 dining table, 2 books, 78.3ms
+0: 480x640 1 person, 1 dining table, 2 books, 86.0ms
+0: 480x640 1 person, 1 dining table, 2 books, 75.5ms
+0: 480x640 1 person, 1 dining table, 2 books, 78.7ms
+0: 480x640 1 person, 1 dining table, 2 books, 74.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 91.0ms
+0: 480x640 1 person, 1 dining table, 2 books, 80.7ms
+0: 480x640 1 person, 1 dining table, 2 books, 80.7ms
+0: 480x640 1 person, 1 dining table, 2 books, 82.1ms
+0: 480x640 1 person, 1 dining table, 2 books, 81.5ms
+0: 480x640 1 person, 1 dining table, 2 books, 83.1ms
+0: 480x640 1 person, 1 dining table, 2 books, 72.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 80.6ms
+0: 480x640 1 person, 1 dining table, 2 books, 78.7ms
+0: 480x640 1 person, 1 dining table, 2 books, 73.3ms
+0: 480x640 1 person, 1 dining table, 2 books, 93.5ms
+0: 480x640 1 person, 1 dining table, 2 books, 81.0ms
+0: 480x640 1 person, 1 dining table, 2 books, 82.0ms
+0: 480x640 1 person, 1 dining table, 2 books, 90.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 78.1ms
+0: 480x640 1 person, 1 dining table, 2 books, 88.9ms
+0: 480x640 1 person, 1 dining table, 2 books, 73.9ms
+0: 480x640 1 person, 1 dining table, 2 books, 82.6ms
+0: 480x640 1 person, 1 dining table, 2 books, 100.0ms
+0: 480x640 1 person, 1 dining table, 2 books, 101.5ms
+0: 480x640 1 person, 1 dining table, 2 books, 95.5ms
+0: 480x640 1 person, 1 dining table, 1 book, 93.8ms
+0: 480x640 1 person, 1 dining table, 2 books, 104.3ms
+[StudySession] diag 19:27:21 conf=0.73 h/h0=1.02 move=0.020 drowsy=-
+0: 480x640 1 person, 1 dining table, 2 books, 88.9ms
+0: 480x640 1 person, 1 dining table, 2 books, 92.6ms
+0: 480x640 1 person, 1 dining table, 2 books, 85.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 83.7ms
+0: 480x640 1 person, 1 dining table, 2 books, 92.8ms
+0: 480x640 1 person, 1 dining table, 2 books, 110.2ms
+0: 480x640 1 person, 1 dining table, 2 books, 99.7ms
+0: 480x640 1 person, 1 dining table, 2 books, 113.0ms
+0: 480x640 1 person, 1 dining table, 2 books, 89.2ms
+0: 480x640 1 person, 1 dining table, 2 books, 101.1ms
+0: 480x640 1 person, 1 dining table, 2 books, 110.1ms
+0: 480x640 1 person, 1 dining table, 2 books, 106.6ms
+0: 480x640 1 person, 1 dining table, 2 books, 108.8ms
+0: 480x640 1 person, 1 dining table, 2 books, 106.9ms
+0: 480x640 1 person, 1 dining table, 2 books, 107.5ms
+0: 480x640 1 person, 1 dining table, 2 books, 100.8ms
+0: 480x640 1 person, 1 dining table, 2 books, 101.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 108.9ms
+0: 480x640 1 person, 1 dining table, 2 books, 116.3ms
+0: 480x640 1 person, 1 dining table, 2 books, 109.7ms
+0: 480x640 1 person, 1 dining table, 2 books, 125.7ms
+0: 480x640 1 person, 1 dining table, 2 books, 115.5ms
+0: 480x640 1 person, 1 dining table, 2 books, 115.8ms
+0: 480x640 1 person, 1 dining table, 2 books, 109.6ms
+0: 480x640 1 person, 1 dining table, 2 books, 200.3ms
+0: 480x640 1 person, 1 dining table, 2 books, 225.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 187.9ms
+0: 480x640 1 person, 1 dining table, 2 books, 152.8ms
+0: 480x640 1 person, 1 dining table, 2 books, 132.5ms
+0: 480x640 1 person, 1 dining table, 2 books, 88.2ms
+0: 480x640 1 person, 1 dining table, 2 books, 98.3ms
+0: 480x640 1 person, 1 dining table, 2 books, 1 scissors, 92.3ms
+0: 480x640 1 person, 1 dining table, 2 books, 1 scissors, 93.2ms
+0: 480x640 1 person, 1 dining table, 2 books, 103.1ms
+0: 480x640 1 person, 1 book, 105.4ms
+[StudySession] diag 19:27:26 conf=0.79 h/h0=0.99 move=0.023 drowsy=-
+0: 480x640 1 person, 1 cell phone, 1 book, 104.5ms
+0: 480x640 1 person, 1 book, 107.1ms
+0: 480x640 1 person, 1 remote, 2 books, 113.4ms
+0: 480x640 1 person, 2 books, 119.6ms
+0: 480x640 1 person, 1 book, 117.1ms
+0: 480x640 1 person, 1 book, 108.1ms
+0: 480x640 1 person, 1 dog, 2 books, 118.5ms
+0: 480x640 1 person, 2 books, 116.0ms
+0: 480x640 1 person, 1 book, 115.7ms
+0: 480x640 1 person, 2 books, 106.6ms
+0: 480x640 1 person, 2 books, 106.4ms
+0: 480x640 1 person, 2 books, 110.8ms
+0: 480x640 1 person, 1 cell phone, 1 book, 107.7ms
+0: 480x640 1 person, 2 books, 107.2ms
+0: 480x640 1 person, 1 laptop, 2 books, 108.8ms
+0: 480x640 1 person, 2 books, 105.5ms
+0: 480x640 1 person, 2 books, 109.0ms
+0: 480x640 1 person, 1 book, 112.9ms
+0: 480x640 1 person, 1 knife, 1 laptop, 2 books, 114.7ms
+0: 480x640 1 person, 1 book, 105.9ms
+0: 480x640 1 person, 1 book, 111.7ms
+0: 480x640 1 person, 1 book, 106.3ms
+0: 480x640 1 person, 1 laptop, 2 books, 106.7ms
+0: 480x640 1 person, 1 laptop, 2 books, 110.8ms
+0: 480x640 1 person, 1 backpack, 2 books, 104.7ms
+0: 480x640 1 person, 2 books, 111.7ms
+0: 480x640 1 person, 2 books, 107.3ms
+0: 480x640 1 person, 2 books, 109.7ms
+0: 480x640 1 person, 1 laptop, 2 books, 99.5ms
+0: 480x640 1 person, 1 laptop, 1 book, 113.5ms
+0: 480x640 1 person, 1 book, 106.8ms
+0: 480x640 1 person, 1 book, 100.6ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 1 book, 107.4ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 1 book, 109.5ms
+0: 480x640 1 person, 1 dining table, 1 book, 112.9ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 1 book, 107.8ms
+[StudySession] diag 19:27:31 conf=0.65 h/h0=0.98 move=0.161 drowsy=-
+0: 480x640 1 person, 1 dining table, 1 laptop, 1 book, 103.7ms
+0: 480x640 1 person, 1 dining table, 1 book, 106.2ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 1 book, 108.2ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 1 book, 99.0ms
+0: 480x640 1 person, 1 laptop, 1 book, 111.4ms
+0: 480x640 1 person, 1 laptop, 1 book, 106.7ms
+0: 480x640 1 person, 1 laptop, 1 book, 111.5ms
+0: 480x640 1 person, 1 laptop, 1 book, 110.2ms
+0: 480x640 1 person, 1 laptop, 1 book, 108.4ms
+0: 480x640 1 person, 1 laptop, 1 book, 109.2ms
+0: 480x640 1 laptop, 1 book, 115.3ms
+0: 480x640 1 person, 1 laptop, 1 book, 107.4ms
+0: 480x640 1 person, 1 laptop, 1 book, 108.7ms
+0: 480x640 1 person, 1 laptop, 1 book, 104.8ms
+0: 480x640 1 person, 1 laptop, 1 book, 103.0ms
+0: 480x640 1 person, 1 laptop, 1 book, 101.6ms
+0: 480x640 1 person, 1 laptop, 1 book, 99.7ms
+0: 480x640 1 person, 1 laptop, 105.9ms
+0: 480x640 1 person, 1 laptop, 97.3ms
+0: 480x640 1 person, 1 laptop, 1 book, 99.3ms
+0: 480x640 1 person, 1 laptop, 1 book, 112.0ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 1 book, 97.6ms
+0: 480x640 1 person, 1 laptop, 1 book, 99.3ms
+0: 480x640 1 person, 1 laptop, 1 book, 106.3ms
+0: 480x640 1 person, 1 laptop, 1 book, 105.2ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 101.2ms
+0: 480x640 1 person, 1 laptop, 107.4ms
+0: 480x640 1 person, 1 laptop, 95.8ms
+0: 480x640 1 person, 1 laptop, 101.4ms
+0: 480x640 1 person, 1 laptop, 101.8ms
+0: 480x640 1 person, 1 laptop, 104.8ms
+0: 480x640 1 person, 1 laptop, 97.0ms
+0: 480x640 1 person, 1 laptop, 1 book, 108.6ms
+0: 480x640 1 person, 1 laptop, 105.3ms
+0: 480x640 1 person, 1 laptop, 102.7ms
+0: 480x640 1 person, 1 chair, 1 laptop, 99.0ms
+0: 480x640 1 person, 1 laptop, 96.3ms
+0: 480x640 1 person, 1 laptop, 102.0ms
+[StudySession] diag 19:27:37 conf=0.58 h/h0=1.22 move=0.162 drowsy=-
+0: 480x640 1 person, 1 laptop, 94.9ms
+0: 480x640 1 person, 1 laptop, 104.2ms
+0: 480x640 1 person, 1 laptop, 109.1ms
+0: 480x640 1 person, 1 laptop, 106.0ms
+0: 480x640 1 person, 1 laptop, 108.3ms
+0: 480x640 1 person, 1 laptop, 112.3ms
+0: 480x640 1 person, 1 laptop, 101.4ms
+0: 480x640 1 person, 1 laptop, 99.9ms
+0: 480x640 1 person, 1 laptop, 100.6ms
+0: 480x640 1 person, 1 laptop, 103.9ms
+0: 480x640 1 person, 1 laptop, 107.7ms
+0: 480x640 1 person, 1 laptop, 109.5ms
+0: 480x640 1 person, 1 laptop, 97.8ms
+0: 480x640 1 person, 1 laptop, 93.9ms
+0: 480x640 1 person, 1 laptop, 81.8ms
+0: 480x640 1 person, 1 laptop, 80.1ms
+0: 480x640 1 person, 1 laptop, 75.8ms
+0: 480x640 1 person, 1 laptop, 87.0ms
+0: 480x640 1 person, 1 laptop, 84.5ms
+0: 480x640 1 person, 1 laptop, 90.7ms
+0: 480x640 1 person, 1 laptop, 112.9ms
+0: 480x640 1 person, 1 laptop, 99.6ms
+0: 480x640 1 person, 1 laptop, 111.5ms
+0: 480x640 1 person, 1 laptop, 97.6ms
+0: 480x640 1 person, 1 laptop, 95.9ms
+0: 480x640 1 person, 1 laptop, 102.7ms
+0: 480x640 1 person, 1 laptop, 97.5ms
+0: 480x640 1 person, 1 laptop, 102.1ms
+0: 480x640 1 person, 1 laptop, 102.4ms
+0: 480x640 1 person, 1 chair, 1 laptop, 102.4ms
+0: 480x640 1 person, 1 laptop, 104.8ms
+0: 480x640 1 person, 1 laptop, 91.7ms
+0: 480x640 1 person, 1 laptop, 100.4ms
+0: 480x640 1 person, 1 laptop, 103.3ms
+0: 480x640 1 person, 1 laptop, 103.5ms
+0: 480x640 1 person, 1 laptop, 104.7ms
+0: 480x640 1 person, 1 laptop, 106.0ms
+0: 480x640 1 person, 1 laptop, 96.3ms
+0: 480x640 1 person, 1 chair, 1 laptop, 102.9ms
+[StudySession] diag 19:27:42 conf=0.59 h/h0=1.28 move=0.139 drowsy=-
+0: 480x640 1 person, 1 laptop, 98.4ms
+0: 480x640 1 person, 1 laptop, 109.0ms
+0: 480x640 1 person, 1 laptop, 105.8ms
+0: 480x640 1 person, 1 laptop, 103.7ms
+0: 480x640 1 person, 1 laptop, 104.1ms
+0: 480x640 1 person, 1 chair, 1 laptop, 111.8ms
+0: 480x640 1 person, 1 laptop, 103.9ms
+0: 480x640 1 person, 1 laptop, 100.8ms
+0: 480x640 1 person, 1 laptop, 99.2ms
+0: 480x640 1 person, 1 laptop, 104.0ms
+0: 480x640 1 person, 1 laptop, 100.6ms
+0: 480x640 1 person, 1 laptop, 105.3ms
+0: 480x640 1 person, 1 laptop, 103.5ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 111.7ms
+0: 480x640 1 person, 1 laptop, 114.5ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 118.0ms
+0: 480x640 1 person, 1 laptop, 117.6ms
+0: 480x640 1 person, 1 laptop, 122.3ms
+0: 480x640 1 person, 1 laptop, 118.8ms
+0: 480x640 1 person, 1 laptop, 110.3ms
+0: 480x640 1 person, 1 laptop, 103.2ms
+0: 480x640 1 person, 1 laptop, 107.1ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 100.4ms
+0: 480x640 1 person, 1 laptop, 112.2ms
+0: 480x640 1 person, 1 laptop, 104.5ms
+0: 480x640 1 person, 1 laptop, 101.8ms
+0: 480x640 1 person, 1 chair, 1 laptop, 110.5ms
+0: 480x640 1 person, 1 laptop, 111.1ms
+0: 480x640 1 person, 1 laptop, 114.0ms
+0: 480x640 1 person, 1 laptop, 109.1ms
+0: 480x640 1 person, 1 laptop, 106.6ms
+0: 480x640 1 person, 1 chair, 1 laptop, 113.8ms
+0: 480x640 1 person, 1 laptop, 103.9ms
+0: 480x640 1 person, 1 laptop, 111.4ms
+0: 480x640 1 person, 1 laptop, 113.3ms
+0: 480x640 1 person, 1 laptop, 108.8ms
+[StudySession] diag 19:27:47 conf=0.52 h/h0=1.29 move=0.043 drowsy=cond 10s
+0: 480x640 1 person, 1 laptop, 110.5ms
+0: 480x640 1 person, 1 laptop, 105.8ms
+0: 480x640 1 person, 1 laptop, 113.5ms
+0: 480x640 1 person, 1 laptop, 105.6ms
+0: 480x640 1 person, 1 laptop, 111.8ms
+0: 480x640 1 person, 1 chair, 1 laptop, 120.3ms
+0: 480x640 1 person, 1 laptop, 110.6ms
+0: 480x640 1 person, 1 laptop, 107.7ms
+0: 480x640 1 person, 1 laptop, 110.2ms
+0: 480x640 1 person, 1 laptop, 108.6ms
+0: 480x640 1 person, 1 laptop, 107.6ms
+0: 480x640 1 person, 1 laptop, 109.6ms
+0: 480x640 1 person, 1 laptop, 112.5ms
+0: 480x640 1 person, 1 laptop, 109.6ms
+0: 480x640 1 person, 1 laptop, 105.9ms
+0: 480x640 1 person, 1 laptop, 106.3ms
+0: 480x640 1 person, 1 laptop, 114.3ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 107.1ms
+0: 480x640 1 person, 1 laptop, 112.7ms
+0: 480x640 1 person, 1 laptop, 110.9ms
+0: 480x640 1 person, 1 laptop, 111.9ms
+0: 480x640 1 person, 1 laptop, 109.6ms
+0: 480x640 1 person, 1 laptop, 108.0ms
+0: 480x640 1 person, 1 laptop, 110.2ms
+0: 480x640 1 person, 1 laptop, 109.0ms
+0: 480x640 1 person, 1 laptop, 107.5ms
+0: 480x640 1 person, 1 laptop, 109.8ms
+0: 480x640 1 person, 1 chair, 1 laptop, 99.6ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 107.5ms
+0: 480x640 1 person, 1 laptop, 1 book, 99.2ms
+0: 480x640 1 person, 1 laptop, 1 book, 102.3ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 109.1ms
+0: 480x640 1 person, 1 laptop, 1 book, 114.3ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 105.8ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 115.7ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 107.1ms
+[StudySession] diag 19:27:52 conf=0.52 h/h0=1.29 move=0.041 drowsy=cond 15s
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 108.3ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 111.7ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 104.0ms
+0: 480x640 1 person, 1 laptop, 1 book, 111.9ms
+0: 480x640 1 person, 1 laptop, 1 book, 113.3ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 113.7ms
+0: 480x640 1 person, 1 laptop, 1 book, 109.1ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 1 book, 109.0ms
+0: 480x640 1 person, 1 laptop, 1 book, 104.6ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 105.6ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 cell phone, 1 book, 108.6ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 1 book, 116.0ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 105.3ms
+0: 480x640 1 person, 1 laptop, 1 book, 111.8ms
+0: 480x640 1 person, 1 laptop, 1 book, 106.1ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 103.1ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 cell phone, 1 book, 113.3ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 1 book, 110.3ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 102.6ms
+0: 480x640 1 person, 1 laptop, 1 book, 105.0ms
+0: 480x640 1 person, 1 laptop, 1 book, 109.5ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 94.3ms
+0: 480x640 1 person, 1 laptop, 1 book, 104.6ms
+0: 480x640 1 person, 1 laptop, 1 book, 103.3ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 103.2ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 cell phone, 1 book, 99.8ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 104.2ms
+0: 480x640 1 person, 1 book, 101.6ms
+0: 480x640 1 person, 1 laptop, 1 book, 102.6ms
+0: 480x640 1 person, 1 laptop, 1 book, 98.5ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 100.7ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 101.4ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 99.0ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 99.2ms
+0: 480x640 1 person, 1 laptop, 1 book, 107.0ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 99.5ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 101.0ms
+[StudySession] diag 19:27:57 conf=0.59 h/h0=1.30 move=0.041 drowsy=active
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 100.6ms
+0: 480x640 1 person, 1 laptop, 1 book, 101.4ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 104.4ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 105.0ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 107.5ms
+0: 480x640 1 person, 1 laptop, 1 book, 101.7ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 105.2ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 105.7ms
+0: 480x640 1 person, 1 laptop, 1 book, 102.7ms
+0: 480x640 1 person, 1 laptop, 1 book, 101.9ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 98.4ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 103.3ms
+0: 480x640 1 person, 1 laptop, 1 book, 107.7ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 100.2ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 109.7ms
+0: 480x640 1 person, 1 laptop, 1 book, 99.6ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 101.4ms
+0: 480x640 1 person, 1 cat, 1 chair, 1 laptop, 1 book, 104.1ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 105.3ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 104.7ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 102.9ms
+0: 480x640 1 person, 1 laptop, 1 book, 108.3ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 114.3ms
+0: 480x640 1 person, 1 laptop, 1 book, 109.6ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 104.4ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 98.2ms
+0: 480x640 1 person, 1 laptop, 1 book, 102.5ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 109.0ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 cell phone, 1 book, 102.2ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 107.8ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 108.9ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 107.8ms
+0: 480x640 1 person, 1 laptop, 1 book, 107.1ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 102.4ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 108.7ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 107.6ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 104.2ms
+[StudySession] diag 19:28:02 conf=0.56 h/h0=1.30 move=0.036 drowsy=active
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 98.7ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 book, 111.3ms
+0: 480x640 1 person, 1 laptop, 100.7ms
+0: 480x640 1 person, 1 laptop, 104.9ms
+0: 480x640 1 person, 1 laptop, 108.0ms
+0: 480x640 1 person, 1 chair, 1 laptop, 110.2ms
+0: 480x640 1 person, 1 chair, 1 laptop, 98.6ms
+0: 480x640 1 person, 1 laptop, 104.1ms
+0: 480x640 1 person, 1 laptop, 104.4ms
+0: 480x640 1 person, 1 laptop, 104.9ms
+0: 480x640 1 person, 1 laptop, 103.5ms
+0: 480x640 1 person, 1 laptop, 101.4ms
+0: 480x640 1 person, 1 laptop, 112.4ms
+0: 480x640 1 person, 1 laptop, 110.2ms
+0: 480x640 1 person, 1 laptop, 108.2ms
+0: 480x640 1 person, 1 laptop, 108.2ms
+0: 480x640 1 person, 1 laptop, 102.9ms
+0: 480x640 1 person, 1 laptop, 105.5ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 101.1ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 101.6ms
+0: 480x640 1 person, 1 laptop, 104.2ms
+0: 480x640 1 person, 1 laptop, 104.4ms
+0: 480x640 1 person, 1 laptop, 101.6ms
+0: 480x640 1 person, 1 laptop, 99.0ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 109.4ms
+0: 480x640 1 person, 1 laptop, 102.7ms
+0: 480x640 1 person, 1 laptop, 108.5ms
+0: 480x640 1 person, 1 laptop, 107.5ms
+0: 480x640 1 person, 1 laptop, 100.4ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 103.3ms
+0: 480x640 1 person, 1 laptop, 98.3ms
+0: 480x640 1 person, 1 laptop, 101.0ms
+0: 480x640 1 person, 1 laptop, 98.5ms
+0: 480x640 1 person, 1 laptop, 95.8ms
+0: 480x640 1 person, 1 laptop, 81.7ms
+0: 480x640 1 person, 1 chair, 1 laptop, 90.7ms
+0: 480x640 1 person, 1 laptop, 82.2ms
+0: 480x640 1 person, 1 laptop, 82.6ms
+[StudySession] diag 19:28:07 conf=0.53 h/h0=1.29 move=0.013 drowsy=active
+0: 480x640 1 person, 1 laptop, 89.9ms
+0: 480x640 1 person, 1 laptop, 81.2ms
+0: 480x640 1 person, 1 laptop, 78.8ms
+0: 480x640 1 person, 1 laptop, 82.5ms
+0: 480x640 1 person, 1 laptop, 80.5ms
+0: 480x640 1 person, 1 laptop, 86.8ms
+0: 480x640 1 person, 1 laptop, 92.6ms
+0: 480x640 1 person, 1 laptop, 78.1ms
+0: 480x640 1 person, 1 laptop, 77.5ms
+0: 480x640 1 person, 1 laptop, 78.5ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 84.3ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 78.4ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 82.3ms
+0: 480x640 1 person, 1 laptop, 84.9ms
+0: 480x640 1 person, 1 laptop, 94.0ms
+0: 480x640 1 person, 1 laptop, 97.0ms
+0: 480x640 1 person, 1 laptop, 96.0ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 90.8ms
+0: 480x640 1 person, 1 laptop, 85.4ms
+0: 480x640 1 person, 1 laptop, 78.1ms
+0: 480x640 1 person, 1 laptop, 81.5ms
+0: 480x640 1 person, 1 laptop, 86.8ms
+0: 480x640 1 person, 1 laptop, 81.1ms
+0: 480x640 1 person, 1 laptop, 82.0ms
+0: 480x640 1 person, 1 laptop, 86.7ms
+0: 480x640 1 person, 1 laptop, 92.5ms
+0: 480x640 1 person, 1 laptop, 85.1ms
+0: 480x640 1 person, 1 laptop, 82.6ms
+0: 480x640 1 person, 1 laptop, 95.6ms
+0: 480x640 1 person, 1 laptop, 88.4ms
+0: 480x640 1 person, 1 laptop, 92.2ms
+0: 480x640 1 person, 1 laptop, 84.5ms
+0: 480x640 1 person, 1 laptop, 87.2ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 86.5ms
+0: 480x640 1 person, 1 laptop, 84.0ms
+0: 480x640 1 person, 1 laptop, 79.2ms
+0: 480x640 1 person, 1 laptop, 80.7ms
+0: 480x640 1 person, 1 laptop, 89.0ms
+0: 480x640 1 person, 1 laptop, 78.7ms
+0: 480x640 1 person, 1 chair, 1 laptop, 83.3ms
+0: 480x640 1 person, 1 chair, 1 laptop, 90.9ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 cell phone, 100.1ms
+0: 480x640 1 person, 1 chair, 1 laptop, 86.7ms
+0: 480x640 1 person, 1 laptop, 79.9ms
+[StudySession] diag 19:28:12 conf=0.58 h/h0=1.30 move=0.036 drowsy=active
+0: 480x640 1 person, 1 laptop, 78.3ms
+0: 480x640 1 person, 1 laptop, 87.9ms
+0: 480x640 1 person, 1 laptop, 73.5ms
+0: 480x640 1 person, 1 laptop, 76.5ms
+0: 480x640 1 person, 1 laptop, 80.0ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 95.1ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 85.1ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 77.9ms
+0: 480x640 1 person, 1 chair, 1 laptop, 78.3ms
+0: 480x640 1 person, 1 laptop, 74.2ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 78.0ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 96.3ms
+0: 480x640 1 person, 1 laptop, 89.0ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 90.8ms
+0: 480x640 1 person, 1 laptop, 108.9ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 98.5ms
+0: 480x640 1 person, 1 laptop, 75.0ms
+0: 480x640 1 person, 1 laptop, 72.5ms
+0: 480x640 1 person, 1 laptop, 78.4ms
+0: 480x640 1 person, 1 laptop, 78.6ms
+0: 480x640 1 person, 1 laptop, 76.9ms
+0: 480x640 1 person, 1 laptop, 78.0ms
+0: 480x640 1 person, 1 laptop, 85.4ms
+0: 480x640 1 person, 1 laptop, 87.7ms
+0: 480x640 1 person, 1 laptop, 77.1ms
+0: 480x640 1 person, 1 laptop, 82.7ms
+0: 480x640 1 person, 1 laptop, 78.9ms
+0: 480x640 1 person, 1 laptop, 79.9ms
+0: 480x640 1 person, 1 laptop, 95.0ms
+0: 480x640 1 person, 1 laptop, 99.9ms
+0: 480x640 1 person, 1 laptop, 80.9ms
+0: 480x640 1 person, 1 laptop, 82.9ms
+0: 480x640 1 person, 1 laptop, 82.9ms
+0: 480x640 1 person, 1 laptop, 77.2ms
+0: 480x640 1 person, 1 laptop, 71.7ms
+0: 480x640 1 person, 1 laptop, 79.0ms
+0: 480x640 1 person, 1 laptop, 64.3ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 80.9ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 74.8ms
+0: 480x640 1 person, 1 laptop, 79.8ms
+0: 480x640 1 person, 1 laptop, 76.1ms
+0: 480x640 1 person, 1 laptop, 89.5ms
+0: 480x640 1 person, 1 laptop, 84.3ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 83.8ms
+0: 480x640 1 person, 1 laptop, 82.6ms
+[StudySession] diag 19:28:17 conf=0.53 h/h0=1.29 move=0.036 drowsy=active
+0: 480x640 1 person, 1 laptop, 92.1ms
+0: 480x640 1 person, 1 laptop, 82.2ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 90.7ms
+0: 480x640 1 person, 1 laptop, 85.2ms
+0: 480x640 1 person, 1 laptop, 82.6ms
+0: 480x640 1 person, 1 laptop, 94.7ms
+0: 480x640 1 person, 1 laptop, 85.3ms
+0: 480x640 1 person, 1 laptop, 80.9ms
+0: 480x640 1 person, 1 laptop, 80.9ms
+0: 480x640 1 person, 1 laptop, 70.5ms
+0: 480x640 1 person, 1 laptop, 79.9ms
+0: 480x640 1 person, 1 chair, 1 laptop, 79.8ms
+0: 480x640 1 person, 1 chair, 1 laptop, 76.3ms
+0: 480x640 1 person, 1 laptop, 77.9ms
+0: 480x640 1 person, 1 laptop, 89.0ms
+0: 480x640 1 person, 1 laptop, 85.1ms
+0: 480x640 1 person, 1 laptop, 76.4ms
+0: 480x640 1 person, 1 laptop, 88.7ms
+0: 480x640 1 person, 1 laptop, 77.9ms
+0: 480x640 1 person, 1 laptop, 79.7ms
+0: 480x640 1 person, 1 laptop, 71.5ms
+0: 480x640 1 person, 1 laptop, 69.2ms
+0: 480x640 1 person, 1 laptop, 74.2ms
+0: 480x640 1 person, 1 laptop, 81.1ms
+0: 480x640 1 person, 1 laptop, 89.8ms
+0: 480x640 1 person, 1 laptop, 93.8ms
+0: 480x640 1 person, 1 laptop, 86.7ms
+0: 480x640 1 person, 1 laptop, 77.5ms
+0: 480x640 1 person, 1 laptop, 85.2ms
+0: 480x640 1 person, 1 laptop, 80.6ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 91.2ms
+0: 480x640 1 person, 1 laptop, 84.2ms
+0: 480x640 1 person, 1 laptop, 80.4ms
+0: 480x640 1 person, 1 laptop, 84.8ms
+0: 480x640 1 person, 1 chair, 1 laptop, 87.0ms
+0: 480x640 1 person, 1 laptop, 81.1ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 82.0ms
+0: 480x640 1 person, 1 laptop, 81.1ms
+0: 480x640 1 person, 1 chair, 1 laptop, 84.6ms
+0: 480x640 1 person, 1 laptop, 89.1ms
+0: 480x640 1 person, 1 laptop, 83.3ms
+0: 480x640 1 person, 1 laptop, 83.7ms
+0: 480x640 1 person, 1 laptop, 85.7ms
+0: 480x640 1 person, 1 laptop, 86.9ms
+0: 480x640 1 person, 1 laptop, 79.1ms
+[StudySession] diag 19:28:22 conf=0.49 h/h0=1.30 move=0.032 drowsy=active
+0: 480x640 1 person, 1 laptop, 81.1ms
+0: 480x640 1 person, 1 laptop, 81.3ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 85.0ms
+0: 480x640 1 person, 1 laptop, 89.4ms
+0: 480x640 1 person, 1 laptop, 78.8ms
+0: 480x640 1 person, 1 laptop, 95.9ms
+0: 480x640 1 person, 1 laptop, 95.7ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 101.4ms
+0: 480x640 1 person, 1 laptop, 86.7ms
+0: 480x640 1 person, 1 laptop, 79.5ms
+0: 480x640 1 person, 1 laptop, 87.3ms
+0: 480x640 1 person, 1 laptop, 93.4ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 99.7ms
+0: 480x640 1 person, 1 laptop, 71.0ms
+0: 480x640 1 person, 1 laptop, 80.4ms
+0: 480x640 1 person, 1 laptop, 78.4ms
+0: 480x640 1 person, 1 laptop, 81.6ms
+0: 480x640 1 person, 1 chair, 1 laptop, 86.5ms
+0: 480x640 1 person, 1 chair, 1 laptop, 96.3ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 80.4ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 81.4ms
+0: 480x640 1 person, 1 laptop, 86.3ms
+0: 480x640 1 person, 1 laptop, 87.6ms
+0: 480x640 1 person, 1 laptop, 86.7ms
+0: 480x640 1 person, 1 laptop, 80.5ms
+0: 480x640 1 person, 1 laptop, 63.6ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 88.2ms
+0: 480x640 1 person, 1 laptop, 78.6ms
+0: 480x640 1 person, 1 chair, 1 laptop, 83.1ms
+0: 480x640 1 person, 1 chair, 1 laptop, 76.2ms
+0: 480x640 1 person, 1 laptop, 84.0ms
+0: 480x640 1 person, 1 laptop, 70.6ms
+0: 480x640 1 person, 1 laptop, 84.1ms
+0: 480x640 1 person, 1 chair, 1 laptop, 79.8ms
+0: 480x640 1 person, 1 laptop, 81.3ms
+0: 480x640 1 person, 1 laptop, 77.0ms
+0: 480x640 1 person, 1 laptop, 91.5ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 81.4ms
+0: 480x640 1 person, 1 laptop, 79.7ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 74.6ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 75.7ms
+0: 480x640 1 person, 1 chair, 1 laptop, 85.6ms
+0: 480x640 1 person, 1 laptop, 96.5ms
+0: 480x640 1 person, 1 laptop, 84.4ms
+0: 480x640 1 person, 1 laptop, 69.4ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 81.1ms
+[StudySession] diag 19:28:27 conf=0.54 h/h0=1.28 move=0.032 drowsy=active
+0: 480x640 1 person, 1 laptop, 83.7ms
+0: 480x640 1 person, 1 chair, 1 laptop, 1 cell phone, 86.5ms
+0: 480x640 1 person, 1 laptop, 91.5ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 95.3ms
+0: 480x640 1 person, 1 laptop, 89.8ms
+0: 480x640 1 person, 1 laptop, 83.3ms
+0: 480x640 1 person, 1 laptop, 81.8ms
+0: 480x640 1 person, 1 laptop, 72.5ms
+0: 480x640 1 person, 1 laptop, 83.6ms
+0: 480x640 1 person, 1 laptop, 84.0ms
+0: 480x640 1 person, 1 laptop, 90.6ms
+0: 480x640 1 person, 1 laptop, 80.1ms
+0: 480x640 1 person, 1 laptop, 77.8ms
+0: 480x640 1 person, 1 laptop, 80.1ms
+0: 480x640 1 person, 1 laptop, 87.5ms
+0: 480x640 1 person, 1 laptop, 80.4ms
+0: 480x640 1 person, 1 laptop, 79.5ms
+0: 480x640 1 person, 1 laptop, 84.4ms
+0: 480x640 1 person, 1 laptop, 64.2ms
+0: 480x640 1 person, 1 laptop, 85.2ms
+0: 480x640 1 person, 1 laptop, 71.2ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 93.9ms
+0: 480x640 1 person, 1 laptop, 86.9ms
+0: 480x640 1 person, 1 laptop, 84.8ms
+0: 480x640 1 person, 1 laptop, 76.3ms
+0: 480x640 1 person, 1 laptop, 79.0ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 73.9ms
+0: 480x640 1 person, 1 laptop, 75.1ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 80.3ms
+0: 480x640 1 person, 1 laptop, 77.1ms
+0: 480x640 1 person, 1 laptop, 77.5ms
+0: 480x640 1 person, 1 laptop, 80.4ms
+0: 480x640 1 person, 1 laptop, 84.3ms
+0: 480x640 1 person, 1 laptop, 76.1ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 79.8ms
+0: 480x640 1 person, 1 laptop, 79.2ms
+0: 480x640 1 person, 1 laptop, 78.6ms
+0: 480x640 1 person, 1 laptop, 89.6ms
+0: 480x640 1 person, 1 laptop, 81.9ms
+0: 480x640 1 person, 1 laptop, 79.8ms
+0: 480x640 1 person, 1 laptop, 68.6ms
+0: 480x640 1 person, 1 laptop, 81.2ms
+0: 480x640 1 person, 1 laptop, 84.3ms
+0: 480x640 1 person, 1 laptop, 72.4ms
+0: 480x640 1 person, 1 laptop, 77.1ms
+0: 480x640 1 person, 1 laptop, 79.2ms
+[StudySession] diag 19:28:32 conf=0.53 h/h0=1.29 move=0.032 drowsy=active
+0: 480x640 1 person, 1 laptop, 85.6ms
+0: 480x640 1 person, 1 chair, 1 laptop, 84.5ms
+0: 480x640 1 person, 1 laptop, 80.0ms
+0: 480x640 1 person, 1 laptop, 80.5ms
+0: 480x640 1 person, 1 laptop, 89.8ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 83.4ms
+0: 480x640 1 person, 1 laptop, 79.5ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 87.9ms
+0: 480x640 1 person, 1 laptop, 84.5ms
+0: 480x640 1 person, 1 chair, 1 laptop, 83.9ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 85.5ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 72.4ms
+0: 480x640 1 person, 1 laptop, 83.4ms
+0: 480x640 1 person, 1 laptop, 89.3ms
+0: 480x640 1 person, 1 laptop, 87.3ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 82.0ms
+0: 480x640 1 person, 1 laptop, 73.9ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 83.8ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 80.7ms
+0: 480x640 1 person, 1 laptop, 86.2ms
+0: 480x640 1 person, 1 laptop, 84.3ms
+0: 480x640 1 person, 1 laptop, 81.2ms
+0: 480x640 1 person, 1 laptop, 81.9ms
+0: 480x640 1 person, 1 laptop, 86.8ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 79.1ms
+0: 480x640 1 person, 1 laptop, 81.1ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 82.9ms
+0: 480x640 1 person, 1 laptop, 75.8ms
+0: 480x640 1 person, 1 laptop, 90.4ms
+0: 480x640 1 person, 1 laptop, 88.7ms
+0: 480x640 1 person, 1 laptop, 76.1ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 79.4ms
+0: 480x640 1 person, 1 laptop, 92.0ms
+0: 480x640 1 person, 1 laptop, 99.7ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 92.1ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 90.6ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 93.1ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 93.4ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 87.4ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 84.0ms
+0: 480x640 1 person, 1 laptop, 88.8ms
+0: 480x640 1 person, 1 laptop, 83.3ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 95.9ms
+0: 480x640 1 person, 1 laptop, 86.7ms
+[StudySession] diag 19:28:37 conf=0.51 h/h0=1.29 move=0.034 drowsy=active
+0: 480x640 1 person, 1 laptop, 98.1ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 92.6ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 99.5ms
+0: 480x640 1 person, 1 laptop, 92.9ms
+0: 480x640 1 person, 1 laptop, 89.5ms
+0: 480x640 1 person, 1 laptop, 99.2ms
+0: 480x640 1 person, 1 laptop, 94.4ms
+0: 480x640 1 person, 1 laptop, 92.9ms
+0: 480x640 1 person, 1 laptop, 80.7ms
+0: 480x640 1 person, 1 laptop, 87.8ms
+0: 480x640 1 person, 1 laptop, 85.1ms
+0: 480x640 1 person, 1 chair, 1 laptop, 88.7ms
+0: 480x640 1 person, 1 laptop, 85.8ms
+0: 480x640 1 person, 1 laptop, 87.4ms
+0: 480x640 1 person, 1 laptop, 87.0ms
+0: 480x640 1 person, 1 laptop, 82.9ms
+0: 480x640 1 person, 1 laptop, 85.5ms
+0: 480x640 1 person, 1 laptop, 81.0ms
+0: 480x640 1 person, 1 laptop, 80.0ms
+0: 480x640 1 person, 1 laptop, 87.3ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 83.5ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 83.8ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 82.7ms
+0: 480x640 1 person, 1 laptop, 78.6ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 75.9ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 85.1ms
+0: 480x640 1 person, 1 laptop, 84.4ms
+0: 480x640 1 person, 1 laptop, 75.9ms
+0: 480x640 1 person, 1 laptop, 77.4ms
+0: 480x640 1 person, 1 laptop, 81.8ms
+0: 480x640 1 person, 1 laptop, 72.6ms
+0: 480x640 1 person, 1 laptop, 93.1ms
+0: 480x640 1 person, 1 laptop, 83.3ms
+0: 480x640 1 person, 1 laptop, 84.3ms
+0: 480x640 1 person, 1 laptop, 78.0ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 89.5ms
+0: 480x640 1 person, 1 laptop, 81.9ms
+0: 480x640 1 person, 1 laptop, 81.5ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 80.2ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 78.8ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 72.8ms
+0: 480x640 1 person, 1 laptop, 96.9ms
+0: 480x640 1 person, 1 laptop, 117.0ms
+[StudySession] diag 19:28:42 conf=0.57 h/h0=1.29 move=0.035 drowsy=active
+0: 480x640 1 person, 1 laptop, 102.4ms
+0: 480x640 1 person, 1 laptop, 90.5ms
+0: 480x640 1 person, 1 laptop, 77.5ms
+0: 480x640 1 person, 1 laptop, 84.7ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 89.7ms
+0: 480x640 1 person, 1 laptop, 81.2ms
+0: 480x640 1 person, 1 laptop, 77.0ms
+0: 480x640 1 person, 1 laptop, 76.2ms
+0: 480x640 1 person, 1 laptop, 84.7ms
+0: 480x640 1 person, 1 laptop, 79.1ms
+0: 480x640 1 person, 1 laptop, 75.3ms
+0: 480x640 1 person, 1 laptop, 76.2ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 79.8ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 80.7ms
+0: 480x640 1 person, 1 laptop, 84.9ms
+0: 480x640 1 person, 1 laptop, 76.2ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 71.2ms
+0: 480x640 1 person, 1 laptop, 73.7ms
+0: 480x640 1 person, 1 laptop, 94.3ms
+0: 480x640 1 person, 1 laptop, 106.8ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 80.9ms
+0: 480x640 1 person, 1 laptop, 85.0ms
+0: 480x640 1 person, 1 laptop, 83.7ms
+0: 480x640 1 person, 1 laptop, 88.4ms
+0: 480x640 1 person, 1 laptop, 84.6ms
+0: 480x640 1 person, 1 laptop, 80.2ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 81.0ms
+0: 480x640 1 person, 1 laptop, 84.5ms
+0: 480x640 1 person, 1 laptop, 83.7ms
+0: 480x640 1 person, 1 laptop, 80.1ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 84.9ms
+0: 480x640 1 person, 1 laptop, 73.1ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 82.9ms
+0: 480x640 1 person, 1 laptop, 77.4ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 78.0ms
+0: 480x640 1 person, 1 laptop, 74.4ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 79.4ms
+0: 480x640 1 person, 1 laptop, 82.8ms
+0: 480x640 1 person, 1 laptop, 86.5ms
+0: 480x640 1 person, 1 laptop, 80.0ms
+0: 480x640 1 person, 1 laptop, 80.9ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 82.5ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 84.9ms
+0: 480x640 1 person, 1 laptop, 82.1ms
+0: 480x640 1 person, 1 laptop, 80.3ms
+[StudySession] diag 19:28:47 conf=0.55 h/h0=1.28 move=0.035 drowsy=active
+0: 480x640 1 person, 1 laptop, 83.7ms
+0: 480x640 1 person, 1 laptop, 78.7ms
+0: 480x640 1 person, 1 laptop, 67.7ms
+0: 480x640 1 person, 1 laptop, 81.4ms
+0: 480x640 1 person, 1 laptop, 90.0ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 96.3ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 85.2ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 80.6ms
+0: 480x640 1 person, 1 laptop, 84.5ms
+0: 480x640 1 person, 1 laptop, 85.3ms
+0: 480x640 1 person, 1 laptop, 75.9ms
+0: 480x640 1 person, 1 laptop, 79.3ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 84.1ms
+0: 480x640 1 person, 1 laptop, 81.2ms
+0: 480x640 1 person, 1 laptop, 84.4ms
+0: 480x640 1 person, 1 laptop, 85.6ms
+0: 480x640 1 person, 1 chair, 1 laptop, 86.8ms
+0: 480x640 1 person, 1 laptop, 77.3ms
+0: 480x640 1 person, 1 laptop, 77.6ms
+0: 480x640 1 person, 1 laptop, 73.8ms
+0: 480x640 1 person, 1 laptop, 84.6ms
+0: 480x640 1 person, 1 chair, 1 laptop, 72.8ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 81.0ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 76.8ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 92.3ms
+0: 480x640 1 person, 1 laptop, 95.0ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 74.5ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 89.6ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 89.3ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 70.3ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 86.5ms
+0: 480x640 1 person, 1 laptop, 79.2ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 87.3ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 87.0ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 90.2ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 79.6ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 68.8ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 81.1ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 82.4ms
+0: 480x640 1 person, 1 laptop, 83.2ms
+0: 480x640 1 person, 1 laptop, 78.8ms
+0: 480x640 1 person, 1 laptop, 80.4ms
+0: 480x640 1 person, 1 laptop, 76.5ms
+0: 480x640 1 person, 1 laptop, 78.6ms
+0: 480x640 1 person, 1 laptop, 96.6ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 79.4ms
+[StudySession] diag 19:28:52 conf=0.51 h/h0=1.29 move=0.034 drowsy=active
+0: 480x640 1 person, 1 laptop, 92.1ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 85.9ms
+0: 480x640 1 person, 1 laptop, 82.0ms
+0: 480x640 1 person, 1 laptop, 91.2ms
+0: 480x640 1 person, 1 laptop, 79.6ms
+0: 480x640 1 person, 1 laptop, 79.2ms
+0: 480x640 1 person, 1 laptop, 90.6ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 102.8ms
+0: 480x640 1 person, 1 laptop, 91.2ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 75.8ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 82.0ms
+0: 480x640 1 person, 1 laptop, 74.6ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 82.2ms
+0: 480x640 1 person, 1 laptop, 83.2ms
+0: 480x640 1 person, 1 laptop, 76.4ms
+0: 480x640 1 person, 1 laptop, 81.1ms
+0: 480x640 1 person, 1 chair, 1 laptop, 82.4ms
+0: 480x640 1 person, 1 laptop, 90.6ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 78.6ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 83.0ms
+0: 480x640 1 person, 1 laptop, 78.7ms
+0: 480x640 1 person, 1 chair, 1 laptop, 70.4ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 78.6ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 84.5ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 81.1ms
+0: 480x640 1 person, 1 laptop, 84.3ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 84.0ms
+0: 480x640 1 person, 1 chair, 1 laptop, 81.7ms
+0: 480x640 1 person, 1 chair, 1 laptop, 69.6ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 80.6ms
+0: 480x640 1 person, 1 laptop, 85.1ms
+0: 480x640 1 person, 1 laptop, 74.8ms
+0: 480x640 1 person, 1 laptop, 78.7ms
+0: 480x640 1 person, 1 laptop, 83.1ms
+0: 480x640 1 person, 1 laptop, 89.0ms
+0: 480x640 1 person, 1 laptop, 80.9ms
+0: 480x640 1 person, 1 laptop, 88.2ms
+0: 480x640 1 person, 1 laptop, 72.4ms
+0: 480x640 1 person, 1 laptop, 83.4ms
+0: 480x640 1 person, 1 laptop, 72.7ms
+0: 480x640 1 person, 1 laptop, 80.6ms
+0: 480x640 1 person, 1 laptop, 73.8ms
+0: 480x640 1 person, 1 laptop, 86.6ms
+0: 480x640 1 person, 1 laptop, 96.7ms
+0: 480x640 1 person, 1 laptop, 82.1ms
+0: 480x640 1 person, 1 laptop, 86.8ms
+0: 480x640 1 person, 1 laptop, 89.4ms
+[StudySession] diag 19:28:58 conf=0.66 h/h0=1.31 move=0.044 drowsy=active
+0: 480x640 1 person, 1 laptop, 89.2ms
+0: 480x640 1 person, 1 laptop, 84.1ms
+0: 480x640 1 person, 1 laptop, 88.9ms
+0: 480x640 1 person, 1 laptop, 74.1ms
+0: 480x640 1 person, 1 laptop, 84.5ms
+0: 480x640 1 person, 1 laptop, 76.2ms
+0: 480x640 1 person, 1 laptop, 79.3ms
+0: 480x640 1 person, 1 laptop, 75.1ms
+0: 480x640 1 person, 1 laptop, 86.6ms
+0: 480x640 1 person, 1 laptop, 84.3ms
+0: 480x640 1 person, 1 laptop, 83.0ms
+0: 480x640 1 person, 1 laptop, 81.3ms
+0: 480x640 1 person, 1 laptop, 79.0ms
+0: 480x640 1 person, 1 laptop, 71.3ms
+0: 480x640 1 person, 1 laptop, 81.7ms
+0: 480x640 1 person, 1 laptop, 79.2ms
+0: 480x640 1 person, 1 laptop, 87.9ms
+0: 480x640 1 person, 1 laptop, 85.8ms
+0: 480x640 1 person, 1 laptop, 102.3ms
+0: 480x640 1 person, 1 laptop, 102.4ms
+0: 480x640 1 person, 89.3ms
+0: 480x640 1 person, 1 laptop, 85.6ms
+0: 480x640 1 person, 1 laptop, 80.5ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 83.2ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 79.0ms
+0: 480x640 1 person, 1 laptop, 87.6ms
+0: 480x640 1 person, 1 laptop, 75.5ms
+0: 480x640 1 person, 1 laptop, 91.0ms
+0: 480x640 1 person, 1 laptop, 68.3ms
+0: 480x640 1 person, 1 laptop, 78.2ms
+0: 480x640 1 person, 1 laptop, 73.2ms
+0: 480x640 1 person, 1 laptop, 78.9ms
+0: 480x640 1 person, 1 laptop, 83.5ms
+0: 480x640 1 person, 1 laptop, 75.8ms
+0: 480x640 1 person, 1 laptop, 77.8ms
+0: 480x640 1 person, 1 laptop, 78.6ms
+0: 480x640 1 person, 1 laptop, 88.3ms
+0: 480x640 1 person, 1 laptop, 75.8ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 78.9ms
+[StudySession] drowsy 83s metric=1.29 evidence=96
+0: 480x640 1 person, 1 laptop, 80.8ms
+[StudySession] diag 19:29:05 conf=0.80 h/h0=0.99 move=0.123 drowsy=-
+0: 480x640 1 person, 2 dining tables, 1 laptop, 1 book, 73.6ms
+0: 480x640 1 person, 2 dining tables, 1 laptop, 1 book, 79.9ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 1 book, 67.6ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 1 book, 68.5ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 1 book, 76.3ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 1 book, 73.6ms
+0: 480x640 1 person, 2 dining tables, 1 laptop, 1 book, 71.0ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 1 book, 63.7ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 1 book, 69.1ms
+0: 480x640 1 person, 2 dining tables, 1 laptop, 1 book, 71.4ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 1 book, 76.2ms
+0: 480x640 1 person, 1 laptop, 1 book, 70.6ms
+0: 480x640 1 person, 1 laptop, 1 book, 69.8ms
+0: 480x640 1 person, 1 laptop, 1 book, 84.4ms
+0: 480x640 1 person, 1 laptop, 1 book, 82.7ms
+0: 480x640 1 person, 1 laptop, 1 book, 83.5ms
+0: 480x640 1 person, 1 laptop, 1 book, 65.7ms
+0: 480x640 1 person, 1 laptop, 1 book, 75.2ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 1 book, 71.0ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 1 book, 70.3ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 1 book, 78.3ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 1 book, 72.7ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 1 book, 62.6ms
+0: 480x640 1 person, 1 laptop, 1 book, 71.6ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 1 book, 72.0ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 1 book, 77.6ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 1 book, 77.3ms
+0: 480x640 1 person, 1 book, 71.7ms
+0: 480x640 1 person, 1 book, 71.5ms
+0: 480x640 1 person, 1 book, 68.6ms
+0: 480x640 1 person, 1 book, 70.6ms
+0: 480x640 1 person, 1 book, 77.6ms
+0: 480x640 1 person, 1 laptop, 2 books, 73.9ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 2 books, 72.1ms
+0: 480x640 1 person, 1 dining table, 2 books, 65.5ms
+0: 480x640 1 person, 1 dining table, 2 books, 73.4ms
+0: 480x640 1 person, 1 dining table, 2 books, 71.7ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 78.1ms
+0: 480x640 1 person, 1 dining table, 1 book, 65.5ms
+0: 480x640 1 person, 1 dining table, 1 book, 72.5ms
+0: 480x640 1 person, 1 dining table, 1 book, 80.5ms
+0: 480x640 1 person, 1 book, 91.5ms
+0: 480x640 1 person, 1 cell phone, 1 book, 72.5ms
+0: 480x640 1 person, 1 cell phone, 1 book, 82.8ms
+0: 480x640 1 person, 1 cell phone, 1 book, 80.6ms
+0: 480x640 1 person, 1 donut, 1 book, 80.5ms
+0: 480x640 1 person, 1 cup, 1 book, 78.3ms
+0: 480x640 1 person, 1 cell phone, 1 book, 80.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 80.6ms
+[StudySession] diag 19:29:10 conf=0.67 h/h0=1.02 move=0.128 drowsy=-
+0: 480x640 1 person, 1 cell phone, 1 book, 80.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 89.6ms
+0: 480x640 1 person, 2 dining tables, 1 cell phone, 1 book, 94.8ms
+0: 480x640 1 person, 2 dining tables, 1 cell phone, 1 book, 84.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 84.3ms
+0: 480x640 1 person, 1 cell phone, 1 book, 89.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 76.7ms
+0: 480x640 1 person, 1 cell phone, 1 book, 77.1ms
+0: 480x640 1 person, 1 cell phone, 1 book, 79.8ms
+0: 480x640 1 person, 1 cell phone, 1 book, 83.8ms
+0: 480x640 1 person, 1 cell phone, 1 book, 81.3ms
+0: 480x640 1 person, 1 cell phone, 1 book, 89.3ms
+0: 480x640 1 person, 1 cell phone, 1 book, 99.0ms
+0: 480x640 1 person, 1 cell phone, 1 book, 92.5ms
+0: 480x640 1 person, 1 cell phone, 1 book, 110.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 96.1ms
+0: 480x640 1 person, 1 cell phone, 1 book, 73.6ms
+0: 480x640 1 person, 1 cell phone, 1 book, 86.5ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 82.6ms
+0: 480x640 1 person, 1 cell phone, 1 book, 92.6ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 86.3ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 90.8ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 94.0ms
+0: 480x640 1 person, 1 donut, 1 dining table, 1 cell phone, 1 book, 100.4ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 92.5ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 94.3ms
+0: 480x640 1 person, 1 cell phone, 1 book, 76.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 101.5ms
+0: 480x640 1 person, 1 cell phone, 1 book, 108.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 105.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 87.7ms
+0: 480x640 1 person, 1 cell phone, 1 book, 92.3ms
+0: 480x640 1 person, 1 cell phone, 1 book, 84.1ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 79.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 81.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 88.1ms
+0: 480x640 1 person, 1 cell phone, 1 book, 92.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 87.7ms
+0: 480x640 1 person, 1 cell phone, 1 book, 76.1ms
+0: 480x640 1 person, 1 cell phone, 1 book, 71.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 72.3ms
+0: 480x640 1 person, 1 cell phone, 1 book, 76.8ms
+0: 480x640 1 person, 1 cell phone, 1 book, 76.5ms
+[StudySession] diag 19:29:15 conf=0.65 h/h0=1.07 move=0.114 drowsy=-
+0: 480x640 1 person, 1 cell phone, 1 book, 76.5ms
+0: 480x640 1 person, 1 cell phone, 1 book, 84.3ms
+0: 480x640 1 person, 1 cell phone, 1 book, 74.7ms
+0: 480x640 1 person, 1 cell phone, 1 book, 85.5ms
+0: 480x640 1 person, 1 cell phone, 1 book, 88.5ms
+0: 480x640 1 person, 1 cell phone, 1 book, 92.8ms
+0: 480x640 1 person, 1 cell phone, 1 book, 80.8ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 79.0ms
+0: 480x640 1 person, 1 cell phone, 1 book, 80.7ms
+0: 480x640 1 person, 1 cell phone, 1 book, 73.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 70.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 81.8ms
+0: 480x640 1 person, 1 cell phone, 1 book, 85.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 88.6ms
+0: 480x640 1 person, 1 cell phone, 1 book, 84.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 81.6ms
+0: 480x640 1 person, 1 cell phone, 1 book, 79.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 81.8ms
+0: 480x640 1 person, 1 cell phone, 1 book, 76.6ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 81.3ms
+0: 480x640 1 person, 1 cell phone, 1 book, 83.7ms
+0: 480x640 1 person, 1 cell phone, 1 book, 92.6ms
+0: 480x640 1 person, 1 cell phone, 1 book, 91.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 82.7ms
+0: 480x640 1 person, 1 cell phone, 1 book, 90.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 82.1ms
+0: 480x640 1 person, 1 cell phone, 1 book, 86.0ms
+0: 480x640 1 person, 1 cell phone, 1 book, 98.0ms
+0: 480x640 1 person, 1 cell phone, 1 book, 77.3ms
+0: 480x640 1 person, 1 cell phone, 1 book, 77.1ms
+0: 480x640 1 person, 1 cell phone, 1 book, 84.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 87.0ms
+0: 480x640 1 person, 1 cell phone, 1 book, 90.6ms
+0: 480x640 1 person, 1 cell phone, 1 book, 78.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 85.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 83.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 76.0ms
+0: 480x640 1 person, 1 cell phone, 1 book, 71.7ms
+0: 480x640 1 person, 1 cell phone, 1 book, 81.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 82.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 87.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 90.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 85.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 86.6ms
+0: 480x640 1 person, 1 cell phone, 1 book, 79.8ms
+[StudySession] diag 19:29:20 conf=0.61 h/h0=1.06 move=0.025 drowsy=-
+0: 480x640 1 person, 1 cell phone, 1 book, 78.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 83.6ms
+0: 480x640 1 person, 1 cell phone, 1 book, 83.5ms
+0: 480x640 1 person, 1 cup, 1 dining table, 1 book, 72.0ms
+0: 480x640 1 person, 1 donut, 1 book, 87.8ms
+0: 480x640 1 person, 1 cell phone, 1 book, 90.2ms
+0: 480x640 1 person, 1 book, 81.4ms
+0: 480x640 1 person, 1 book, 83.8ms
+0: 480x640 1 person, 1 donut, 1 book, 81.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 78.4ms
+0: 480x640 1 person, 1 book, 75.7ms
+0: 480x640 1 person, 1 cell phone, 1 book, 73.1ms
+0: 480x640 1 person, 1 cell phone, 1 book, 103.8ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 102.4ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 99.1ms
+0: 480x640 1 person, 1 donut, 1 book, 92.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 90.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 101.4ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 102.1ms
+0: 480x640 1 person, 1 cell phone, 1 book, 102.8ms
+0: 480x640 1 person, 1 cell phone, 1 book, 109.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 107.1ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 102.7ms
+0: 480x640 1 person, 1 cell phone, 1 book, 100.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 107.0ms
+0: 480x640 1 person, 1 cell phone, 1 book, 95.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 98.7ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 102.9ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 102.7ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 106.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 103.7ms
+0: 480x640 1 person, 1 cell phone, 1 book, 96.0ms
+0: 480x640 1 person, 1 cell phone, 1 book, 95.5ms
+0: 480x640 1 person, 1 cell phone, 1 book, 104.6ms
+0: 480x640 1 person, 1 cell phone, 1 book, 103.6ms
+0: 480x640 1 person, 1 cell phone, 1 book, 101.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 90.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 88.5ms
+0: 480x640 1 person, 1 cell phone, 1 book, 105.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 104.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 92.6ms
+[StudySession] diag 19:29:25 conf=0.74 h/h0=1.01 move=0.047 drowsy=-
+0: 480x640 1 person, 1 cell phone, 1 book, 95.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 97.6ms
+0: 480x640 1 person, 1 cell phone, 1 book, 92.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 78.8ms
+0: 480x640 1 person, 1 cell phone, 1 book, 87.5ms
+0: 480x640 1 person, 1 cell phone, 1 book, 88.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 111.7ms
+0: 480x640 1 person, 1 cell phone, 1 book, 98.0ms
+0: 480x640 1 person, 1 cell phone, 1 book, 94.7ms
+0: 480x640 1 person, 1 cell phone, 1 book, 101.1ms
+0: 480x640 1 person, 1 cell phone, 1 book, 103.6ms
+0: 480x640 1 person, 1 cell phone, 1 book, 105.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 94.6ms
+0: 480x640 1 person, 1 cell phone, 1 book, 100.8ms
+0: 480x640 1 person, 1 cell phone, 1 book, 107.3ms
+0: 480x640 1 person, 1 cell phone, 1 book, 98.1ms
+0: 480x640 1 person, 1 cell phone, 1 book, 111.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 103.0ms
+0: 480x640 1 person, 1 cell phone, 1 book, 101.1ms
+0: 480x640 1 person, 1 book, 108.8ms
+0: 480x640 1 person, 1 book, 101.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 97.4ms
+0: 480x640 1 person, 1 book, 104.5ms
+0: 480x640 1 person, 1 book, 96.6ms
+0: 480x640 1 person, 1 book, 99.9ms
+0: 480x640 1 person, 1 book, 99.4ms
+0: 480x640 1 person, 1 book, 102.4ms
+0: 480x640 1 person, 1 book, 95.4ms
+0: 480x640 1 person, 1 book, 96.3ms
+0: 480x640 1 person, 1 book, 89.8ms
+0: 480x640 1 person, 1 book, 100.3ms
+0: 480x640 1 person, 1 book, 89.7ms
+0: 480x640 1 person, 1 book, 79.4ms
+0: 480x640 1 person, 1 book, 76.5ms
+0: 480x640 1 person, 1 book, 85.9ms
+0: 480x640 1 person, 1 book, 76.8ms
+0: 480x640 1 person, 1 book, 81.4ms
+0: 480x640 1 person, 1 book, 85.8ms
+0: 480x640 1 person, 1 book, 80.0ms
+0: 480x640 1 person, 1 book, 80.3ms
+0: 480x640 1 person, 1 book, 81.4ms
+[StudySession] diag 19:29:30 conf=0.81 h/h0=1.01 move=0.039 drowsy=-
+0: 480x640 1 person, 1 book, 84.0ms
+0: 480x640 1 person, 1 book, 80.2ms
+0: 480x640 1 person, 1 book, 84.6ms
+0: 480x640 1 person, 1 book, 85.4ms
+0: 480x640 1 person, 1 book, 80.2ms
+0: 480x640 1 person, 1 book, 83.2ms
+0: 480x640 1 person, 1 book, 78.9ms
+0: 480x640 1 person, 1 book, 82.5ms
+0: 480x640 1 person, 1 book, 88.5ms
+0: 480x640 1 person, 1 book, 94.2ms
+0: 480x640 1 person, 1 book, 93.2ms
+0: 480x640 1 person, 1 book, 85.4ms
+0: 480x640 1 person, 1 book, 93.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 91.8ms
+0: 480x640 1 person, 1 book, 90.2ms
+0: 480x640 1 person, 1 book, 96.0ms
+0: 480x640 1 person, 1 book, 91.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 98.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 93.3ms
+0: 480x640 1 person, 1 cell phone, 1 book, 89.7ms
+0: 480x640 1 person, 1 cell phone, 1 book, 88.8ms
+0: 480x640 1 person, 1 cell phone, 1 book, 83.7ms
+0: 480x640 1 person, 1 cell phone, 1 book, 97.2ms
+0: 480x640 1 person, 1 book, 105.0ms
+0: 480x640 1 person, 1 cell phone, 1 book, 98.9ms
+0: 480x640 1 person, 1 donut, 1 book, 103.1ms
+0: 480x640 1 person, 1 cell phone, 1 book, 82.1ms
+0: 480x640 1 person, 1 donut, 1 dining table, 1 cell phone, 1 book, 92.5ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 88.4ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 95.1ms
+0: 480x640 1 person, 1 cell phone, 1 book, 89.7ms
+0: 480x640 1 person, 1 cell phone, 1 book, 107.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 98.0ms
+0: 480x640 1 person, 1 cell phone, 1 book, 91.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 104.0ms
+0: 480x640 1 person, 1 remote, 1 cell phone, 1 book, 108.9ms
+0: 480x640 1 person, 1 donut, 1 remote, 1 cell phone, 1 book, 116.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 108.9ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 101.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 107.8ms
+[StudySession] diag 19:29:35 conf=0.59 h/h0=1.06 move=0.118 drowsy=-
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 105.9ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 105.4ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 109.0ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 105.8ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 96.5ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 98.5ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 89.7ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 89.9ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 94.1ms
+0: 480x640 1 person, 1 cell phone, 1 book, 88.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 94.3ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 91.9ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 91.3ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 96.6ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 99.7ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 93.5ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 102.0ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 101.1ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 97.2ms
+0: 480x640 1 person, 1 donut, 1 book, 99.9ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 94.7ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 80.6ms
+0: 480x640 1 person, 1 donut, 1 book, 94.6ms
+0: 480x640 1 person, 1 donut, 1 book, 87.9ms
+0: 480x640 1 person, 1 donut, 1 book, 87.7ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 81.3ms
+0: 480x640 1 person, 1 donut, 1 cell phone, 1 book, 70.3ms
+0: 480x640 1 person, 1 cell phone, 1 book, 93.1ms
+0: 480x640 1 person, 1 cell phone, 1 book, 85.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 77.8ms
+0: 480x640 1 person, 1 cell phone, 1 book, 83.7ms
+0: 480x640 1 person, 1 cell phone, 1 book, 85.1ms
+0: 480x640 1 person, 1 cell phone, 1 book, 82.8ms
+0: 480x640 1 person, 1 cell phone, 1 book, 74.0ms
+0: 480x640 1 person, 1 cell phone, 1 book, 88.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 87.7ms
+0: 480x640 1 person, 1 cell phone, 1 book, 93.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 94.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 87.0ms
+0: 480x640 1 person, 1 cell phone, 1 book, 90.5ms
+0: 480x640 1 person, 1 cell phone, 1 book, 75.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 82.9ms
+[StudySession] diag 19:29:40 conf=0.63 h/h0=1.03 move=0.115 drowsy=-
+0: 480x640 1 person, 1 cell phone, 1 book, 79.3ms
+0: 480x640 1 person, 1 cell phone, 1 book, 86.6ms
+0: 480x640 1 person, 1 cell phone, 1 book, 90.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 96.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 87.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 87.6ms
+0: 480x640 1 person, 1 donut, 1 dining table, 1 book, 82.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 86.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 79.9ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 84.6ms
+0: 480x640 1 person, 1 cell phone, 1 book, 92.3ms
+0: 480x640 1 person, 1 cell phone, 1 book, 91.0ms
+0: 480x640 1 person, 1 cell phone, 1 book, 100.7ms
+0: 480x640 1 person, 1 cell phone, 1 book, 88.0ms
+0: 480x640 1 person, 1 cell phone, 1 book, 85.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 84.8ms
+0: 480x640 1 person, 1 cell phone, 1 book, 92.3ms
+0: 480x640 1 person, 1 cell phone, 1 book, 92.0ms
+0: 480x640 1 person, 1 cell phone, 1 book, 92.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 85.3ms
+0: 480x640 1 person, 1 cell phone, 1 book, 91.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 102.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 93.1ms
+0: 480x640 1 person, 1 cell phone, 1 book, 95.6ms
+0: 480x640 1 person, 1 cell phone, 1 book, 93.5ms
+0: 480x640 1 person, 1 cell phone, 1 book, 77.0ms
+0: 480x640 1 person, 1 cell phone, 1 book, 93.0ms
+0: 480x640 1 person, 1 cell phone, 1 book, 86.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 93.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 95.6ms
+0: 480x640 1 person, 1 remote, 1 cell phone, 1 book, 101.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 82.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 87.1ms
+0: 480x640 1 person, 1 cell phone, 1 book, 86.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 86.8ms
+0: 480x640 1 person, 1 cell phone, 1 book, 86.5ms
+0: 480x640 1 person, 1 cell phone, 1 book, 89.6ms
+0: 480x640 1 person, 1 donut, 1 book, 84.7ms
+0: 480x640 1 person, 1 cell phone, 1 book, 83.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 86.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 81.1ms
+0: 480x640 1 person, 1 cell phone, 1 book, 81.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 72.7ms
+[StudySession] diag 19:29:45 conf=0.52 h/h0=1.08 move=0.021 drowsy=-
+0: 480x640 1 person, 1 cell phone, 1 book, 83.1ms
+0: 480x640 1 person, 1 cell phone, 1 book, 82.6ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 81.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 94.1ms
+0: 480x640 1 person, 1 cell phone, 1 book, 77.8ms
+0: 480x640 1 person, 1 cell phone, 1 book, 86.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 87.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 90.3ms
+0: 480x640 1 person, 1 cell phone, 1 book, 88.8ms
+0: 480x640 1 person, 1 cell phone, 1 book, 97.5ms
+0: 480x640 1 person, 1 cell phone, 1 book, 71.3ms
+0: 480x640 1 person, 1 cell phone, 1 book, 87.0ms
+0: 480x640 1 person, 1 cell phone, 1 book, 90.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 84.6ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 76.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 84.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 72.6ms
+0: 480x640 1 person, 1 cell phone, 1 book, 80.0ms
+0: 480x640 1 person, 1 cell phone, 1 book, 82.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 78.5ms
+0: 480x640 1 person, 1 cell phone, 1 book, 82.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 82.0ms
+0: 480x640 1 person, 1 cell phone, 1 book, 94.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 85.0ms
+0: 480x640 1 person, 1 cell phone, 1 book, 101.7ms
+0: 480x640 1 person, 1 cell phone, 1 book, 88.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 78.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 93.0ms
+0: 480x640 1 person, 1 cell phone, 1 book, 85.7ms
+0: 480x640 1 person, 1 cell phone, 1 book, 84.4ms
+0: 480x640 1 person, 2 dining tables, 1 cell phone, 1 book, 87.7ms
+0: 480x640 1 person, 1 cell phone, 1 book, 88.7ms
+0: 480x640 1 person, 2 dining tables, 1 cell phone, 1 book, 96.4ms
+0: 480x640 1 person, 2 dining tables, 1 cell phone, 1 book, 93.5ms
+0: 480x640 1 person, 1 cell phone, 1 book, 92.0ms
+0: 480x640 1 person, 1 cell phone, 1 book, 80.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 82.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 100.5ms
+0: 480x640 1 person, 1 cell phone, 1 book, 93.3ms
+0: 480x640 1 person, 1 cell phone, 1 book, 98.6ms
+0: 480x640 1 person, 1 cell phone, 1 book, 88.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 88.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 93.2ms
+[StudySession] diag 19:29:50 conf=0.59 h/h0=1.04 move=0.025 drowsy=-
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 92.5ms
+0: 480x640 1 person, 1 cell phone, 1 book, 91.5ms
+0: 480x640 1 person, 1 cell phone, 1 book, 87.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 88.0ms
+0: 480x640 1 person, 1 cell phone, 1 book, 84.3ms
+0: 480x640 1 person, 1 cell phone, 1 book, 92.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 87.5ms
+0: 480x640 1 person, 2 dining tables, 1 cell phone, 1 book, 98.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 95.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 85.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 84.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 87.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 94.8ms
+0: 480x640 1 person, 1 cell phone, 1 book, 88.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 95.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 94.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 106.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 96.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 90.7ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 94.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 92.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 91.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 104.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 100.7ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 98.9ms
+0: 480x640 1 person, 1 cell phone, 1 book, 90.7ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 89.1ms
+0: 480x640 1 person, 1 cell phone, 1 book, 94.5ms
+0: 480x640 1 person, 1 cell phone, 1 book, 90.7ms
+0: 480x640 1 person, 1 cell phone, 1 book, 87.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 85.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 95.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 86.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 96.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 86.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 96.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 91.9ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 92.0ms
+0: 480x640 1 person, 1 cell phone, 1 book, 88.8ms
+0: 480x640 1 person, 1 cell phone, 1 book, 87.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 88.2ms
+[StudySession] diag 19:29:55 conf=0.59 h/h0=1.04 move=0.024 drowsy=-
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 93.6ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 93.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 93.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 99.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 85.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 93.6ms
+0: 480x640 1 person, 1 cell phone, 1 book, 92.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 88.5ms
+0: 480x640 1 person, 1 cell phone, 1 book, 92.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 84.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 91.9ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 89.2ms
+0: 480x640 1 person, 2 dining tables, 1 cell phone, 1 book, 91.9ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 88.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 87.6ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 89.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 86.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 94.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 94.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 90.3ms
+0: 480x640 1 person, 1 cell phone, 1 book, 87.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 92.1ms
+0: 480x640 1 person, 2 dining tables, 1 cell phone, 1 book, 101.6ms
+0: 480x640 1 person, 1 cell phone, 1 book, 86.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 91.6ms
+0: 480x640 1 person, 1 cell phone, 1 book, 92.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 86.8ms
+0: 480x640 1 person, 1 cell phone, 1 book, 90.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 90.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 86.6ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 86.7ms
+0: 480x640 1 person, 1 cell phone, 1 book, 90.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 89.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 95.2ms
+0: 480x640 1 person, 1 cell phone, 1 book, 113.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 102.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 93.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 87.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 83.4ms
+0: 480x640 1 person, 1 cell phone, 1 book, 80.6ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 89.2ms
+[StudySession] diag 19:30:00 conf=0.67 h/h0=1.04 move=0.014 drowsy=-
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 87.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 92.3ms
+0: 480x640 1 person, 1 cell phone, 1 book, 89.8ms
+0: 480x640 1 person, 2 dining tables, 1 book, 86.2ms
+0: 480x640 1 person, 1 dining table, 1 book, 85.3ms
+0: 480x640 1 person, 2 dining tables, 2 books, 80.9ms
+0: 480x640 1 person, 2 dining tables, 1 book, 71.0ms
+0: 480x640 1 person, 2 dining tables, 1 book, 83.4ms
+0: 480x640 1 person, 2 dining tables, 1 laptop, 1 book, 80.9ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 1 book, 93.8ms
+0: 480x640 1 person, 2 dining tables, 1 laptop, 1 cell phone, 1 book, 89.9ms
+0: 480x640 1 person, 2 dining tables, 1 laptop, 1 book, 79.0ms
+0: 480x640 1 person, 2 dining tables, 1 laptop, 1 book, 81.4ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 1 book, 83.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 79.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 69.9ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 82.4ms
+0: 480x640 1 person, 1 dining table, 1 book, 87.5ms
+0: 480x640 1 person, 1 cell phone, 1 book, 85.2ms
+0: 480x640 1 person, 1 book, 82.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 83.6ms
+0: 480x640 1 person, 1 dining table, 1 mouse, 1 cell phone, 1 book, 84.8ms
+0: 480x640 1 person, 1 dog, 1 dining table, 1 book, 85.3ms
+0: 480x640 1 person, 1 dog, 1 dining table, 1 cell phone, 1 book, 73.9ms
+0: 480x640 1 person, 1 dog, 1 dining table, 1 cell phone, 1 book, 83.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 80.9ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 89.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 95.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 87.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 1 scissors, 80.9ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 88.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 75.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 80.0ms
+0: 480x640 1 person, 1 dining table, 2 cell phones, 1 book, 69.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 77.4ms
+0: 480x640 1 person, 2 dining tables, 1 cell phone, 1 book, 77.3ms
+0: 480x640 1 person, 1 dining table, 84.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 scissors, 71.9ms
+0: 480x640 1 person, 1 dining table, 1 scissors, 79.2ms
+0: 480x640 1 person, 1 dining table, 1 book, 81.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 89.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 scissors, 72.6ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 1 scissors, 81.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 scissors, 75.4ms
+0: 480x640 1 person, 1 scissors, 77.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 71.9ms
+[StudySession] diag 19:30:06 conf=0.74 h/h0=1.16 move=0.239 drowsy=-
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 99.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 91.2ms
+0: 480x640 1 person, 1 cell phone, 1 scissors, 82.7ms
+0: 480x640 1 person, 1 dining table, 85.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 79.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 91.7ms
+0: 480x640 1 person, 1 cell phone, 1 book, 77.6ms
+0: 480x640 1 person, 1 cell phone, 1 book, 1 scissors, 74.0ms
+0: 480x640 1 person, 1 dining table, 1 book, 82.6ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 77.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 79.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 81.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 75.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 77.2ms
+0: 480x640 1 person, 1 dining table, 80.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 80.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 83.7ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 84.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 72.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 78.7ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 86.6ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 82.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 99.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 94.1ms
+[StudySession] phone 52s metric=0.682 evidence=97
+0: 480x640 1 person, 1 dining table, 1 cell phone, 73.9ms
+[StudySession] diag 19:30:11 conf=0.52 h/h0=1.09 move=0.261 drowsy=-
+0: 480x640 1 person, 1 dining table, 1 cell phone, 71.9ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 66.9ms
+0: 480x640 1 person, 1 dining table, 79.7ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 58.0ms
+0: 480x640 1 person, 1 dining table, 66.6ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 62.6ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 68.7ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 62.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 63.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 67.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 72.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 63.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 66.0ms
+0: 480x640 1 person, 1 dining table, 82.8ms
+0: 480x640 1 person, 1 dining table, 64.7ms
+0: 480x640 1 person, 1 dining table, 64.8ms
+0: 480x640 1 person, 1 dining table, 62.9ms
+0: 480x640 1 person, 1 dining table, 69.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 63.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 62.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 63.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 70.3ms
+0: 480x640 1 person, 1 dining table, 68.9ms
+0: 480x640 1 person, 1 dining table, 80.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 81.7ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 65.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 72.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 69.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 72.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 69.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 66.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 74.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 70.6ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 71.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 78.7ms
+0: 480x640 1 person, 1 dining table, 81.2ms
+0: 480x640 1 person, 1 dining table, 81.5ms
+0: 480x640 1 person, 1 dining table, 76.2ms
+0: 480x640 1 person, 1 dining table, 76.7ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 71.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 83.5ms
+0: 480x640 1 person, 1 dining table, 2 cell phones, 84.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 83.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 88.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 84.7ms
+0: 480x640 1 person, 1 dining table, 75.4ms
+0: 480x640 1 person, 1 dining table, 83.2ms
+0: 480x640 1 person, 1 dining table, 80.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 72.7ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 80.1ms
+[StudySession] diag 19:30:16 conf=0.61 h/h0=1.10 move=0.145 drowsy=-
+0: 480x640 1 person, 1 dining table, 1 cell phone, 83.7ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 86.4ms
+0: 480x640 1 person, 1 dining table, 81.6ms
+0: 480x640 1 person, 1 dining table, 81.8ms
+0: 480x640 1 person, 1 dining table, 82.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 79.9ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 78.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 82.4ms
+0: 480x640 1 person, 1 dining table, 75.6ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 82.5ms
+0: 480x640 1 person, 1 dining table, 84.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 79.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 83.9ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 89.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 79.5ms
+0: 480x640 1 person, 1 dining table, 77.8ms
+0: 480x640 1 person, 1 dining table, 82.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 88.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 79.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 87.0ms
+0: 480x640 1 person, 1 dining table, 79.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 73.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 90.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 83.9ms
+0: 480x640 1 person, 1 dining table, 2 cell phones, 84.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 70.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 86.4ms
+0: 480x640 1 person, 1 dining table, 2 cell phones, 77.9ms
+0: 480x640 1 person, 1 dining table, 2 cell phones, 82.1ms
+0: 480x640 1 person, 1 dining table, 2 cell phones, 88.9ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 85.6ms
+0: 480x640 1 person, 1 dining table, 88.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 76.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 85.0ms
+0: 480x640 1 person, 1 dining table, 98.3ms
+0: 480x640 1 person, 1 dining table, 83.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 70.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 81.8ms
+0: 480x640 1 person, 1 dining table, 88.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 80.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 89.6ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 83.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 70.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 77.9ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 78.9ms
+[StudySession] diag 19:30:21 conf=0.64 h/h0=1.02 move=0.043 drowsy=-
+0: 480x640 1 person, 1 dining table, 1 cell phone, 85.2ms
+0: 480x640 1 person, 1 dining table, 76.9ms
+0: 480x640 1 person, 1 dining table, 77.7ms
+0: 480x640 1 person, 1 dining table, 73.5ms
+0: 480x640 1 person, 1 dining table, 81.3ms
+0: 480x640 1 person, 1 dining table, 80.7ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 78.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 80.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 83.9ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 80.0ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 80.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 80.0ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 76.1ms
+0: 480x640 1 person, 1 dining table, 2 cell phones, 73.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 84.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 100.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 90.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 89.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 82.5ms
+0: 480x640 1 person, 1 dining table, 97.4ms
+0: 480x640 1 person, 1 dining table, 85.6ms
+0: 480x640 1 person, 1 dining table, 81.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 77.9ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 88.8ms
+0: 480x640 1 person, 1 dining table, 99.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 92.9ms
+0: 480x640 1 person, 1 dining table, 105.3ms
+0: 480x640 1 person, 1 dining table, 83.8ms
+0: 480x640 1 person, 1 dining table, 89.4ms
+0: 480x640 1 person, 1 dining table, 72.9ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 79.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 85.9ms
+0: 480x640 1 person, 1 dining table, 87.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 84.7ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 77.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 81.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 64.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 72.6ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 76.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 74.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 76.1ms
+0: 480x640 1 person, 1 dining table, 85.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 85.9ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 72.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 82.5ms
+[StudySession] diag 19:30:26 conf=0.68 h/h0=1.06 move=0.040 drowsy=-
+0: 480x640 1 person, 2 dining tables, 1 cell phone, 81.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 76.5ms
+0: 480x640 1 person, 2 dining tables, 73.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 76.4ms
+0: 480x640 1 person, 1 dining table, 79.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 78.4ms
+0: 480x640 1 person, 1 dining table, 90.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 82.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 79.6ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 81.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 76.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 74.0ms
+0: 480x640 1 person, 1 dining table, 80.9ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 75.4ms
+0: 480x640 1 person, 1 dining table, 85.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 72.7ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 82.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 83.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 76.9ms
+0: 480x640 1 person, 2 dining tables, 1 cell phone, 78.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 88.7ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 80.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 89.7ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 79.9ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 81.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 85.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 87.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 98.0ms
+0: 480x640 1 person, 1 dining table, 77.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 80.3ms
+0: 480x640 1 person, 1 dining table, 84.7ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 81.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 85.6ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 75.7ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 79.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 74.7ms
+0: 480x640 1 person, 1 dining table, 88.6ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 79.8ms
+0: 480x640 1 person, 1 dining table, 88.8ms
+0: 480x640 1 person, 1 dining table, 88.1ms
+0: 480x640 1 person, 1 dining table, 79.2ms
+0: 480x640 1 person, 1 dining table, 79.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 74.8ms
+0: 480x640 1 person, 1 dining table, 85.7ms
+0: 480x640 1 person, 1 dining table, 79.7ms
+0: 480x640 1 person, 1 dining table, 85.1ms
+[StudySession] diag 19:30:31 conf=0.65 h/h0=1.01 move=0.038 drowsy=-
+0: 480x640 1 person, 1 dining table, 77.3ms
+0: 480x640 1 person, 1 dining table, 77.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 94.3ms
+0: 480x640 1 person, 1 dining table, 102.7ms
+0: 480x640 1 person, 1 dining table, 97.3ms
+0: 480x640 1 person, 1 dining table, 96.7ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 101.3ms
+0: 480x640 1 person, 1 dining table, 103.8ms
+0: 480x640 1 person, 1 dining table, 93.1ms
+0: 480x640 1 person, 1 dining table, 98.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 96.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 93.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 101.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 91.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 103.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 99.6ms
+0: 480x640 1 person, 1 dining table, 2 cell phones, 106.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 100.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 97.5ms
+0: 480x640 1 person, 1 dining table, 102.8ms
+0: 480x640 1 person, 1 dining table, 98.9ms
+0: 480x640 1 person, 1 dining table, 102.8ms
+0: 480x640 1 person, 2 dining tables, 1 cell phone, 97.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 98.0ms
+0: 480x640 1 person, 1 dining table, 104.5ms
+0: 480x640 1 person, 1 dining table, 91.7ms
+0: 480x640 1 person, 1 dining table, 96.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 94.6ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 108.3ms
+0: 480x640 1 person, 1 dining table, 113.0ms
+0: 480x640 1 person, 1 dining table, 108.9ms
+0: 480x640 1 person, 1 dining table, 91.5ms
+0: 480x640 1 person, 1 dining table, 98.9ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 98.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 103.3ms
+0: 480x640 1 person, 2 dining tables, 91.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 98.7ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 90.5ms
+0: 480x640 1 person, 1 dining table, 81.9ms
+0: 480x640 1 person, 1 dining table, 82.7ms
+[StudySession] diag 19:30:36 conf=0.66 h/h0=1.04 move=0.040 drowsy=-
+0: 480x640 1 person, 1 dining table, 1 cell phone, 84.8ms
+0: 480x640 1 person, 1 dining table, 84.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 75.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 82.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 82.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 82.4ms
+0: 480x640 1 person, 1 dining table, 78.7ms
+0: 480x640 1 person, 1 dining table, 79.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 87.4ms
+0: 480x640 1 person, 1 dining table, 80.4ms
+0: 480x640 1 person, 1 dining table, 78.3ms
+0: 480x640 1 person, 1 dining table, 76.5ms
+0: 480x640 1 person, 1 dining table, 79.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 77.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 70.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 73.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 79.3ms
+0: 480x640 1 person, 2 dining tables, 1 cell phone, 80.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 74.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 98.9ms
+0: 480x640 1 person, 1 dining table, 92.8ms
+0: 480x640 1 person, 1 dining table, 80.3ms
+0: 480x640 1 person, 1 dining table, 72.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 81.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 77.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 78.8ms
+0: 480x640 1 person, 1 dining table, 71.6ms
+0: 480x640 1 person, 2 dining tables, 1 cell phone, 79.6ms
+0: 480x640 1 person, 1 dining table, 84.0ms
+0: 480x640 1 person, 1 dining table, 82.7ms
+0: 480x640 1 person, 1 dining table, 1 scissors, 78.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 74.9ms
+0: 480x640 1 person, 1 dining table, 1 scissors, 83.6ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 90.3ms
+0: 480x640 1 person, 2 dining tables, 1 cell phone, 99.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 106.3ms
+0: 480x640 1 person, 1 dining table, 2 cell phones, 101.1ms
+0: 480x640 1 person, 1 dining table, 1 scissors, 100.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 100.3ms
+0: 480x640 1 person, 1 dining table, 2 cell phones, 97.5ms
+0: 480x640 1 person, 2 dining tables, 1 cell phone, 77.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 81.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 74.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 scissors, 77.0ms
+0: 480x640 1 person, 1 dining table, 79.0ms
+[StudySession] diag 19:30:41 conf=0.68 h/h0=1.04 move=0.040 drowsy=-
+0: 480x640 1 person, 1 dining table, 85.5ms
+0: 480x640 1 person, 1 dining table, 1 scissors, 76.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 88.6ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 83.9ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 81.0ms
+0: 480x640 1 person, 1 dining table, 2 cell phones, 77.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 77.3ms
+0: 480x640 1 person, 1 dining table, 2 cell phones, 79.9ms
+0: 480x640 1 person, 1 dining table, 2 cell phones, 85.2ms
+0: 480x640 1 person, 2 dining tables, 1 cell phone, 80.7ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 69.9ms
+0: 480x640 1 person, 1 dining table, 2 cell phones, 75.3ms
+0: 480x640 1 person, 1 dining table, 1 scissors, 73.9ms
+0: 480x640 1 person, 1 dining table, 77.0ms
+0: 480x640 1 person, 1 dining table, 2 cell phones, 77.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 76.4ms
+0: 480x640 1 person, 1 dining table, 80.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 73.2ms
+0: 480x640 1 person, 1 dining table, 2 cell phones, 80.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 83.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 scissors, 83.3ms
+0: 480x640 1 person, 1 dining table, 2 cell phones, 72.0ms
+0: 480x640 1 person, 1 dining table, 83.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 78.2ms
+0: 480x640 1 person, 1 dining table, 2 cell phones, 88.3ms
+0: 480x640 1 person, 1 dining table, 2 cell phones, 73.4ms
+0: 480x640 1 person, 1 dining table, 2 cell phones, 69.0ms
+0: 480x640 1 person, 1 dining table, 2 cell phones, 91.5ms
+0: 480x640 1 person, 2 dining tables, 2 cell phones, 88.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 82.2ms
+0: 480x640 1 person, 2 dining tables, 1 cell phone, 72.0ms
+0: 480x640 1 person, 2 dining tables, 1 cell phone, 80.9ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 74.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 76.4ms
+0: 480x640 1 person, 2 dining tables, 1 cell phone, 76.8ms
+0: 480x640 1 person, 1 dining table, 2 cell phones, 71.4ms
+0: 480x640 1 person, 2 dining tables, 2 cell phones, 79.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 74.1ms
+0: 480x640 1 person, 1 dining table, 2 cell phones, 73.4ms
+0: 480x640 1 person, 1 dining table, 2 cell phones, 89.7ms
+0: 480x640 1 person, 2 dining tables, 2 cell phones, 76.4ms
+0: 480x640 1 person, 2 dining tables, 92.4ms
+0: 480x640 1 person, 2 dining tables, 75.7ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 85.2ms
+0: 480x640 1 person, 2 dining tables, 1 cell phone, 79.7ms
+0: 480x640 1 person, 2 dining tables, 1 cell phone, 87.8ms
+0: 480x640 1 person, 2 dining tables, 2 cell phones, 71.4ms
+[StudySession] diag 19:30:46 conf=0.65 h/h0=1.04 move=0.029 drowsy=-
+0: 480x640 1 person, 1 dining table, 2 cell phones, 81.4ms
+0: 480x640 1 person, 2 dining tables, 2 cell phones, 81.9ms
+0: 480x640 1 person, 1 dining table, 80.3ms
+0: 480x640 1 person, 1 dining table, 2 cell phones, 74.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 83.8ms
+0: 480x640 1 person, 1 dining table, 85.7ms
+0: 480x640 1 person, 2 dining tables, 87.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 77.1ms
+0: 480x640 1 person, 2 dining tables, 2 cell phones, 89.0ms
+0: 480x640 1 person, 2 dining tables, 1 cell phone, 82.1ms
+0: 480x640 1 person, 2 dining tables, 1 cell phone, 93.0ms
+0: 480x640 1 person, 2 dining tables, 1 cell phone, 74.4ms
+0: 480x640 1 person, 2 dining tables, 2 cell phones, 84.3ms
+0: 480x640 1 person, 2 dining tables, 1 cell phone, 74.1ms
+0: 480x640 1 person, 1 dining table, 2 cell phones, 81.2ms
+0: 480x640 1 person, 2 dining tables, 75.1ms
+0: 480x640 1 person, 2 dining tables, 77.9ms
+0: 480x640 1 person, 2 dining tables, 81.2ms
+0: 480x640 1 person, 2 dining tables, 91.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 85.7ms
+0: 480x640 1 person, 2 dining tables, 79.3ms
+0: 480x640 1 person, 2 dining tables, 1 cell phone, 83.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 87.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 87.5ms
+0: 480x640 1 person, 1 dining table, 1 book, 71.9ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 87.6ms
+0: 480x640 1 person, 1 cell phone, 1 book, 79.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 80.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 79.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 75.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 85.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 88.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 78.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 80.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 85.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 80.9ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 76.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 79.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 77.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 73.6ms
+0: 480x640 1 person, 1 dining table, 1 book, 76.6ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 81.1ms
+0: 480x640 1 person, 1 dining table, 1 book, 75.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 74.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 85.2ms
+[StudySession] diag 19:30:51 conf=0.44 h/h0=1.07 move=0.082 drowsy=-
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 74.6ms
+0: 480x640 1 person, 1 cell phone, 1 book, 77.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 82.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 80.9ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 71.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 90.0ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 86.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 77.9ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 81.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 87.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 75.4ms
+0: 480x640 1 person, 1 knife, 92.7ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 74.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 scissors, 87.2ms
+0: 480x640 1 person, 1 knife, 1 book, 79.9ms
+0: 480x640 1 person, 1 knife, 1 book, 78.2ms
+0: 480x640 1 person, 1 knife, 1 book, 89.0ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 97.7ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 87.0ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 86.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 80.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 82.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 76.0ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 82.6ms
+0: 480x640 1 person, 1 knife, 1 cell phone, 1 book, 80.0ms
+0: 480x640 1 person, 1 knife, 1 cell phone, 1 book, 79.4ms
+0: 480x640 1 person, 1 knife, 1 cell phone, 1 book, 86.8ms
+0: 480x640 1 person, 1 knife, 1 cell phone, 1 book, 85.7ms
+0: 480x640 1 person, 1 knife, 1 book, 88.0ms
+0: 480x640 1 person, 1 knife, 1 book, 1 scissors, 82.3ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 81.7ms
+0: 480x640 1 person, 1 knife, 1 cell phone, 1 book, 74.3ms
+0: 480x640 1 person, 1 knife, 1 book, 75.7ms
+0: 480x640 1 person, 1 knife, 1 book, 92.9ms
+0: 480x640 1 person, 1 knife, 1 apple, 1 book, 74.7ms
+0: 480x640 1 person, 1 knife, 1 apple, 1 book, 70.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 80.9ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 80.7ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 76.8ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 book, 80.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 74.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 75.9ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 2 books, 79.0ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 86.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 2 books, 78.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 2 books, 81.4ms
+[StudySession] diag 19:30:56 conf=0.76 h/h0=1.00 move=0.147 drowsy=-
+0: 480x640 1 person, 1 knife, 1 dining table, 2 books, 80.9ms
+0: 480x640 1 person, 1 knife, 1 dining table, 2 books, 78.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 2 books, 87.9ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 2 books, 79.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 2 books, 82.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 2 books, 77.0ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 78.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 2 books, 89.7ms
+0: 480x640 1 person, 1 knife, 1 dining table, 2 books, 80.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 2 books, 79.0ms
+0: 480x640 1 person, 1 knife, 1 dining table, 2 books, 75.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 2 books, 76.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 2 books, 77.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 2 books, 80.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 2 books, 69.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 2 books, 78.7ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 2 books, 85.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 2 books, 83.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 91.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 2 books, 92.3ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 2 books, 77.5ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 book, 72.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 1 book, 79.0ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 book, 73.9ms
+0: 480x640 1 person, 1 knife, 1 book, 75.3ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 91.0ms
+0: 480x640 1 person, 1 knife, 1 book, 76.3ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 book, 79.6ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 book, 92.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 2 books, 88.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 2 books, 78.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 2 books, 72.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 2 books, 79.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 2 books, 73.3ms
+0: 480x640 1 person, 1 knife, 1 dining table, 2 books, 74.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 2 books, 79.3ms
+0: 480x640 1 person, 1 knife, 2 dining tables, 2 books, 85.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 2 books, 81.5ms
+0: 480x640 1 person, 1 knife, 1 laptop, 2 books, 78.2ms
+0: 480x640 1 person, 1 knife, 1 cell phone, 2 books, 75.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 2 books, 77.0ms
+0: 480x640 1 person, 1 knife, 1 book, 79.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 1 cell phone, 2 books, 83.5ms
+0: 480x640 1 person, 1 knife, 2 books, 76.6ms
+0: 480x640 1 person, 1 knife, 1 cell phone, 1 book, 84.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 1 cell phone, 93.3ms
+[StudySession] diag 19:31:02 conf=0.63 h/h0=1.00 move=0.118 drowsy=-
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 1 cell phone, 1 book, 77.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 1 book, 75.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 1 book, 79.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 85.7ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 1 book, 85.0ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 book, 82.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 84.1ms
+0: 480x640 1 person, 1 knife, 1 cell phone, 1 book, 94.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 1 book, 83.3ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 book, 82.8ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 book, 77.3ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 book, 94.0ms
+0: 480x640 1 person, 1 knife, 1 laptop, 83.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 89.0ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 82.9ms
+0: 480x640 1 person, 1 knife, 2 dining tables, 1 laptop, 1 cell phone, 1 book, 73.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 95.9ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 81.7ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 81.6ms
+0: 480x640 1 person, 1 knife, 1 laptop, 2 books, 81.9ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 book, 81.9ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 2 books, 79.1ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 book, 78.0ms
+0: 480x640 1 person, 1 knife, 1 laptop, 2 books, 79.4ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 book, 85.8ms
+0: 480x640 1 person, 1 knife, 1 laptop, 2 books, 83.1ms
+0: 480x640 1 person, 1 knife, 1 laptop, 2 books, 89.1ms
+0: 480x640 1 person, 1 knife, 2 books, 73.8ms
+0: 480x640 1 person, 1 knife, 1 laptop, 2 books, 77.2ms
+0: 480x640 1 person, 1 knife, 1 laptop, 2 books, 68.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 2 books, 76.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 2 books, 91.3ms
+0: 480x640 1 person, 1 knife, 2 dining tables, 1 laptop, 1 cell phone, 2 books, 91.5ms
+0: 480x640 1 person, 1 knife, 1 cell phone, 1 book, 79.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 83.6ms
+0: 480x640 1 person, 1 knife, 1 cell phone, 88.4ms
+0: 480x640 1 person, 1 knife, 1 cell phone, 1 book, 98.0ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 81.2ms
+0: 480x640 1 person, 1 knife, 1 cell phone, 1 book, 90.7ms
+0: 480x640 1 person, 1 knife, 1 cell phone, 1 book, 77.2ms
+0: 480x640 1 person, 1 knife, 1 cell phone, 1 book, 71.7ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 81.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 84.0ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 81.9ms
+[StudySession] diag 19:31:07 conf=0.53 h/h0=1.02 move=0.109 drowsy=-
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 94.5ms
+0: 480x640 1 person, 1 knife, 2 dining tables, 1 cell phone, 1 book, 99.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 82.9ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 78.9ms
+0: 480x640 1 person, 1 knife, 1 cell phone, 1 book, 77.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 77.5ms
+0: 480x640 1 person, 1 knife, 1 cell phone, 1 book, 77.7ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 73.4ms
+0: 480x640 1 person, 1 knife, 1 cell phone, 1 book, 88.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 85.1ms
+0: 480x640 1 person, 1 knife, 1 cell phone, 1 book, 72.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 79.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 71.2ms
+0: 480x640 1 person, 1 knife, 2 dining tables, 1 cell phone, 1 book, 78.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 80.3ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 77.0ms
+0: 480x640 1 person, 1 knife, 2 dining tables, 1 cell phone, 1 book, 79.7ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 81.5ms
+0: 480x640 1 person, 1 knife, 2 dining tables, 1 cell phone, 1 book, 85.5ms
+0: 480x640 1 person, 1 cell phone, 1 book, 90.0ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 80.9ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 69.7ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 76.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 1 cell phone, 1 book, 80.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 1 cell phone, 1 book, 79.0ms
+0: 480x640 1 person, 1 laptop, 1 book, 83.0ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 70.6ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 84.3ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 78.9ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 83.3ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 72.1ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 80.0ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 82.3ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 78.7ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 70.1ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 91.5ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 79.3ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 85.7ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 76.4ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 80.6ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 73.5ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 78.0ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 75.3ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 70.8ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 73.3ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 87.6ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 79.9ms
+[StudySession] diag 19:31:12 conf=0.55 h/h0=1.02 move=0.090 drowsy=-
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 80.2ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 84.5ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 84.4ms
+0: 480x640 1 person, 1 knife, 1 cell phone, 1 book, 74.5ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 74.4ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 80.4ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 79.3ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 77.4ms
+0: 480x640 1 person, 1 laptop, 1 cell phone, 1 book, 98.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 98.3ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 1 cell phone, 1 book, 94.4ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 85.3ms
+0: 480x640 1 person, 1 knife, 1 cell phone, 1 book, 72.0ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 76.2ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 73.2ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 80.7ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 78.0ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 1 book, 86.9ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 78.6ms
+0: 480x640 1 person, 1 knife, 2 books, 81.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 2 books, 83.8ms
+0: 480x640 1 person, 1 knife, 2 books, 74.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 2 books, 81.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 2 books, 79.9ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 2 books, 75.4ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 1 cell phone, 1 book, 80.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 2 books, 77.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 1 cell phone, 1 book, 86.3ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 1 cell phone, 1 book, 79.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 1 book, 75.5ms
+0: 480x640 1 person, 1 dining table, 1 laptop, 2 books, 90.3ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 2 books, 90.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 2 books, 83.5ms
+0: 480x640 1 person, 1 knife, 2 books, 86.9ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 2 books, 77.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 2 books, 79.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 2 books, 80.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 78.6ms
+0: 480x640 1 person, 1 knife, 1 cake, 1 dining table, 1 book, 73.5ms
+0: 480x640 1 person, 1 cake, 1 dining table, 1 book, 80.3ms
+0: 480x640 1 person, 1 knife, 1 cell phone, 1 book, 78.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 2 books, 81.3ms
+0: 480x640 1 person, 1 knife, 2 dining tables, 1 book, 75.4ms
+0: 480x640 1 person, 1 knife, 1 cake, 1 dining table, 1 book, 72.8ms
+0: 480x640 2 persons, 1 knife, 1 cake, 1 dining table, 1 book, 75.9ms
+0: 480x640 1 person, 1 knife, 1 cake, 1 dining table, 1 book, 76.0ms
+[StudySession] diag 19:31:17 conf=0.81 h/h0=1.00 move=0.191 drowsy=-
+0: 480x640 1 person, 1 knife, 1 book, 79.0ms
+0: 480x640 1 person, 1 knife, 1 cell phone, 2 books, 77.4ms
+0: 480x640 1 person, 1 knife, 2 books, 79.4ms
+0: 480x640 2 persons, 1 knife, 1 cell phone, 1 book, 82.2ms
+0: 480x640 1 knife, 1 cell phone, 1 book, 73.1ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 79.8ms
+0: 480x640 1 dining table, 1 cell phone, 2 books, 74.9ms
+0: 480x640 1 cell phone, 1 book, 74.8ms
+0: 480x640 1 cell phone, 2 books, 75.6ms
+0: 480x640 1 cell phone, 1 book, 73.7ms
+0: 480x640 1 cell phone, 1 book, 80.6ms
+0: 480x640 1 cell phone, 2 books, 71.1ms
+0: 480x640 1 cell phone, 1 book, 76.6ms
+0: 480x640 1 cell phone, 2 books, 82.7ms
+0: 480x640 1 bird, 1 cell phone, 1 book, 83.5ms
+0: 480x640 1 book, 83.6ms
+0: 480x640 1 cell phone, 1 book, 71.2ms
+0: 480x640 1 cell phone, 1 book, 84.6ms
+0: 480x640 1 cell phone, 1 book, 78.5ms
+0: 480x640 1 cell phone, 2 books, 83.1ms
+0: 480x640 1 cell phone, 2 books, 73.4ms
+0: 480x640 1 cell phone, 2 books, 99.7ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 110.3ms
+0: 480x640 2 books, 83.4ms
+0: 480x640 1 bird, 2 books, 72.3ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 76.2ms
+0: 480x640 1 cell phone, 2 books, 83.5ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 84.4ms
+0: 480x640 1 knife, 1 book, 72.6ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 1 book, 75.9ms
+0: 480x640 1 knife, 1 cell phone, 1 book, 78.5ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 1 book, 81.4ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 1 book, 87.1ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 1 book, 86.1ms
+0: 480x640 1 bird, 1 knife, 1 book, 87.2ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 1 book, 78.5ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 1 book, 79.2ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 68.3ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 1 scissors, 72.1ms
+[StudySession] phone 9s metric=0.604 evidence=98
+0: 480x640 2 birds, 1 knife, 1 cell phone, 2 books, 78.3ms
+[StudySession] diag 19:31:27 seated=- (no person >= 0.3) drowsy=-
+0: 480x640 1 bird, 1 knife, 2 books, 73.6ms
+0: 480x640 1 knife, 2 books, 74.9ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 65.9ms
+0: 480x640 1 bird, 1 knife, 2 books, 80.1ms
+0: 480x640 1 bird, 1 knife, 2 books, 78.6ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 71.7ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 63.9ms
+0: 480x640 1 knife, 2 books, 69.9ms
+0: 480x640 1 knife, 2 books, 67.0ms
+0: 480x640 1 bird, 1 knife, 2 books, 65.9ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 72.9ms
+0: 480x640 1 knife, 2 books, 69.9ms
+0: 480x640 1 knife, 2 books, 64.1ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 73.0ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 72.0ms
+0: 480x640 1 knife, 2 books, 75.3ms
+0: 480x640 2 birds, 1 knife, 1 cell phone, 2 books, 64.7ms
+0: 480x640 1 bird, 1 knife, 2 books, 71.4ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 68.1ms
+0: 480x640 1 cell phone, 2 books, 63.7ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 62.2ms
+0: 480x640 1 cell phone, 2 books, 77.5ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 81.8ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 92.2ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 75.8ms
+0: 480x640 1 knife, 2 books, 65.2ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 76.2ms
+0: 480x640 1 bird, 1 knife, 2 books, 79.2ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 79.2ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 76.0ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 77.4ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 62.3ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 64.8ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 70.5ms
+0: 480x640 1 bird, 1 knife, 2 books, 73.2ms
+0: 480x640 2 birds, 1 knife, 1 cell phone, 2 books, 68.5ms
+0: 480x640 1 bird, 1 knife, 2 books, 69.9ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 66.7ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 67.8ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 69.8ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 72.3ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 63.9ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 58.4ms
+0: 480x640 1 cell phone, 2 books, 69.8ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 64.2ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 74.8ms
+0: 480x640 1 cell phone, 2 books, 70.3ms
+0: 480x640 2 books, 61.9ms
+0: 480x640 2 birds, 1 knife, 1 cell phone, 2 books, 66.2ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 70.5ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 68.0ms
+[StudySession] diag 19:31:32 seated=- (no person >= 0.3) drowsy=-
+0: 480x640 1 cell phone, 2 books, 68.5ms
+0: 480x640 1 cell phone, 2 books, 70.8ms
+0: 480x640 1 cell phone, 2 books, 61.8ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 62.2ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 61.0ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 67.2ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 66.6ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 70.6ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 69.0ms
+0: 480x640 1 knife, 2 books, 67.3ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 72.6ms
+0: 480x640 2 books, 82.6ms
+0: 480x640 2 birds, 1 knife, 2 books, 86.1ms
+0: 480x640 1 bird, 2 books, 82.1ms
+0: 480x640 1 bird, 1 knife, 2 books, 73.7ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 85.3ms
+0: 480x640 2 books, 80.6ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 76.0ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 76.2ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 80.6ms
+0: 480x640 1 bird, 1 knife, 2 books, 86.2ms
+0: 480x640 1 knife, 2 books, 78.0ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 79.5ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 81.0ms
+0: 480x640 1 cell phone, 2 books, 82.0ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 79.4ms
+0: 480x640 1 cell phone, 2 books, 70.4ms
+0: 480x640 1 bird, 1 knife, 2 books, 84.5ms
+0: 480x640 1 bird, 1 knife, 2 books, 77.2ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 82.2ms
+0: 480x640 2 birds, 1 knife, 1 cell phone, 2 books, 74.3ms
+0: 480x640 2 books, 77.8ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 75.6ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 88.3ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 85.2ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 76.9ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 81.7ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 89.2ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 80.0ms
+0: 480x640 2 birds, 1 knife, 1 cell phone, 2 books, 98.0ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 98.7ms
+0: 480x640 1 cell phone, 2 books, 99.9ms
+0: 480x640 1 knife, 2 books, 82.0ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 86.8ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 76.6ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 85.1ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 81.9ms
+[StudySession] diag 19:31:37 seated=- (no person >= 0.3) drowsy=-
+0: 480x640 1 knife, 1 cell phone, 2 books, 82.8ms
+0: 480x640 1 knife, 2 books, 82.1ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 82.9ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 81.9ms
+0: 480x640 1 knife, 2 books, 78.9ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 85.4ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 86.7ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 77.2ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 78.6ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 78.7ms
+0: 480x640 2 birds, 1 knife, 1 cell phone, 2 books, 81.6ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 81.8ms
+0: 480x640 2 birds, 1 knife, 1 cell phone, 2 books, 83.0ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 83.0ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 78.4ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 78.3ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 78.9ms
+0: 480x640 1 cell phone, 2 books, 85.5ms
+0: 480x640 1 knife, 2 books, 84.9ms
+0: 480x640 1 bird, 1 knife, 2 books, 82.8ms
+0: 480x640 2 books, 87.0ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 84.3ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 81.6ms
+0: 480x640 1 cell phone, 2 books, 79.8ms
+0: 480x640 1 knife, 2 books, 73.8ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 84.1ms
+0: 480x640 1 cell phone, 2 books, 83.3ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 82.1ms
+0: 480x640 1 bird, 1 knife, 2 books, 78.6ms
+0: 480x640 1 bird, 1 knife, 2 books, 81.9ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 78.7ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 78.3ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 75.6ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 83.2ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 88.4ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 87.3ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 79.7ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 80.0ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 75.1ms
+0: 480x640 2 books, 75.7ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 89.5ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 89.4ms
+0: 480x640 1 knife, 2 books, 81.8ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 80.1ms
+0: 480x640 1 bird, 1 knife, 2 books, 94.7ms
+0: 480x640 1 knife, 2 books, 77.3ms
+[StudySession] diag 19:31:43 seated=- (no person >= 0.3) drowsy=-
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 81.3ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 84.1ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 94.5ms
+0: 480x640 1 cell phone, 2 books, 84.7ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 73.7ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 76.5ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 80.5ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 87.9ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 78.1ms
+0: 480x640 1 knife, 2 books, 79.3ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 85.6ms
+0: 480x640 1 cell phone, 2 books, 81.5ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 85.5ms
+0: 480x640 1 knife, 2 books, 73.9ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 82.9ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 79.2ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 82.7ms
+0: 480x640 1 knife, 2 books, 79.9ms
+0: 480x640 1 cell phone, 2 books, 95.4ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 95.6ms
+0: 480x640 2 birds, 1 cell phone, 2 books, 83.1ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 83.2ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 73.2ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 78.8ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 77.1ms
+0: 480x640 1 bird, 1 knife, 2 books, 85.5ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 90.2ms
+0: 480x640 1 cell phone, 2 books, 80.6ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 80.0ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 86.5ms
+0: 480x640 1 knife, 2 books, 82.4ms
+0: 480x640 1 knife, 2 books, 80.0ms
+0: 480x640 2 birds, 1 knife, 1 cell phone, 2 books, 76.2ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 79.4ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 77.2ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 84.2ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 74.2ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 76.7ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 77.5ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 78.6ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 71.2ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 74.4ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 77.4ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 82.1ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 86.3ms
+0: 480x640 1 cell phone, 2 books, 89.1ms
+[StudySession] diag 19:31:48 seated=- (no person >= 0.3) drowsy=-
+0: 480x640 1 knife, 1 cell phone, 2 books, 74.9ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 82.7ms
+0: 480x640 2 books, 81.3ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 81.5ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 75.6ms
+0: 480x640 1 cell phone, 2 books, 84.6ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 81.7ms
+0: 480x640 1 cell phone, 2 books, 77.9ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 90.7ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 79.6ms
+0: 480x640 1 cell phone, 2 books, 79.4ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 84.2ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 82.6ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 78.2ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 75.4ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 82.2ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 77.7ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 83.6ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 83.3ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 83.3ms
+0: 480x640 1 bird, 1 knife, 2 books, 91.8ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 82.6ms
+0: 480x640 1 knife, 2 books, 82.2ms
+0: 480x640 1 knife, 2 books, 76.7ms
+0: 480x640 1 cell phone, 2 books, 72.2ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 78.1ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 74.0ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 84.9ms
+0: 480x640 1 cell phone, 2 books, 78.9ms
+0: 480x640 1 bird, 1 knife, 2 books, 82.6ms
+0: 480x640 2 birds, 1 knife, 2 books, 80.1ms
+0: 480x640 1 knife, 2 books, 81.3ms
+0: 480x640 1 bird, 2 books, 78.1ms
+0: 480x640 1 cell phone, 2 books, 78.6ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 75.1ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 80.2ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 78.6ms
+0: 480x640 2 birds, 1 knife, 1 cell phone, 2 books, 91.5ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 73.9ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 92.6ms
+0: 480x640 1 knife, 2 books, 82.4ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 80.6ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 75.5ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 81.4ms
+0: 480x640 1 cell phone, 2 books, 71.5ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 99.9ms
+[StudySession] diag 19:31:53 seated=- (no person >= 0.3) drowsy=-
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 104.1ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 102.9ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 87.9ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 88.5ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 84.0ms
+0: 480x640 1 knife, 1 cell phone, 1 book, 70.7ms
+0: 480x640 1 bird, 1 cell phone, 1 book, 78.9ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 76.3ms
+0: 480x640 1 knife, 1 cell phone, 1 book, 77.3ms
+0: 480x640 1 cell phone, 2 books, 91.1ms
+0: 480x640 1 cell phone, 2 books, 85.5ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 93.4ms
+0: 480x640 1 bird, 1 knife, 1 cell phone, 2 books, 92.0ms
+0: 480x640 1 cell phone, 1 book, 90.6ms
+0: 480x640 1 bird, 1 cell phone, 2 books, 96.0ms
+0: 480x640 1 cell phone, 2 books, 91.8ms
+0: 480x640 1 cell phone, 2 books, 104.0ms
+0: 480x640 2 books, 107.8ms
+0: 480x640 2 books, 105.6ms
+0: 480x640 1 knife, 1 cell phone, 2 books, 102.6ms
+0: 480x640 1 person, 2 books, 81.1ms
+0: 480x640 1 cell phone, 2 books, 83.2ms
+0: 480x640 1 person, 1 cell phone, 2 books, 77.6ms
+[StudySession] away 38s post=99
+0: 480x640 1 person, 1 knife, 1 cell phone, 1 book, 74.4ms
+[StudySession] diag 19:31:58 conf=0.84 h/h0=1.00 move=0.462 drowsy=-
+0: 480x640 1 person, 1 cell phone, 2 books, 71.5ms
+0: 480x640 1 person, 1 cell phone, 2 books, 72.0ms
+0: 480x640 1 person, 1 cell phone, 1 book, 63.2ms
+0: 480x640 1 person, 1 knife, 1 cell phone, 1 book, 69.1ms
+0: 480x640 1 person, 1 cell phone, 2 books, 71.9ms
+0: 480x640 1 person, 1 knife, 1 cell phone, 2 books, 67.7ms
+0: 480x640 1 person, 1 knife, 1 cell phone, 2 books, 68.3ms
+0: 480x640 1 person, 1 knife, 1 cell phone, 2 books, 76.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 2 books, 93.9ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 2 books, 91.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 2 books, 78.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 2 books, 75.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 2 books, 71.2ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 2 books, 63.4ms
+0: 480x640 1 person, 1 knife, 1 laptop, 1 cell phone, 2 books, 67.3ms
+0: 480x640 1 person, 1 knife, 1 laptop, 2 books, 95.3ms
+0: 480x640 1 person, 1 knife, 1 book, 91.4ms
+0: 480x640 1 person, 1 knife, 1 book, 77.6ms
+0: 480x640 1 person, 1 knife, 1 book, 82.1ms
+0: 480x640 1 person, 1 book, 81.4ms
+0: 480x640 1 person, 1 book, 82.3ms
+0: 480x640 1 person, 1 knife, 1 book, 74.2ms
+0: 480x640 1 person, 1 knife, 1 book, 93.2ms
+0: 480x640 1 person, 2 knifes, 1 book, 1 scissors, 99.3ms
+0: 480x640 1 person, 1 knife, 1 book, 93.8ms
+0: 480x640 1 person, 1 knife, 1 book, 90.9ms
+0: 480x640 1 person, 1 knife, 1 book, 89.8ms
+0: 480x640 1 person, 1 book, 95.6ms
+0: 480x640 1 person, 1 book, 108.0ms
+0: 480x640 1 person, 1 knife, 1 book, 102.4ms
+0: 480x640 1 person, 1 book, 91.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 108.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 92.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 1 scissors, 82.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 91.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 84.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 85.5ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 83.9ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 83.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 86.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 85.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 82.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 85.9ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 86.2ms
+[StudySession] diag 19:32:03 conf=0.72 h/h0=1.14 move=0.474 drowsy=-
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 86.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 84.9ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 76.7ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 76.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 86.9ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 78.8ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 85.0ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 82.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 89.7ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 84.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 73.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 90.7ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 86.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 87.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 85.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 90.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 79.3ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 80.0ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 73.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 75.9ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 83.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 87.7ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 82.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 77.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 83.7ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 81.0ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 78.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 81.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 84.6ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 85.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 84.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 80.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 76.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 79.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 83.9ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 86.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 89.0ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 94.0ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 91.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 92.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 82.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 80.3ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 86.3ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 91.3ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 88.0ms
+[StudySession] diag 19:32:08 conf=0.73 h/h0=1.14 move=0.126 drowsy=-
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 81.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 84.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 91.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 86.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 76.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 78.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 85.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 78.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 79.7ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 89.9ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 86.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 86.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 92.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 79.1ms
+0: 480x640 1 person, 1 knife, 1 book, 85.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 74.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 82.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 78.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 84.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 89.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 84.3ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 89.9ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 83.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 89.7ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 88.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 88.7ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 83.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 84.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 81.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 80.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 89.7ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 79.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 78.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 84.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 79.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 82.6ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 78.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 83.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 91.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 79.2ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 95.9ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 79.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 91.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 81.2ms
+[StudySession] diag 19:32:13 conf=0.72 h/h0=1.17 move=0.027 drowsy=cond 12s
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 87.6ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 87.0ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 90.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 88.3ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 87.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 90.7ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 86.5ms
+0: 480x640 1 person, 1 dining table, 1 book, 85.7ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 78.6ms
+0: 480x640 1 person, 1 knife, 1 cell phone, 1 book, 86.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 82.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 84.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 82.3ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 87.3ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 83.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 83.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 77.0ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 87.1ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 85.3ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 78.3ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 106.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 79.4ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 80.7ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 88.9ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 92.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 90.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 80.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 82.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 79.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 78.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 88.9ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 81.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 93.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 83.3ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 84.6ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 95.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 77.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 81.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 78.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 83.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 84.7ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 86.0ms
+0: 480x640 1 person, 1 dining table, 1 cell phone, 1 book, 91.7ms
+[StudySession] diag 19:32:18 conf=0.76 h/h0=1.14 move=0.023 drowsy=cond 17s
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 81.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 84.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 86.9ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 79.9ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 89.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 83.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 97.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 83.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 79.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 78.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 81.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 78.0ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 106.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 90.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 90.3ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 82.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 89.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 83.7ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 79.5ms
+0: 480x640 1 person, 1 dining table, 1 book, 88.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 90.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 96.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 85.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 80.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 81.6ms
+0: 480x640 1 person, 1 dining table, 1 book, 88.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 88.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 70.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 92.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 81.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 84.9ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 82.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 74.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 90.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 85.7ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 93.8ms
+0: 480x640 1 person, 1 dining table, 1 book, 88.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 80.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 82.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 82.3ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 88.9ms
+0: 480x640 1 person, 1 dining table, 1 book, 88.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 86.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 80.5ms
+[StudySession] diag 19:32:23 conf=0.67 h/h0=1.14 move=0.022 drowsy=active
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 88.0ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 73.3ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 78.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 82.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 84.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 87.9ms
+0: 480x640 1 person, 1 dining table, 1 book, 87.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 83.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 88.7ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 84.2ms
+0: 480x640 1 person, 1 dining table, 1 book, 86.0ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 103.9ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 84.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 88.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 89.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 87.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 83.2ms
+0: 480x640 1 person, 1 dining table, 1 book, 80.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 88.8ms
+0: 480x640 1 person, 1 dining table, 1 book, 87.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 81.9ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 83.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 75.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 87.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 83.0ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 78.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 84.3ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 89.3ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 82.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 76.1ms
+0: 480x640 1 person, 1 dining table, 1 book, 95.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 88.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 87.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 80.7ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 86.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 89.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 86.7ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 85.0ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 87.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 90.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 82.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 85.6ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 cell phone, 1 book, 80.3ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 80.5ms
+[StudySession] diag 19:32:28 conf=0.76 h/h0=1.16 move=0.015 drowsy=active
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 84.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 92.0ms
+0: 480x640 1 person, 1 dining table, 1 book, 76.7ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 86.7ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 99.0ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 89.9ms
+0: 480x640 1 person, 1 dining table, 1 book, 91.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 76.5ms
+0: 480x640 1 person, 1 dining table, 1 book, 82.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 81.7ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 86.8ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 82.2ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 85.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 79.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 89.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 78.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 87.4ms
+0: 480x640 1 person, 1 knife, 1 book, 78.4ms
+0: 480x640 1 person, 1 knife, 1 book, 85.4ms
+0: 480x640 1 person, 1 knife, 1 book, 83.6ms
+0: 480x640 1 person, 1 knife, 1 book, 77.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 79.1ms
+0: 480x640 1 person, 1 knife, 1 book, 80.3ms
+0: 480x640 1 person, 1 knife, 1 book, 84.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 89.3ms
+0: 480x640 1 person, 1 book, 88.8ms
+0: 480x640 1 person, 1 knife, 1 book, 79.7ms
+0: 480x640 1 person, 1 knife, 1 book, 85.5ms
+0: 480x640 1 person, 1 knife, 1 book, 80.0ms
+0: 480x640 1 person, 1 book, 75.3ms
+0: 480x640 1 person, 1 book, 78.6ms
+0: 480x640 1 person, 1 knife, 1 book, 82.7ms
+0: 480x640 1 person, 1 knife, 1 book, 93.2ms
+0: 480x640 1 person, 1 knife, 2 books, 81.0ms
+0: 480x640 1 person, 1 knife, 2 books, 81.9ms
+0: 480x640 1 person, 1 knife, 1 laptop, 2 books, 72.5ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 laptop, 1 book, 89.8ms
+0: 480x640 1 person, 1 knife, 1 book, 89.0ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 82.4ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 85.7ms
+0: 480x640 1 person, 1 knife, 1 book, 68.1ms
+0: 480x640 1 person, 1 knife, 86.7ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 96.1ms
+0: 480x640 1 person, 1 knife, 1 dining table, 1 book, 84.1ms
+0: 480x640 1 person, 1 knife, 1 book, 85.2ms
+[StudySession] diag 19:32:33 conf=0.60 h/h0=0.98 move=0.151 drowsy=active
+0: 480x640 1 person, 1 knife, 1 book, 88.2ms
+0: 480x640 1 person, 1 knife, 1 book, 82.0ms
+[StudySession] drowsy 30s metric=1.15 evidence=100
+0: 480x640 1 person, 1 knife, 1 book, 83.7ms
+0: 480x640 1 person, 1 cat, 1 book, 70.5ms
+0: 480x640 1 person, 1 cat, 1 book, 71.1ms
+0: 480x640 1 person, 1 cat, 1 dog, 1 book, 76.5ms
+0: 480x640 1 person, 1 cat, 1 book, 73.5ms
+0: 480x640 1 person, 1 book, 78.5ms
+0: 480x640 1 person, 1 book, 70.3ms
+0: 480x640 1 person, 1 book, 74.1ms
+[StudySession] end 10 seated=432s net=219s post=101
+Speed: 0.8ms pre-process, 85.0ms inference, 1.0ms NMS per image at shape (1, 3, 640, 640)
+Results saved to [1mruns\detect\exp24[0m

@@ -1,0 +1,6 @@
+[calibrate] person boxes=110 roi=[0.151, 0.0, 0.809, 1.0] h0=0.73
+[calibrate] lie: person in 109/109 frames -> lie_height=0.927 lie_conf=0.703
+[calibrate] pen boxes=1 (wide 0), phone boxes=84 (wide 84)
+[calibrate] empty seat: person in 0/109 frames
+[calibrate] 완료: version 3 use_conf=0.500 (펜 상위 0.00, 휴대폰 하위 0.34)
+[calibrate] log: C:\jinjja-gongbu\docs\logs\calib_20261208_192302
