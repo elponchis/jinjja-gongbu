@@ -56,6 +56,18 @@ def seated_box(person_boxes, roi, img_w, img_h):
     return best
 
 
+def pick_seated(persons, roi, img_w, img_h, keeping, start_conf=0.5, keep_conf=0.3):
+    """persons: [((x1,y1,x2,y2), conf)]. 착석 박스와 그 conf, 없으면 (None, None).
+    처음 앉을 때(keeping=False)는 start_conf 이상만 보고, 세션 중(keeping=True)에는 keep_conf까지 낮춘다.
+    엎드리면 사람 모양이 덜 분명해져 conf가 0.5 밑으로 떨어지는데, 이때 자리를 비운 것으로 보지 않으려고 둔 이력 기준이다."""
+    th = keep_conf if keeping else start_conf
+    boxes = [(tuple(b), c) for b, c in persons if c >= th]
+    box = seated_box([b for b, _ in boxes], roi, img_w, img_h)
+    if box is None:
+        return None, None
+    return box, max(c for b, c in boxes if b == box)
+
+
 class SessionTracker:
     """착석 여부의 시간열을 세션 이벤트로 바꾼다. 서버, 카메라와 무관해서 시간을 넣어 시험할 수 있다.
 
@@ -208,7 +220,9 @@ class SessionClient:
 class StudySessionRecorder:
     """detect.py에서 쓰는 묶음: 착석 판정 + 세션 상태 기계 + 휴대폰 사용(F2) + 졸음(F3) + 서버 게시 + 화면 표시."""
 
-    PERSON_CONF = 0.5
+    PERSON_CONF = 0.5   # 처음 앉을 때 (세션 시작 판정)
+    KEEP_CONF = 0.3     # 세션 중 착석 유지 (엎드린 자세는 conf가 낮게 나온다)
+    DIAG_SEC = 5        # 진단 로그 간격
     DEFAULT_USE_CONF = 0.735   # 캘리브레이션 전 기본값 (1차 측정 데이터에서 얻은 값)
 
     def __init__(self, host, token, username=''):
@@ -239,6 +253,7 @@ class StudySessionRecorder:
         self.client.close_leftovers()
         self.seated = False
         self.phone_cand = False
+        self.diag_at = None
         print('[StudySession] roi={} start={}s blip={}s away={}s'.format(
             self.roi, self.tracker.start_sec.seconds, self.tracker.blip_sec.seconds,
             self.tracker.away_sec.seconds))
@@ -268,12 +283,13 @@ class StudySessionRecorder:
                 best = conf if best is None else max(best, conf)
         return best is not None, best
 
-    def add(self, person_boxes, image, phones=(), raw=None):
-        """person_boxes: [(x1,y1,x2,y2)], phones: [((x1,y1,x2,y2), conf)] cell phone 박스,
-        raw: 박스를 그리기 전 프레임 (등록 외형 비교용)."""
+    def add(self, persons, image, phones=(), raw=None):
+        """persons: [((x1,y1,x2,y2), conf)] person 박스 (conf >= KEEP_CONF),
+        phones: [((x1,y1,x2,y2), conf)] cell phone 박스, raw: 박스를 그리기 전 프레임 (등록 외형 비교용)."""
         h, w = image.shape[:2]
         now = self.now()
-        box = seated_box(person_boxes, self.roi, w, h)
+        box, pconf = pick_seated(persons, self.roi, w, h, self.tracker.open,
+                                 self.PERSON_CONF, self.KEEP_CONF)
         self.seated = box is not None
         for event in self.tracker.update(self.seated, now):
             if event[0] == 'end':
@@ -287,7 +303,23 @@ class StudySessionRecorder:
                 self.client.handle(('phone',) + seg)
             for seg in self.drowsy.update(box_metrics(box, w, h) if box else None, now, image):
                 self.client.handle(('drowsy',) + seg)
+            self.diag(now, box, pconf, h)
         return image
+
+    def diag(self, now, box, pconf, img_h):
+        """세션 중 DIAG_SEC마다 착석 박스 conf, 높이/h0, 움직임을 한 줄 남긴다 (실제 카메라 문제 분석용)."""
+        if self.diag_at is not None and (now - self.diag_at).total_seconds() < self.DIAG_SEC:
+            return
+        self.diag_at = now
+        d = self.drowsy
+        if box is None:
+            print('[StudySession] diag {} seated=- (no person >= {})'.format(now.strftime('%H:%M:%S'), self.KEEP_CONF))
+            return
+        ratio = (box[3] - box[1]) / img_h / d.h0 if d.h0 else None
+        print('[StudySession] diag {} conf={:.2f} h/h0={} move={:.3f} drowsy={}'.format(
+            now.strftime('%H:%M:%S'), pconf, '{:.2f}'.format(ratio) if ratio else '-', d.motion(),
+            'active' if d.active else ('cond {:.0f}s'.format((now - d.cond_start).total_seconds())
+                                       if d.cond_start else '-')))
 
     def close_segments(self, end):
         """세션이 끝날 때 진행 중인 휴대폰, 졸음 구간을 세션 끝 시각에 닫는다."""

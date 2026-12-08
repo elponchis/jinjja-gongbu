@@ -8,7 +8,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'yolov5'))
-from study_session import SessionTracker, seated_box, parse_roi  # noqa: E402
+from study_session import SessionTracker, pick_seated, seated_box, parse_roi  # noqa: E402
 
 T0 = datetime(2026, 12, 6, 10, 0, 0).astimezone()
 FPS = 10
@@ -93,3 +93,31 @@ class SeatTest(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class KeepConfTest(unittest.TestCase):
+    """2026-12-08 F3 실제 확인: 엎드리자 person conf가 0.5 밑으로 떨어져 자리 이탈로 세션이 끝난 문제."""
+    roi = (0.2, 0.0, 0.8, 1.0)
+    lying = [((200, 300, 440, 480), 0.38)]   # 엎드린 자세: 낮은 박스, conf 0.38
+
+    def test_low_conf_does_not_start_session(self):
+        self.assertEqual(pick_seated(self.lying, self.roi, 640, 480, keeping=False), (None, None))
+
+    def test_low_conf_keeps_seat_during_session(self):
+        box, conf = pick_seated(self.lying, self.roi, 640, 480, keeping=True)
+        self.assertEqual(box, (200, 300, 440, 480))
+        self.assertAlmostEqual(conf, 0.38)
+
+    def test_below_keep_conf_is_absent(self):
+        self.assertEqual(pick_seated([((200, 300, 440, 480), 0.2)], self.roi, 640, 480, keeping=True), (None, None))
+
+    def test_lying_3min_stays_one_session(self):
+        """앉기 30초 -> 엎드림(conf 0.38) 3분 -> 고개 듦 30초: 세션 하나로 이어진다."""
+        tracker = SessionTracker()
+        events, t = [], T0
+        for sec in range(0, 240):
+            persons = [((200, 100, 440, 480), 0.9)] if sec < 30 or sec >= 210 else self.lying
+            box, _ = pick_seated(persons, self.roi, 640, 480, tracker.open)
+            events += tracker.update(box is not None, t + timedelta(seconds=sec))
+        kinds = [e[0] for e in events]
+        self.assertEqual(kinds, ['start'])

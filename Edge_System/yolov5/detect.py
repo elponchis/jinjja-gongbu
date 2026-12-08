@@ -266,8 +266,8 @@ def run(
                 for *xyxy, conf, cls in reversed(det):
                     detected[int(cls)] = 1  # added
                     confs[int(cls)] = max(confs[int(cls)], float(conf))  # added
-                    if names[int(cls)] == "person" and float(conf) >= StudySessionRecorder.PERSON_CONF:  # added (F1)
-                        persons.append([float(v) for v in xyxy])  # added (F1)
+                    if names[int(cls)] == "person" and float(conf) >= StudySessionRecorder.KEEP_CONF:  # added (F1)
+                        persons.append(([float(v) for v in xyxy], float(conf)))  # added (F1) 시작 0.5, 유지 0.3은 recorder가 판단
                     if names[int(cls)] == "cell phone":  # added (F2)
                         phones.append(([float(v) for v in xyxy], float(conf)))  # added (F2)
                     c = int(cls)  # integer class
