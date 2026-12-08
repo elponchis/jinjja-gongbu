@@ -106,5 +106,4 @@ cd yolov5
 |---|---|
 | docs/SPEC.md | 기능 정의, 데이터 모델, API, 판정 수식, 검증 계획 |
 | docs/TEST_LOG.md | 기준 측정과 시나리오 결과 |
-| docs/AI_USAGE.md | AI 활용 기록 |
 | docs/TROUBLESHOOTING.md | 문제 해결 기록 |
