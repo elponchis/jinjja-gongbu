@@ -15,6 +15,7 @@ detect.py가 프레임마다 person 박스를 넘기면
 """
 import atexit
 import os
+import time
 from datetime import datetime, timedelta
 
 import cv2
@@ -143,27 +144,56 @@ def event_title(kind, start, end=None):
 
 
 class SessionClient:
-    """서버 API 호출. 실패해도 검출은 계속되도록 예외를 삼키고 로그만 남긴다."""
+    """서버 API 호출. 실패해도 검출은 계속되도록 예외를 삼키고 로그만 남긴다.
 
-    def __init__(self, host, token, username=''):
+    auth: 토큰 문자열, 또는 token 속성과 ensure_login()/logout()이 있는 로그인 객체(ChangeDetection).
+    서버에 닿지 않으면 RETRY_SEC 동안은 요청하지 않고 바로 건너뛴다 (검출 루프가 timeout으로 멈추지 않게).
+    실패한 요청은 쌓아 두지 않는다 (재전송 없음).
+    """
+
+    RETRY_SEC = 10.0
+
+    def __init__(self, host, auth, username=''):
         self.host = host
-        self.headers = {'Authorization': 'Token ' + token, 'Accept': 'application/json'}
+        self.auth = auth
         self.username = username
         self.session_id = None
         self.config_ver = None
+        self.down_until = 0.0   # 이 시각(monotonic)까지는 서버가 꺼진 것으로 보고 건너뛴다
+
+    def token(self):
+        if isinstance(self.auth, str):
+            return self.auth
+        return self.auth.token if self.auth.ensure_login() else ''
+
+    def ready(self):
+        """지금 서버에 요청을 보낼 수 있는가 (토큰이 있고, 최근에 연결 실패가 없었다)."""
+        return time.monotonic() >= self.down_until and bool(self.token())
 
     def _call(self, method, path, data, files=None):
+        if time.monotonic() < self.down_until:
+            print('[StudySession] skip', method, path, '(서버 연결 없음)')
+            return None
+        token = self.token()
+        if not token:
+            print('[StudySession] skip', method, path, '(로그인 전)')
+            return None
+        headers = {'Authorization': 'Token ' + token, 'Accept': 'application/json'}
         try:
             if files:   # 근거 캡처 (multipart)
-                res = requests.post(self.host + path, data=data, files=files, headers=self.headers, timeout=10)
+                res = requests.post(self.host + path, data=data, files=files, headers=headers, timeout=10)
             else:
-                res = requests.request(method, self.host + path, json=data, headers=self.headers, timeout=5)
+                res = requests.request(method, self.host + path, json=data, headers=headers, timeout=5)
+            if res.status_code == 401 and not isinstance(self.auth, str):
+                self.auth.logout()   # 토큰이 거부되면 다시 로그인
             if res.status_code >= 400:
                 print('[StudySession]', method, path, res.status_code, res.text[:200])
                 return None
             return res.json()
         except requests.RequestException as e:
-            print('[StudySession]', method, path, 'failed:', e)
+            self.down_until = time.monotonic() + self.RETRY_SEC
+            print('[StudySession]', method, path, '서버에 닿지 않음, {:.0f}초 동안 건너뜀: {}'.format(
+                self.RETRY_SEC, type(e).__name__))
             return None
 
     def get_config(self):
@@ -187,13 +217,10 @@ class SessionClient:
     def close_leftovers(self):
         """지난 실행이 강제 종료되어 열린 채 남은 세션을 닫는다.
         언제 끝났는지 알 수 없으므로 마지막 구간 끝(없으면 시작 시각)으로 닫는다."""
-        try:
-            res = requests.get(self.host + '/api_root/sessions/?open=1', headers=self.headers, timeout=5)
-            res.raise_for_status()
-        except requests.RequestException as e:
-            print('[StudySession] leftover check failed:', e)
+        data = self._call('GET', '/api_root/sessions/?open=1', None)
+        if not isinstance(data, list):
             return
-        for ses in res.json():
+        for ses in data:
             detail = self._call('GET', '/api_root/sessions/{}/'.format(ses['id']), None) or {}
             ends = [seg['ended_at'] for seg in detail.get('segments', [])]
             end = max(ends) if ends else ses['started_at']
@@ -249,9 +276,11 @@ class StudySessionRecorder:
     DIAG_SEC = 5        # 진단 로그 간격
     DEFAULT_USE_CONF = 0.735   # 캘리브레이션 전 기본값 (1차 측정 데이터에서 얻은 값)
 
-    def __init__(self, host, token, username=''):
-        self.client = SessionClient(host, token, username)
+    def __init__(self, host, auth, username=''):
+        self.client = SessionClient(host, auth, username)
         config = self.client.get_config() or {}
+        self.config_loaded = bool(config)   # False면 서버가 살아났을 때 다시 받는다
+        self.config_retry_at = 0.0
         # 좌석 ROI: 환경변수 > 캘리브레이션 값 > 기본값
         if os.environ.get('SEAT_ROI'):
             self.roi = parse_roi(os.environ['SEAT_ROI'])
@@ -290,6 +319,35 @@ class StudySessionRecorder:
             self.base_height or 'auto (first 30s)', self.lie_height or '-', self.drowsy_sec))
         atexit.register(self.close)   # Ctrl+C로 끝나도 세션을 닫는다
 
+    def reload_config(self):
+        """시작할 때 서버에 닿지 않아 기본값으로 판정하던 중 서버가 살아나면, 판정 설정을 받아 적용한다.
+        환경변수로 정한 값은 그대로 둔다. 진행 중인 세션의 졸음 판정 기록은 유지한다."""
+        if self.config_loaded or time.monotonic() < self.config_retry_at or not self.client.ready():
+            return
+        config = self.client.get_config()
+        if not config:
+            self.config_retry_at = time.monotonic() + self.client.RETRY_SEC
+            return
+        self.config_loaded = True
+        if not os.environ.get('SEAT_ROI') and config.get('roi'):
+            self.roi = parse_roi(','.join(str(v) for v in config['roi']))
+        if not os.environ.get('SEAT_AWAY_SEC') and config.get('away_sec'):
+            self.tracker.away_sec = timedelta(seconds=float(config['away_sec']))
+        self.use_conf = float(config.get('use_conf', self.use_conf))
+        self.ar_max = float(config.get('ar_max', self.ar_max))
+        self.hist_pen = config.get('hist_pen')
+        self.hist_phone = config.get('hist_phone')
+        self.client.config_ver = config.get('version')
+        self.base_height = config.get('base_height')
+        self.lie_height = config.get('lie_height')
+        if not os.environ.get('DROWSY_SEC') and config.get('drowsy_sec'):
+            self.drowsy_sec = float(config['drowsy_sec'])
+        if not self.tracker.open:
+            self.drowsy = self.new_drowsy()
+        print('[StudySession] 서버 연결됨, 판정 설정 v{} 적용 (use_conf={:.3f}, h0={}, lie={})'.format(
+            config.get('version', '-'), self.use_conf, self.base_height, self.lie_height))
+        self.client.close_leftovers()
+
     def new_drowsy(self):
         return DrowsyTracker(h0=self.base_height, drowsy_sec=self.drowsy_sec, lie_height=self.lie_height)
 
@@ -314,6 +372,7 @@ class StudySessionRecorder:
         phones: [((x1,y1,x2,y2), conf)] cell phone 박스, raw: 박스를 그리기 전 프레임 (등록 외형 비교용)."""
         h, w = image.shape[:2]
         now = self.now()
+        self.reload_config()
         box, pconf = pick_seated(persons, self.roi, w, h, self.tracker.open,
                                  self.PERSON_CONF, self.KEEP_CONF)
         # 엎드림+정지 중에 사람이 안 보이면(얼굴이 가려져 conf 하락) 자리를 비운 것이 아니라 계속 엎드린 것으로 본다

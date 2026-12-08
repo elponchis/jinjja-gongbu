@@ -203,7 +203,7 @@ def run(
 
     # Run inference
     cd = ChangeDetection(names)  # added
-    recorder = StudySessionRecorder(cd.HOST, cd.token, cd.USERNAME)  # added (F1, F2) 착석, 휴대폰 사용 판정과 게시
+    recorder = StudySessionRecorder(cd.HOST, cd, cd.USERNAME)  # added (F1~F3) 착석, 휴대폰 사용, 졸음 판정과 게시 (cd가 로그인과 재로그인을 맡는다)
     quit_requested = False  # added (F1) 검출 창에서 q를 누르면 세션을 닫고 끝낸다
     model.warmup(imgsz=(1 if pt or model.triton else bs, 3, *imgsz))  # warmup
     seen, windows, dt = 0, [], (Profile(device=device), Profile(device=device), Profile(device=device))

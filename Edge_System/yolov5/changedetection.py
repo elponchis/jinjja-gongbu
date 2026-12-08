@@ -36,6 +36,9 @@ class ChangeDetection:
     VANISH_FRAMES = 15
     COOLDOWN_SEC = 10.0
     REPORT_EVERY = 100
+    RETRY_SEC = 10.0   # 서버에 닿지 않을 때 다시 로그인을 시도하는 간격
+    TIMEOUT_SEC = 5
+    LOGIN_TIMEOUT_SEC = 15   # 클라우드 로그인은 평소 2초 남짓, 첫 요청은 더 걸린다
 
     def __init__(self, names):
         n = len(names)
@@ -52,15 +55,39 @@ class ChangeDetection:
         self.raw_events = 0
         self.sent_events = 0
 
-        res = requests.post(self.HOST + '/api-token-auth/', {
-            'username': self.USERNAME,
-            'password': self.PASSWORD,
-        })
-        res.raise_for_status()
-        self.token = res.json()['token']
-        print('[ChangeDetection] token = <masked>')  # 토큰은 로그에 남기지 않는다
+        self.next_login = 0.0   # 이 시각(monotonic) 전에는 다시 로그인하지 않는다
+
         print('[ChangeDetection] min_conf={} appear={}f vanish={}f cooldown={}s'.format(
             self.MIN_CONF, self.APPEAR_FRAMES, self.VANISH_FRAMES, self.COOLDOWN_SEC))
+        # 서버에 닿지 않아도 프로그램은 계속한다 (검출과 화면 표시는 그대로, 게시만 건너뜀)
+        self.ensure_login()
+
+    def ensure_login(self):
+        """토큰이 있으면 True. 없으면 RETRY_SEC 간격으로 다시 로그인한다 (실패해도 예외를 내지 않는다)."""
+        if self.token:
+            return True
+        now = time.monotonic()
+        if now < self.next_login:
+            return False
+        try:
+            res = requests.post(self.HOST + '/api-token-auth/', {
+                'username': self.USERNAME,
+                'password': self.PASSWORD,
+            }, timeout=self.LOGIN_TIMEOUT_SEC)
+            res.raise_for_status()
+            self.token = res.json()['token']
+        except (requests.RequestException, ValueError, KeyError) as e:
+            self.next_login = now + self.RETRY_SEC
+            print('[ChangeDetection] 서버 로그인 실패, 게시를 건너뛰고 {:.0f}초 뒤 다시 시도: {}'.format(
+                self.RETRY_SEC, type(e).__name__))
+            return False
+        print('[ChangeDetection] login ok, token = <masked>')  # 토큰은 로그에 남기지 않는다
+        return True
+
+    def logout(self):
+        """서버가 토큰을 거부하거나 닿지 않으면 다음 게시 때 다시 로그인한다."""
+        self.token = ''
+        self.next_login = time.monotonic() + self.RETRY_SEC
 
     def add(self, names, detected_current, save_dir, image, confs=None):
         if confs is None:
@@ -112,6 +139,9 @@ class ChangeDetection:
             self.frames, self.raw_events, self.sent_events, suppressed))
 
     def send(self, save_dir, image):
+        if not self.ensure_login():
+            print('[ChangeDetection] skip post (서버 연결 없음):', '5667 ' + self.title)
+            return
         now = datetime.now().isoformat()
         today = datetime.now()
 
@@ -138,11 +168,18 @@ class ChangeDetection:
             'published_date': now,
         }
 
-        with open(full_path, 'rb') as f:
-            files = {'image': f}
-            res = requests.post(self.HOST + '/api_root/Post/',
-                                data=data, files=files, headers=headers)
+        try:
+            with open(full_path, 'rb') as f:
+                files = {'image': f}
+                res = requests.post(self.HOST + '/api_root/Post/',
+                                    data=data, files=files, headers=headers, timeout=self.TIMEOUT_SEC * 2)
+        except requests.RequestException as e:
+            self.logout()
+            print('[ChangeDetection] skip post (서버에 닿지 않음 {}): {}'.format(type(e).__name__, data['title']))
+            return
 
         print('[ChangeDetection]', res.status_code, data['title'], '|', self.text)
+        if res.status_code == 401:
+            self.logout()
         if res.status_code >= 400:
-            print(res.text)
+            print(res.text[:200])
