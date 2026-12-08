@@ -33,3 +33,24 @@
 - 원인 : 세션 목록 API에 새로 넣은 `timeline` 필드가 구간 시각을 UTC(`...Z`)로 보냈다. 세션 시각은 한국 시간(`+09:00`)이라, 앱이 둘을 같은 기준으로 비교하자 구간이 9시간 밖으로 밀려 막대 범위를 벗어났다. API 응답을 직접 받아 두 시각 형식을 비교해서 찾았다.
 - 해결 : `Service_System/blog/serializers.py`의 `get_timeline`이 세션 시각과 같은 `serializers.DateTimeField().to_representation`으로 시각을 내보내게 했다. 테스트 `test_list_includes_timeline`에 한국 시간 문자열(`2026-12-05T10:01:00`)인지 확인하는 줄을 넣었다. (커밋 c9160bb, 커밋 전에 고쳐 별도 오류 커밋은 없다)
 - 확인 : 앱에서 휴대폰(빨강), 졸음(파랑), 자리 이탈(회색) 구간이 제 위치에 그려졌다. Service 테스트 73개 통과.
+
+### (2026-12-08) 클라우드 admin 로그인이 CSRF 403으로 막힘
+
+- 증상 : PythonAnywhere에 배포한 뒤 휴대폰 Chrome에서 `https://elponchis.pythonanywhere.com/admin/`에 로그인하자 `Forbidden (403) CSRF verification failed. Request aborted.`가 나왔다. (docs/captures/cloud_csrf_403_124100.png)
+- 원인 : PythonAnywhere는 HTTPS를 앞단 프록시에서 끝내고 Django에는 HTTP로 넘긴다. 로그인 폼이 보낸 Origin(`https://...`)과 Django가 보는 주소(`http://...`)가 달라 Django 4 이후의 Origin 검사에 걸렸다. 로컬(HTTP)에서는 둘이 같아 드러나지 않았다.
+- 해결 : `Service_System/mysite/settings.py`에 `CSRF_TRUSTED_ORIGINS = ['https://*.pythonanywhere.com']`를 추가했다. (커밋 f0edf5d) 클라우드에서 `git pull` 후 웹앱 Reload.
+- 확인 : 로그인 POST가 403 없이 처리되었고, 휴대폰에서 admin 로그인과 토큰 확인이 되었다. 테스트 73개 통과.
+
+### (2026-12-08) 클라우드 게시물 사진이 404로 안 보임
+
+- 증상 : Edge가 클라우드에 올린 첫 게시물(`/post/1/`)에서 제목과 본문은 보이는데 사진 자리가 깨졌다. 사진 주소 `/media/images/2026/12/08/13-44-46-393114.jpg`를 직접 열자 404였다.
+- 원인 : 파일은 서버 `Service_System/media/images/...`에 정상 저장되어 있었다(PythonAnywhere Files 화면에서 확인). DEBUG=0이라 Django는 미디어를 서비스하지 않고, 웹앱 설정의 정적 파일 매핑(`/media/` → `.../Service_System/media`)이 처리해야 한다. 매핑을 넣은 설정이 웹앱에 아직 반영되지 않은 상태였던 것으로 본다(정확한 시점은 확인하지 못함).
+- 해결 : 코드 변경 없이 Web 탭에서 웹앱을 Reload했다.
+- 확인 : 같은 주소가 `200 image/jpeg`로 열리고, 게시물 페이지와 앱 목록에 사진이 나왔다. (docs/captures/cloud_linkage_edge_service_134933.jpg)
+
+### (2026-12-08) 접근성 검사 제안 27개
+
+- 증상 : Google Accessibility Scanner로 앱 다섯 화면을 검사하자 터치 영역 부족, 글자 명암비 부족, 라벨 없음 등 제안 27개가 나왔다. (docs/a11y/scanner_home_before.png, scanner_calib_before.png)
+- 원인 : 글자만 있는 작은 버튼(↻, ←, 연결)과 입력란이 48dp보다 작았고, 회색 `#888888`은 밝은 배경에서 명암비가 약 3.4:1로 기준 4.5:1에 못 미쳤다. 목록 컨테이너에 스크린 리더 설명이 없었다.
+- 해결 : 최소 48dp, 회색 `#616161`과 안내 글씨 `#6B6B6B`, 목록 설명 추가 등. 자세한 내용은 docs/a11y/README.md. (커밋 ac263fd)
+- 확인 : 다시 검사하자 다섯 화면 모두 "제안사항 없음". (docs/a11y/scanner_home_after.png)

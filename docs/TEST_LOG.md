@@ -134,6 +134,19 @@ SPEC의 구간 규칙(3초 창 사용 후보 비율 ≥ 0.6이 2초 지속이면
 - 원인: Edge_System/yolov5/changedetection.py 61행이 토큰을 그대로 출력
 - 해결: 61행을 `<masked>` 출력으로 바꾸고, 이번 로그의 토큰 줄도 가렸다. git 기록에는 토큰이 들어간 적이 없다 (`git log -S` 로 확인)
 
+## 클라우드 단계 연결 증빙 (2026-12-08)
+
+PythonAnywhere(`https://elponchis.pythonanywhere.com`)에 배포한 서버로 같은 확인을 다시 했다. Edge `.env`의 `BLOG_HOST`, 앱 서버 설정 모두 클라우드 주소.
+
+| 단계 | 확인 내용 | 증빙 |
+|---|---|---|
+| Edge | detect.py 실행 (13:44:06 시작). 클라우드에서 판정 설정(v0)을 받고 `[ChangeDetection] 201 5667 toilet \| toilet 0.86, person 0.84, bottle 0.60`, 이어서 `[StudySession] start 1 13:44:48` | docs/logs/linkage_cloud_20261208_134406.log, docs/captures/cloud_linkage_edge_service_134933.jpg (왼쪽 로그 발췌) |
+| Service | 웹 `elponchis.pythonanywhere.com/post/1/` 에 같은 제목, 이미지(화면 속 `5667 NO SESSION`), 본문 | docs/captures/cloud_linkage_edge_service_134933.jpg (오른쪽 브라우저, 주소창과 작업표시줄 시각) |
+| Client | 실제 휴대폰 앱이 클라우드에 연결. 게시물 목록 "전체 2개 중 2개", 상세 `#2 · 320×240 · 34.2 KB`(사진 속 `5667 SESSION 00:05:13`), 순공 화면에 진행 중 세션 1개 | docs/captures/cloud_app_posts_135131.png, cloud_app_detail_135131.png, cloud_app_study_135131.png, cloud_app_session_135131.png |
+
+- 세션 #1: 13:44:48 ~ 13:53:03, 착석 495초, 차감 없음. 검출 창에 q 키가 전달되지 않아 프로그램을 강제로 끄고, 종료 시각은 세션 API(PATCH ended_at)로 기록했다
+- 이 확인 중 업로드 사진이 404로 나오는 문제를 발견해 고쳤다 (TROUBLESHOOTING.md 2026-12-08)
+
 ## F1 실제 카메라 확인 (2026-12-07)
 
 웹캠 앞에서 앉기, 30초 남짓 자리 비우기, 다시 앉기, q 종료 순서로 한 번 실행했다. 설정은 기본값 (좌석 영역 0.2~0.8, 시작 5초, 무시 5초, 종료 120초).
