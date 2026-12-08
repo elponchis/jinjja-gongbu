@@ -33,6 +33,10 @@ DEBUG = os.environ.get('DJANGO_DEBUG', '') == '1'
 
 ALLOWED_HOSTS = ['127.0.0.1', '10.0.2.2', '192.168.0.33', '.pythonanywhere.com']
 
+# PythonAnywhere는 HTTPS를 프록시에서 끝내고 Django에는 HTTP로 넘긴다.
+# 그러면 로그인 폼의 Origin(https://...)이 Django가 보는 주소(http://...)와 달라 CSRF 검사에서 403이 난다.
+CSRF_TRUSTED_ORIGINS = ['https://*.pythonanywhere.com']
+
 
 # Application definition
 
