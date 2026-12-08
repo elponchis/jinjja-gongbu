@@ -44,7 +44,6 @@ import java.util.Locale;
  */
 public class SessionActivity extends AppCompatActivity {
 
-    private static final String PREFS = "photoviewer_prefs";
 
     private String siteUrl;
     private String token;
@@ -55,6 +54,8 @@ public class SessionActivity extends AppCompatActivity {
     private TextView textBreakdown;
     private TextView textStatus;
     private LinearLayout listSessions;
+    private View cardSetup;
+    private TextView textSetup;
 
     private LoadDay taskDay;
     private View btnNextDay;
@@ -79,6 +80,10 @@ public class SessionActivity extends AppCompatActivity {
         textBreakdown = findViewById(R.id.textBreakdown);
         textStatus = findViewById(R.id.textSessionStatus);
         listSessions = findViewById(R.id.listSessions);
+        cardSetup = findViewById(R.id.cardSetup);
+        textSetup = findViewById(R.id.textSetup);
+        findViewById(R.id.btnSettings).setOnClickListener(v -> openSettings());
+        findViewById(R.id.btnSetup).setOnClickListener(v -> openSettings());
 
         // 첫 화면이므로 뒤로 가기 대신 게시물 목록(기본 요구조건 3.2, 서버 설정 포함)으로 간다
         findViewById(R.id.btnBack).setOnClickListener(
@@ -100,8 +105,8 @@ public class SessionActivity extends AppCompatActivity {
         super.onResume();
         resumed = true;
         // 게시물 화면의 설정에서 서버나 토큰을 바꾸고 돌아올 수 있어 매번 다시 읽는다
-        siteUrl = getSharedPreferences(PREFS, MODE_PRIVATE).getString("site_url", "");
-        token = getSharedPreferences(PREFS, MODE_PRIVATE).getString("token", "");
+        siteUrl = SettingsDialog.siteUrl(this);
+        token = SettingsDialog.token(this);
         load();   // 화면으로 돌아올 때마다 진행 중 세션 시간을 새로 받는다
     }
 
@@ -137,7 +142,7 @@ public class SessionActivity extends AppCompatActivity {
         textDay.setText(today ? dayText() + " (오늘)" : dayText());
         btnNextDay.setEnabled(!today);
         if (token.isEmpty()) {
-            textStatus.setText("왼쪽 위 [게시물] → [설정]에서 서버 주소와 API 토큰을 입력하세요");
+            showSetup("서버에 연결하면 노트북 카메라로 잰 순공 시간이 여기에 보입니다.");
             return;
         }
         if (taskDay != null) {
@@ -145,6 +150,24 @@ public class SessionActivity extends AppCompatActivity {
         }
         taskDay = new LoadDay();
         taskDay.execute(dayText());
+    }
+
+    private void openSettings() {
+        SettingsDialog.show(this, () -> {
+            siteUrl = SettingsDialog.siteUrl(this);
+            token = SettingsDialog.token(this);
+            load();
+        });
+    }
+
+    // 연결 전이거나 로그인이 풀렸을 때: 숫자 대신 연결 안내를 보여 준다
+    private void showSetup(String message) {
+        cardSetup.setVisibility(View.VISIBLE);
+        textSetup.setText(message);
+        textNet.setText("-:--:--");
+        textBreakdown.setText("");
+        textStatus.setText("");
+        listSessions.removeAllViews();
     }
 
     // 초 -> "1:05:09"
@@ -215,9 +238,14 @@ public class SessionActivity extends AppCompatActivity {
         @Override
         protected void onPostExecute(JSONObject[] result) {
             if (result == null) {
-                textStatus.setText("불러오기 실패: " + error);
+                if (error != null && error.contains("401")) {
+                    showSetup("로그인이 풀렸습니다. 다시 연결해 주세요.");
+                } else {
+                    textStatus.setText("불러오기 실패: " + error + " · ↻로 다시 시도");
+                }
                 return;
             }
+            cardSetup.setVisibility(View.GONE);
             JSONObject summary = result[0];
             textNet.setText(hms(summary.optLong("net_sec")));
             textBreakdown.setText(new SpannableStringBuilder("착석 " + hms(summary.optLong("seated_sec")) + "\n")
@@ -233,7 +261,7 @@ public class SessionActivity extends AppCompatActivity {
             }
             if (n == 0) {
                 textStatus.setText(isToday()
-                        ? "아직 오늘의 세션이 없습니다. 노트북에서 detect.py를 켜고 자리에 앉으면 시작됩니다."
+                        ? "아직 오늘 공부 기록이 없습니다. 노트북에서 detect.py를 켜고 자리에 앉으면 5초 뒤 자동으로 시작됩니다."
                         : "이 날의 세션이 없습니다");
             } else {
                 textStatus.setText("세션 " + n + "개 · 누르면 차감 구간과 근거 캡처를 봅니다"

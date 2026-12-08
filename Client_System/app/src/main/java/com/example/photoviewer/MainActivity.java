@@ -59,12 +59,8 @@ import java.util.Locale;
 public class MainActivity extends AppCompatActivity {
 
     private static final String PREFS = "photoviewer_prefs";
-    private static final String KEY_URL = "site_url";
-    private static final String KEY_TOKEN = "token";
     private static final String KEY_AUTHOR = "author_name";
 
-    private static final String LOCAL_URL = "http://10.0.2.2:8000";
-    private static final String CLOUD_URL = "https://elponchis.pythonanywhere.com";
 
     // 3.2 이미지 목록, 획득 API (서버 2-4)
     private static final String IMAGES_API = "/api_root/images/";
@@ -189,19 +185,11 @@ public class MainActivity extends AppCompatActivity {
 
     private void loadSettings() {
         SharedPreferences prefs = getSharedPreferences(PREFS, MODE_PRIVATE);
-        siteUrl = prefs.getString(KEY_URL, LOCAL_URL);
-        token = prefs.getString(KEY_TOKEN, "");
-        authorName = prefs.getString(KEY_AUTHOR, "");
+        siteUrl = SettingsDialog.siteUrl(this);
+        token = SettingsDialog.token(this);
+        // 작성자는 마지막에 쓴 이름, 없으면 로그인한 아이디로 채운다
+        authorName = prefs.getString(KEY_AUTHOR, prefs.getString(SettingsDialog.KEY_USERNAME, ""));
         textServer.setText(siteUrl);
-    }
-
-    private void saveSettings(String url, String newToken) {
-        getSharedPreferences(PREFS, MODE_PRIVATE)
-                .edit()
-                .putString(KEY_URL, url)
-                .putString(KEY_TOKEN, newToken)
-                .apply();
-        loadSettings();
     }
 
     private void saveAuthor(String author) {
@@ -233,7 +221,7 @@ public class MainActivity extends AppCompatActivity {
     public void onClickDownload(View v) {
         if (token.isEmpty()) {
             swipeRefresh.setRefreshing(false);
-            textView.setText("설정에서 API 토큰을 입력하세요 (목록 API는 인증이 필요합니다)");
+            textView.setText("오른쪽 위 [연결]을 눌러 서버에 로그인하세요");
             return;
         }
         if (taskDownload != null && taskDownload.getStatus() == AsyncTask.Status.RUNNING) {
@@ -308,7 +296,7 @@ public class MainActivity extends AppCompatActivity {
                         return;
                     }
                     if (token.isEmpty()) {
-                        toast("설정에서 API 토큰을 입력하세요");
+                        toast("먼저 [연결]에서 서버에 로그인하세요");
                         return;
                     }
 
@@ -333,33 +321,12 @@ public class MainActivity extends AppCompatActivity {
         finish();
     }
 
-    // 설정 버튼
+    // 설정 버튼: 순공 화면과 같은 서버 연결 창
     public void onClickSettings(View v) {
-        View form = getLayoutInflater().inflate(R.layout.dialog_settings, null);
-        EditText editUrl = form.findViewById(R.id.editUrl);
-        EditText editToken = form.findViewById(R.id.editToken);
-
-        editUrl.setText(siteUrl);
-        editToken.setText(token);
-
-        form.findViewById(R.id.btnPresetLocal)
-                .setOnClickListener(b -> editUrl.setText(LOCAL_URL));
-        form.findViewById(R.id.btnPresetCloud)
-                .setOnClickListener(b -> editUrl.setText(CLOUD_URL));
-
-        new AlertDialog.Builder(this)
-                .setTitle("서버 설정")
-                .setView(form)
-                .setPositiveButton("저장", (d, w) -> {
-                    String url = editUrl.getText().toString().trim();
-                    if (url.endsWith("/")) {
-                        url = url.substring(0, url.length() - 1);
-                    }
-                    saveSettings(url, editToken.getText().toString().trim());
-                    toast("저장되었습니다");
-                })
-                .setNegativeButton("취소", null)
-                .show();
+        SettingsDialog.show(this, () -> {
+            loadSettings();
+            onClickDownload(null);
+        });
     }
 
     // 상세 보기: 목록에서 받은 사진을 먼저 보여 주고, 본문과 크기 정보는 획득 API로 받아 채운다
@@ -416,7 +383,10 @@ public class MainActivity extends AppCompatActivity {
 
     private void updateStatus() {
         if (postList.isEmpty()) {
-            textView.setText("조건에 맞는 이미지가 없습니다.");
+            boolean filtered = authorFilter != null || dateFilter != null
+                    || !editSearch.getText().toString().trim().isEmpty();
+            textView.setText(filtered ? "조건에 맞는 게시물이 없습니다."
+                    : "아직 게시물이 없습니다. 노트북의 detect.py가 물체를 감지하면 사진과 함께 자동으로 올라옵니다.");
         } else {
             textView.setText("전체 " + totalCount + "개 중 " + postList.size() + "개 불러옴"
                     + (nextUrl != null ? " (아래로 내리면 더 불러옵니다)" : ""));

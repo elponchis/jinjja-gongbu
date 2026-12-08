@@ -57,27 +57,12 @@
                 android:textSize="18sp"
                 android:textStyle="bold" />
 
-            <TextView
-                android:id="@+id/textUseConf"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:gravity="center"
-                android:paddingTop="12dp"
-                android:textSize="36sp"
-                android:textStyle="bold" />
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:gravity="center"
-                android:text="휴대폰 사용 판정 신뢰도 기준 (use_conf)"
-                android:textColor="#888888" />
-
+            <!-- 판정 규칙을 쉬운 말로. 계산 수치는 아래 [자세한 수치]에 접어 둔다 -->
             <TextView
                 android:id="@+id/textCalibDetail"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:paddingTop="16dp"
+                android:paddingTop="12dp"
                 android:lineSpacingExtra="4dp"
                 android:textSize="14sp" />
 
@@ -85,7 +70,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:paddingTop="16dp"
-                android:text="등록한 외형 (색 분포에서 많은 색 순)"
+                android:text="등록한 색 (휴대폰과 펜을 구분할 때 씀)"
                 android:textStyle="bold" />
 
             <TextView
@@ -111,6 +96,25 @@
                 android:layout_width="match_parent"
                 android:layout_height="32dp"
                 android:orientation="horizontal" />
+
+            <Button
+                android:id="@+id/btnCalibMore"
+                style="?attr/borderlessButtonStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:minWidth="0dp"
+                android:paddingHorizontal="0dp"
+                android:text="자세한 수치 보기 ▾" />
+
+            <TextView
+                android:id="@+id/textCalibTech"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="monospace"
+                android:lineSpacingExtra="2dp"
+                android:textSize="12sp"
+                android:visibility="gone" />
 
             <TextView
                 android:id="@+id/textCalibGuide"

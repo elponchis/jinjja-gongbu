@@ -7,73 +7,60 @@
     android:orientation="vertical"
     tools:context=".MainActivity">
 
+    <!-- 상단: 순공 화면으로 돌아가기, 제목, 새로고침, 서버 연결 -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:gravity="center_vertical"
         android:orientation="horizontal"
-        android:padding="8dp">
-
-        <Button
-            android:id="@+id/btn_load"
-            android:layout_width="0dp"
-            android:layout_height="50dp"
-            android:layout_weight="1"
-            android:paddingHorizontal="8dp"
-            android:maxLines="1"
-            android:onClick="onClickDownload"
-            android:text="동기화" />
-
-        <Button
-            android:id="@+id/btn_save"
-            android:layout_width="0dp"
-            android:layout_height="50dp"
-            android:layout_weight="1.4"
-            android:layout_marginStart="4dp"
-            android:paddingHorizontal="8dp"
-            android:maxLines="1"
-            android:onClick="onClickUpload"
-            android:text="이미지 게시" />
+        android:paddingHorizontal="4dp"
+        android:paddingTop="8dp">
 
         <Button
             android:id="@+id/btn_study"
-            android:layout_width="0dp"
-            android:layout_height="50dp"
-            android:layout_weight="1"
-            android:layout_marginStart="4dp"
-            android:paddingHorizontal="8dp"
-            android:maxLines="1"
+            style="?attr/borderlessButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minWidth="0dp"
             android:onClick="onClickStudy"
-            android:text="순공" />
+            android:text="← 순공" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="게시물"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btn_load"
+            style="?attr/borderlessButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="새로고침"
+            android:minWidth="0dp"
+            android:onClick="onClickDownload"
+            android:text="↻" />
 
         <Button
             android:id="@+id/btn_settings"
-            android:layout_width="0dp"
-            android:layout_height="50dp"
-            android:layout_weight="0.9"
-            android:layout_marginStart="4dp"
-            android:paddingHorizontal="8dp"
-            android:maxLines="1"
+            style="?attr/borderlessButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minWidth="0dp"
             android:onClick="onClickSettings"
-            android:text="설정" />
+            android:text="연결" />
     </LinearLayout>
 
-    <TextView
-        android:id="@+id/textView"
+    <Button
+        android:id="@+id/btn_save"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:paddingHorizontal="16dp"
-        android:paddingVertical="4dp"
-        android:text="" />
-
-    <TextView
-        android:id="@+id/textServer"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:paddingHorizontal="16dp"
-        android:paddingBottom="4dp"
-        android:textSize="12sp"
-        android:textColor="#888888"
-        android:text="" />
+        android:layout_marginHorizontal="16dp"
+        android:onClick="onClickUpload"
+        android:text="+ 이미지 게시" />
 
     <!-- 3.2 목록 조건: 제목 검색(q)과 날짜(date)는 서버 목록 API의 쿼리로 보낸다 -->
     <LinearLayout
@@ -103,6 +90,24 @@
             android:maxLines="1"
             android:text="날짜: 전체" />
     </LinearLayout>
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="4dp"
+        android:text="" />
+
+    <TextView
+        android:id="@+id/textServer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="16dp"
+        android:paddingBottom="4dp"
+        android:textSize="12sp"
+        android:textColor="#888888"
+        android:text="" />
 
     <LinearLayout
         android:id="@+id/layoutAuthorFilter"
