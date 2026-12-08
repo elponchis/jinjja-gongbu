@@ -184,7 +184,7 @@ PythonAnywhere(`https://elponchis.pythonanywhere.com`)에 배포한 서버로 �
 | 단계 | 확인 내용 | 증빙 |
 |---|---|---|
 | Edge | `start 2 14:29:28` → `phone 22s metric=0.864 evidence=23` → q 종료 `end 2 seated=234s net=213s` | docs/logs/f2_live_20261208_142909.log |
-| Service | 세션 #2: 차감 phone 14:30:54 ~ 14:31:16 (22초), 근거 게시물 #23 `5667 phone use` | docs/captures/f2_evidence_post23_143116.jpg (손에 든 가로 박스 `cell phone 0.90`, `PHONE USE ratio 1.00`, `5667 SESSION 00:01:36`) |
+| Service | 세션 #2: 차감 phone 14:30:54 ~ 14:31:16 (22초), 근거 게시물 #23 `5667 phone use` (게시 방식을 바꾸기 전의 제목, 지금은 `5667 휴대폰 사용 …`) | docs/captures/f2_evidence_post23_143116.jpg (손에 든 가로 박스 `cell phone 0.90`, `PHONE USE ratio 1.00`, `5667 SESSION 00:01:36`) |
 
 - 전체 2,061프레임 중 1,231프레임(60%)에서 cell phone이 검출되었지만 사용 구간은 휴대폰을 손에 든 한 번만 생겼다. 책상의 펜(근거 캡처의 `cell phone 0.30`)은 기준 미만이라 빠졌다
 - 같은 세션에서 잠깐 엎드렸지만 졸음 구간은 없었다. 졸음은 180초 이상 이어져야 하는데 세션 전체가 234초였다 (규칙대로). 엎드린 동안 자리 이탈 구간도 생기지 않았다 (사람 검출 유지)
@@ -198,7 +198,7 @@ PythonAnywhere(`https://elponchis.pythonanywhere.com`)에 배포한 서버로 �
 
 | 실행 | 결과 | 원인 | 증빙 |
 |---|---|---|---|
-| 1차 14:36 (세션 3) | 엎드리자 자리 이탈로 처리되어 2분 뒤 세션 종료, 졸음 구간 없음 | 엎드리면 person conf가 0.5 밑으로 떨어져 착석 판정에서 빠짐 | docs/logs/f3_live_20261208_143616.log |
+| 1차 14:36 (세션 3) | 엎드리자 자리 이탈로 처리되어 2분 뒤 세션 종료(착석 36초), 졸음 구간 없음. 고개를 든 뒤 세션 4가 14:44:05에 새로 시작되어 22초 뒤 q로 끝남 | 엎드리면 person conf가 0.5 밑으로 떨어져 착석 판정에서 빠짐 | docs/logs/f3_live_20261208_143616.log |
 | 2차 14:47 (세션 5) | 착석 유지 기준을 0.3으로 낮췄지만 졸음 구간 없음 | 진단 로그로 확인: 엎드리면 박스가 h0의 0.6배 미만으로 주는 대신 **1.19배로 커짐**(노트북 웹캠이 가까워 머리와 팔이 화면을 채움). 40초 뒤 conf 0.3 미만 | docs/logs/f3_live_20261208_144722.log, docs/captures/f3_lying_box_grows_144905.jpg |
 
 해결: 초기 설정에 "책상에 엎드려 가만히 있기" 단계를 넣어 그 사람, 그 카메라의 엎드린 자세를 직접 재고, h0와 엎드린 높이 중 가까운 쪽으로 판정한다. 엎드림+정지 중 사람이 안 보이면 계속 엎드린 것으로 본다 (커밋 a83092b, e73e725, 2cf5d23, 7e98b10).
@@ -212,8 +212,8 @@ PythonAnywhere(`https://elponchis.pythonanywhere.com`)에 배포한 서버로 �
 
 | 단계 | 확인 내용 | 증빙 |
 |---|---|---|
-| Edge | `start 6 15:07:35` → 진단 로그 필기 중 h/h0 1.02~1.06, 엎드린 뒤 1.14~1.22, 움직임 0.009~0.026 → `drowsy=cond` 14초 … 54초 → `active` → 고개 들자 `drowsy 131s metric=1.164 evidence=88` → q 종료 `end 6 seated=197s net=66s` | docs/logs/f3_live_20261208_150720.log |
-| Service | 세션 #6: 15:07:35 ~ 15:10:52, 차감 drowsy 15:08:12 ~ 15:10:24 (131초), 근거 게시물 #88 `5667 drowsy` | docs/captures/f3_evidence_post88_150912.jpg (엎드린 자세, `drowsy? 60s h/h0 1.17 move 0.024`, `5667 SESSION 00:01:37`) |
+| Edge | `start 6 15:07:35` → 진단 로그 필기 중 h/h0 1.02~1.06, 엎드린 뒤 1.14~1.22, 움직임 0.009~0.032 → `drowsy=cond` 14초 … 59초 → `active` → 고개 들자 `drowsy 131s metric=1.164 evidence=88` → q 종료 `end 6 seated=197s net=66s` | docs/logs/f3_live_20261208_150720.log |
+| Service | 세션 #6: 15:07:35 ~ 15:10:52, 차감 drowsy 15:08:12 ~ 15:10:24 (131초), 근거 게시물 #88 `5667 drowsy` (게시 방식을 바꾸기 전의 제목, 지금은 `5667 졸음 …`) | docs/captures/f3_evidence_post88_150912.jpg (엎드린 자세, `drowsy? 60s h/h0 1.17 move 0.024`, `5667 SESSION 00:01:37`) |
 
 - 계산 확인: 착석 197초 − 졸음 131초 = 순공 66초
 - 졸음 시작은 확정 시각(약 15:09:12)이 아니라 엎드린 시각(15:08:12)으로 소급되었다

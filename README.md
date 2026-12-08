@@ -14,11 +14,11 @@
 
 | 번호 | 이름 | 내용 |
 |---|---|---|
-| F1 | 순공 세션 측정 | 좌석 영역 안의 착석을 판정하고, 짧은 이탈은 흡수하며 세션 단위로 기록한다 |
-| F2 | 휴대폰 거치/사용 구분 | 처음 설정할 때 내 펜과 휴대폰을 카메라에 보여 등록하고, 검출 박스의 모양, 신뢰도, 등록한 외형으로 손에 든 휴대폰만 사용으로 판정한다. 책상에 놓인 휴대폰과 필기하는 손의 오검출은 뺀다. 초기 설정은 40초 |
-| F3 | 졸음 판정 | 엎드린 채 움직임이 없는 구간을 졸음으로 판정해 공부 시간에서 뺀다 |
+| F1 | 순공 세션 측정 | 좌석 영역 안의 착석을 판정하고, 짧은 이탈은 흡수하며 세션 단위로 기록한다. 착석, 휴대폰 사용, 졸음, 자리 이탈, 공부 끝 순간에만 그 화면을 `5667 <사건> 시각` 제목으로 게시한다 |
+| F2 | 휴대폰 거치/사용 구분 | 처음 설정할 때 내 펜과 휴대폰을 카메라에 보여 등록하고, 검출 박스의 모양, 신뢰도, 등록한 외형으로 손에 든 휴대폰만 사용으로 판정한다. 책상에 놓인 휴대폰과 필기하는 손의 오검출은 뺀다. 초기 설정은 5단계(앉기, 펜 필기, 휴대폰 사용, 엎드리기, 자리 비우기), 약 1분 30초 |
+| F3 | 졸음 판정 | 초기 설정에서 엎드린 자세를 등록하고, 그 자세로 움직임이 없는 구간을 졸음으로 판정해 공부 시간에서 뺀다 |
 
-판정 수식, 데이터 모델, API는 docs/SPEC.md에 있다.
+판정 수식, 데이터 모델, API, 계획과 달라진 점, 한계는 docs/SPEC.md에 있다.
 
 ## 구성
 
@@ -43,7 +43,9 @@
 - [x] F1 (순공 세션: Edge 판정, Service 저장·계산, 앱 화면)
 - [x] F2 (휴대폰 사용: 초기 설정으로 기준 산출, 사용 구간과 근거 캡처)
 - [x] F3 (졸음: 엎드린 자세 등록, 졸음 구간과 근거 캡처)
-- [ ] 테스트 (T1~T9)
+- [x] 실제 카메라 확인 (F1, F2, F3 각 1회, 클라우드 단계 연결, docs/TEST_LOG.md)
+- [x] 자동 시험 (Service 74개, Edge 46개). 시나리오별 오차 측정은 하지 않았다 (docs/SPEC.md 10절)
+- [ ] 시연 시나리오 결과 (docs/TEST_LOG.md "시나리오 결과")
 
 ## 가져온 원본
 
@@ -86,7 +88,26 @@ cd yolov5
 
 ### Client_System
 
-(구현 후 작성)
+Android Studio로 `Client_System`을 열어 실행하거나, 명령으로 빌드해 설치한다 (minSdk 24).
+
+```powershell
+cd Client_System
+.\gradlew.bat assembleDebug
+adb install -r app\build\outputs\apk\debug\app-debug.apk
+```
+
+앱 첫 화면(순공)의 [연결]에서 서버 주소와 아이디, 비밀번호를 넣으면 토큰을 받아 저장한다. 비밀번호는 저장하지 않는다.
+
+### 초기 설정과 시험
+
+```powershell
+cd Edge_System\yolov5
+..\venv\Scripts\python.exe ..\tools\calibrate.py      # 최초 1회, 카메라 앞에서 5단계 (약 1분 30초)
+cd ..\..
+Edge_System\venv\Scripts\python.exe -m unittest discover -s Edge_System/tests
+cd Service_System
+.\venv\Scripts\python.exe manage.py test blog
+```
 
 ## 환경변수
 
@@ -99,6 +120,12 @@ cd yolov5
 | BLOG_PASSWORD | Edge | 게시용 계정 비밀번호 |
 | DJANGO_SECRET_KEY | Service | Django SECRET_KEY |
 | DJANGO_DEBUG | Service | 개발 시 1 |
+| SEAT_ROI | Edge (선택) | 좌석 영역 `x1,y1,x2,y2` (0~1). 없으면 초기 설정 값, 그것도 없으면 0.2,0.0,0.8,1.0 |
+| SEAT_START_SEC | Edge (선택) | 세션 시작까지 이어 앉는 시간, 기본 5 |
+| SEAT_BLIP_SEC | Edge (선택) | 무시하는 짧은 이탈, 기본 5 |
+| SEAT_AWAY_SEC | Edge (선택) | 세션 종료까지 비우는 시간, 기본 120 (판정 설정 값) |
+| DROWSY_SEC | Edge (선택) | 졸음 확정까지의 시간, 기본 180 (판정 설정 값). 시연에서 줄일 때 쓴다 |
+| OBJECT_POSTS | Edge (선택) | 1이면 물체가 나타날 때마다 게시하던 예전 방식도 켠다. 기본 꺼짐 |
 
 ## 문서
 

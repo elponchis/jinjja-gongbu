@@ -24,7 +24,7 @@
 
 - 증상 : 0시 10분쯤 `manage.py test blog`를 돌리자 `ImageApiTest.test_filter_by_date`가 실패했다. `?date=오늘` 결과에 기대한 글 `5667 오늘`이 없었다. 낮에는 통과하던 테스트다.
 - 원인 : 테스트가 "오늘 12시 00분"으로 글을 만들었다. 이미지 API는 `published_date <= 지금`인 글만 보여 준다. 0시대에는 오늘 정오가 아직 미래라서 미공개 글로 빠졌다. 즉 코드가 아니라 테스트가 실행 시각에 의존했다.
-- 해결 : `Service_System/blog/tests.py` 458행을 `timezone.localtime() - timedelta(seconds=1)`로 바꿨다. (커밋 6755029)
+- 해결 : `Service_System/blog/tests.py` 459행(당시 458행)을 `timezone.localtime() - timedelta(seconds=1)`로 바꿨다. (커밋 6755029)
 - 확인 : 고친 직후(0시대) 전체 59개 통과. 이후 낮 실행에서도 통과.
 
 ### (2026-12-07) 앱 시간 막대가 전부 초록으로만 그려짐
@@ -57,7 +57,7 @@
 
 ### (2026-12-08) 등록 도구가 서버 전송 직전에 JSON 변환 오류로 멈춤
 
-- 증상 : 실제 카메라로 `tools/calibrate.py` 4단계를 모두 마친 뒤 `TypeError: Object of type bool is not JSON serializable`로 종료되어 서버에 샘플이 가지 않았다. (docs/logs/calib_fail_20261208_141336/run.log)
+- 증상 : 실제 카메라로 `tools/calibrate.py` 4단계(당시)를 모두 마친 뒤 `TypeError: Object of type bool is not JSON serializable`로 종료되어 서버에 샘플이 가지 않았다. (docs/logs/calib_fail_20261208_141336/run.log)
 - 원인 : YOLO 검출 좌표는 numpy 값이라 `phone_usage.is_wide()`의 비교 결과가 파이썬 bool이 아닌 `numpy.bool_`이었다. 좌석 영역 중앙값도 `numpy.float32`였다. `json.dumps`는 둘 다 변환하지 못한다. 시험은 파이썬 숫자로 만든 가짜 데이터를 써서 드러나지 않았다.
 - 해결 : `is_wide()`가 `bool(...)`을 돌려주고, `calibrate.py`의 중앙값을 `float(...)`로 바꿨다. numpy 좌표로 재현하는 시험 `JsonTypeTest`를 추가했다. (커밋 5802956)
 - 확인 : 다시 실행해 서버가 version 1을 저장했다 (docs/logs/calib_20261208_142635/response.json). Edge 시험 32개 통과.
@@ -67,4 +67,4 @@
 - 증상 : 실제 카메라 앞에서 엎드려도 졸음 구간이 생기지 않았다. 1차에는 엎드리자 자리 이탈로 처리되어 2분 뒤 세션이 끝났다. (docs/logs/f3_live_20261208_143616.log)
 - 원인 : 두 가지였다. (1) 엎드리면 YOLO가 사람을 덜 확신해 person conf가 착석 기준 0.5 밑으로 떨어졌다. (2) 2차 실행에 넣은 진단 로그로 보니, 노트북 웹캠은 얼굴 바로 앞에 있어서 엎드리면 머리와 팔이 화면을 채워 박스가 h0의 0.6배 미만으로 줄지 않고 **1.19배로 커졌다**. 규칙이 "카메라가 멀리 위에 있는 구도"를 가정했고, 시뮬레이션 시험도 그 가정대로 숫자를 넣어 드러나지 않았다. (docs/logs/f3_live_20261208_144722.log, docs/captures/f3_lying_box_grows_144905.jpg)
 - 해결 : 세션 중 착석 유지 기준을 0.3으로 낮추고 5초 진단 로그를 넣었다 (a83092b). 초기 설정에 "책상에 엎드려 가만히 있기" 단계를 추가해 엎드린 박스 높이를 재고, h0와 엎드린 높이 중 가까운 쪽으로 엎드림을 판정한다. 엎드림+정지 중 사람이 안 보이면 계속 엎드린 것으로 본다 (e73e725 Service, 2cf5d23 Edge, 7e98b10 Client).
-- 확인 : 다시 등록(v2, 엎드린 높이 h0의 1.22배)하고 실행하자 졸음 131초가 엎드린 시각부터 차감되었다. (docs/logs/f3_live_20261208_150720.log, docs/captures/f3_evidence_post88_150912.jpg) Service 74개, Edge 40개 시험 통과.
+- 확인 : 다시 등록(v2, 엎드린 높이 h0의 1.22배)하고 실행하자 졸음 131초가 엎드린 시각부터 차감되었다. (docs/logs/f3_live_20261208_150720.log, docs/captures/f3_evidence_post88_150912.jpg) Service 74개, Edge 40개 시험 통과 (당시 기준, 지금은 Edge 46개).
